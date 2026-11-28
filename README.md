@@ -23,6 +23,7 @@
   <a href="https://ngeos.runasp.net" target="_blank">
     <img src="https://img.shields.io/badge/Live_Project-059669?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Project" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=syedmuhammadsaim&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 <div align="center">
