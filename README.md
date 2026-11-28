@@ -175,6 +175,8 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
+  <img src="https://streak-stats.demolab.com/?user=syedmuhammadsaim&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub Streak" />
+  <br/><br/>
   <img src="https://github-readme-stats.vercel.app/api?username=syedmuhammadsaim&show_icons=true&theme=tokyonight&hide_border=true&title_color=7C3AED&icon_color=4F46E5&text_color=9CA3AF&bg_color=111827&count_private=true" alt="GitHub Stats" />
   <br/><br/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedmuhammadsaim&layout=compact&theme=tokyonight&hide_border=true&title_color=7C3AED&text_color=9CA3AF&bg_color=111827" alt="Top Languages" />
