@@ -1,3 +1,10 @@
+## 🏆 GitHub Achievements & Trophies
+
+<div align="center">
+  <img src="https://trophy.ryglcloud.net/?username=syedmuhammadsaim&theme=onedark&no-frame=false&margin-w=4" alt="GitHub Trophies" />
+</div>
+
+<br />
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:4F46E5,100:7C3AED&height=190&section=header&text=SYED%20MUHAMMAD%20SAIM&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20.NET%20Developer%20%7C%20AI%20Enthusiast&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
 </p>
