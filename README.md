@@ -180,6 +180,18 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedmuhammadsaim&layout=compact&theme=tokyonight&hide_border=true&title_color=7C3AED&text_color=9CA3AF&bg_color=111827" alt="Top Languages" />
 </div>
 
+<br />
+
+### 🐍 Continuous Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syedmuhammadsaim/syedmuhammadsaim/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/syedmuhammadsaim/syedmuhammadsaim/output/github-snake.svg">
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/syedmuhammadsaim/syedmuhammadsaim/output/github-snake.svg" width="100%" />
+  </picture>
+</div>
+
 ---
 
 ## 📬 Connect & Collaborate
