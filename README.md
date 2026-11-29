@@ -87,15 +87,16 @@
 <h3>01 &nbsp;|&nbsp; CORE PROGRAMMING LANGUAGES</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,python,php,js,html,css&theme=dark" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=cs,ts,js,python,php,html,css&theme=dark" alt="Programming Languages" />
 </p>
 
 | Language | Expertise |
 | :--- | :--- |
 | **C# (`.NET 8 / .NET 10`)** | Strong object-oriented design, async programming, LINQ, memory-efficient patterns. |
+| **TypeScript** | Strongly-typed JavaScript, OOP design, robust interface contracts, end-to-end type safety. |
+| **JavaScript (ES6+)** | Client-side logic, asynchronous DOM manipulation, custom event engines. |
 | **Python** | Scripting, data automation, AI workflows, and machine learning fundamentals. |
 | **PHP** | Backend development, PDO database connectivity, dynamic server rendering. |
-| **JavaScript (ES6+)** | Client-side logic, asynchronous DOM manipulation, custom event engines. |
 | **SQL (T-SQL)** | Query optimization, stored procedures, schema modeling, relational integrity. |
 | **HTML5 & CSS3** | Semantic structure, flexbox/grid layouts, responsive typography. |
 
@@ -120,11 +121,13 @@
 <h3>03 &nbsp;|&nbsp; MODERN FRONTEND ENGINEERING</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,jquery&theme=dark" alt="Frontend Stack" />
+  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,bootstrap,jquery&theme=dark" alt="Frontend Stack" />
 </p>
 
 | Area | Expertise |
 | :--- | :--- |
+| **Angular Framework** | Single Page Application (SPA) architecture, component hierarchy, directives, services, and dependency injection. |
+| **TypeScript & RxJS** | Strict type-safety, reactive state streams, Observables, async data piping, and REST API subscription handling. |
 | **Responsive Web Design** | Fluid mobile-first layouts, custom breakpoints, viewport adaptability. |
 | **Bootstrap 5 & jQuery** | Modern utility classes, customized design systems, DOM enhancements. |
 | **Interactive UI Development** | Modal dialogs, real-time calculators, client-side input validation, smooth transitions. |
