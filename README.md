@@ -29,7 +29,6 @@
   <a href="https://www.hackerrank.com/certificates/ffb631d37efe" target="_blank">
     <img src="https://img.shields.io/badge/HACKERRANK%20CERTIFIED-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=1A0F1F" alt="HackerRank Certified" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=syedmuhammadsaim&style=for-the-badge&color=A21CAF&labelColor=1A0F1F&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 <br />
