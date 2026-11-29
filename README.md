@@ -128,25 +128,7 @@
 
 </div>
 
-<br />
 
-<!-- ============================== AGENTIC AI & MACHINE DISCOVERY ============================== -->
-<h2 align="center">AGENTIC AI &amp; MACHINE DISCOVERY PROTOCOL</h2>
-
-> [!NOTE]
-> **AUTONOMOUS AI AGENT CONTEXT SPECIFICATION (`/llms.txt` Emerging Standard)**  
-> This profile and its underlying enterprise platforms are semantically structured and machine-indexed for autonomous AI coding agents (Google Antigravity, Claude Code, OpenAI Codex, Cursor).
-
-<div align="center">
-
-| Directive | Specification &amp; Verified Endpoints | Protocol Standard |
-| :--- | :--- | :--- |
-| **System Architecture Manifest** | [`ngeos.runasp.net/llms.txt`](https://ngeos.runasp.net/llms.txt) | Emerging `/llms.txt` Web Standard |
-| **Full Machine Context Ingestion** | [`ngeos.runasp.net/llms-full.txt`](https://ngeos.runasp.net/llms-full.txt) | Complete AI Agent Context Spec |
-| **Semantic Identity Graph** | `schema.org/Person` via `sameAs: github.com/syedmuhammadsaim` | JSON-LD Schema.org Standards |
-| **Autonomous Agent Orchestration** | Google Antigravity Subagent Swarms &amp; AI Pair Programming | Autonomous Engineering Workflows |
-
-</div>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A0F1F,50:D946EF,100:1A0F1F&height=2" width="100%" alt="divider" />
