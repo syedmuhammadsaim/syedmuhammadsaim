@@ -20,6 +20,9 @@
   <a href="https://g.dev/syedmuhammadsaim" target="_blank">
     <img src="https://img.shields.io/badge/GOOGLE%20DEVELOPER-701A75?style=for-the-badge&logo=google&logoColor=white&labelColor=1A0F1F" alt="Google Developer Profile" />
   </a>
+  <a href="https://www.hackerrank.com/certificates/ffb631d37efe" target="_blank">
+    <img src="https://img.shields.io/badge/HACKERRANK%20CERTIFIED-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=1A0F1F" alt="HackerRank Certified" />
+  </a>
   <img src="https://komarev.com/ghpvc/?username=syedmuhammadsaim&style=for-the-badge&color=A21CAF&labelColor=1A0F1F&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
@@ -250,9 +253,13 @@
 
 <br />
 
-<h3 align="center">OFFICIAL GOOGLE DEVELOPER BADGES &amp; CERTIFICATIONS</h3>
+<h3 align="center">OFFICIAL VERIFIED CERTIFICATIONS &amp; BADGES</h3>
 
 <p align="center">
+  <a href="https://www.hackerrank.com/certificates/ffb631d37efe" target="_blank">
+    <img src="https://img.shields.io/badge/HackerRank-C%23_(Basic)_Certified-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=1A0F1F" alt="HackerRank C# Basic Certified" />
+  </a>
+  &nbsp;
   <a href="https://g.dev/syedmuhammadsaim" target="_blank">
     <img src="https://img.shields.io/badge/Google_Developer_Program-Verified_Member-4285F4?style=for-the-badge&logo=google&logoColor=white&labelColor=1A0F1F" alt="Google Developer Member" />
   </a>
