@@ -128,36 +128,6 @@
 
 </div>
 
-<br />
-
-<!-- ============================== AUTONOMOUS AI AGENT & DIGITAL TWIN ============================== -->
-<h2 align="center">AUTONOMOUS AI AGENT &amp; DIGITAL TWIN</h2>
-
-```text
-╭─ [🤖 SAIM-AI :: AUTONOMOUS AGENT CONSOLE v2.5] ──────────────────────────────────────────╮
-│                                                                                          │
-│  • Agent Identity : Saim-AI (Autonomous Digital Twin & Technical Representative)         │
-│  • Core Engine    : Google Gemini Multi-Modal Engine & Autonomous Antigravity Mesh       │
-│  • Live Status    : 🟢 24/7 ONLINE · Actively Ingesting Inquiries & Project Specs        │
-│  • Knowledge Base : Enterprise .NET 10, NGEOS Architecture, Python Multi-Tenancy, SQL    │
-│  • Specialization : Technical Interviewing, Architecture Walkthroughs, Code Analysis     │
-│  • Capabilities   : Full Stack Scoping · Database Normalization Review · API Design     │
-│                                                                                          │
-╰──────────────────────────────────────────────────────────────────────────────────────────╯
-```
-
-<p align="center">
-  <a href="mailto:syedmuhammadsaim.contact@gmail.com?subject=Technical%20Inquiry%20via%20Saim-AI%20Agent">
-    <img src="https://img.shields.io/badge/🤖%20DISPATCH%20QUERY%20TO%20AI%20AGENT-701A75?style=for-the-badge&logo=googlecloud&logoColor=white&labelColor=1A0F1F" alt="Dispatch Query to AI Agent" />
-  </a>
-  &nbsp;
-  <a href="https://ngeos.runasp.net" target="_blank">
-    <img src="https://img.shields.io/badge/LIVE%20DEPLOYED%20PLATFORMS-2EC866?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1A0F1F" alt="Live Deployed Platforms" />
-  </a>
-</p>
-
-<br />
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A0F1F,50:D946EF,100:1A0F1F&height=2" width="100%" alt="divider" />
 </p>
