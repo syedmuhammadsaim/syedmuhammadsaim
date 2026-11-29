@@ -17,6 +17,9 @@
   <a href="https://ngeos.runasp.net" target="_blank">
     <img src="https://img.shields.io/badge/LIVE%20PROJECT-701A75?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1A0F1F" alt="Live Project" />
   </a>
+  <a href="https://g.dev/syedmuhammadsaim" target="_blank">
+    <img src="https://img.shields.io/badge/GOOGLE%20DEVELOPER-701A75?style=for-the-badge&logo=google&logoColor=white&labelColor=1A0F1F" alt="Google Developer Profile" />
+  </a>
   <img src="https://komarev.com/ghpvc/?username=syedmuhammadsaim&style=for-the-badge&color=A21CAF&labelColor=1A0F1F&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
@@ -244,6 +247,28 @@
 <div align="center">
   <img src="https://trophy.ryglcloud.net/?username=syedmuhammadsaim&theme=dracula&no-frame=false&margin-w=4" alt="GitHub Trophies" />
 </div>
+
+<br />
+
+<h3 align="center">OFFICIAL GOOGLE DEVELOPER BADGES &amp; CERTIFICATIONS</h3>
+
+<p align="center">
+  <a href="https://g.dev/syedmuhammadsaim" target="_blank">
+    <img src="https://img.shields.io/badge/Google_Developer_Program-Verified_Member-4285F4?style=for-the-badge&logo=google&logoColor=white&labelColor=1A0F1F" alt="Google Developer Member" />
+  </a>
+  &nbsp;
+  <a href="https://g.dev/syedmuhammadsaim" target="_blank">
+    <img src="https://img.shields.io/badge/Kotlin_Programming-Certified_Badge-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=1A0F1F" alt="Kotlin Programming Badge" />
+  </a>
+  &nbsp;
+  <a href="https://g.dev/syedmuhammadsaim" target="_blank">
+    <img src="https://img.shields.io/badge/Android_SDK-Platform_Tools-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=1A0F1F" alt="Android SDK Tools Badge" />
+  </a>
+  &nbsp;
+  <a href="https://g.dev/syedmuhammadsaim" target="_blank">
+    <img src="https://img.shields.io/badge/Google_Skills_Boost-Learning_Badge-EA4335?style=for-the-badge&logo=googlecloud&logoColor=white&labelColor=1A0F1F" alt="Google Learning Badge" />
+  </a>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A0F1F,50:D946EF,100:1A0F1F&height=2" width="100%" alt="divider" />
