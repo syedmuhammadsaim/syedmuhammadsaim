@@ -47,7 +47,7 @@
 <!-- ============================== DEVELOPER TERMINAL HUD ============================== -->
 
 ```bash
-╭─ saim@antigravity:~$ neofetch --engineer --verbose
+╭─ syedmuhammadsaim.contact@gmail.com:~$ neofetch --engineer --verbose
 ╰──────────────────────────────────────────────────────────────────────────────────────────╮
   ███████╗ █████╗ ██╗███╗   ███╗   ┌── [SYSTEM IDENTITY]
   ██╔════╝██╔══██╗██║████╗ ████║   │ • Name        : Syed Muhammad Saim
