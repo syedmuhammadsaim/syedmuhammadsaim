@@ -1,10 +1,10 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:052E22,100:047857&height=230&section=header&text=SYED%20MUHAMMAD%20SAIM&fontSize=44&fontColor=F3F4F6&fontAlignY=40&desc=FULL%20STACK%20DEVELOPER%20%C2%B7%20WEBSITE%20DEVELOPER%20%C2%B7%20AI%20AGENTS&descAlignY=62&descSize=15&descColor=6EE7B7&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020805,45:064E3B,100:00A86B&height=230&section=header&text=SYED%20MUHAMMAD%20SAIM&fontSize=44&fontColor=FFFFFF&fontAlignY=40&desc=FULL%20STACK%20DEVELOPER%20%C2%B7%20WEBSITE%20DEVELOPER%20%C2%B7%20AI%20AGENTS&descAlignY=62&descSize=15&descColor=FFFFFF&animation=twinkling" width="100%" alt="Header Banner" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=1200&color=34D399&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Website+Developer;AI+Agents" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=1200&color=00B96B&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Website+Developer;AI+Agents" alt="Typing Animation" />
 </p>
 
 <p align="center">
@@ -70,7 +70,7 @@
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:34D399,100:0A0A0A&height=2" width="100%" alt="divider" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:00B96B,100:0A0A0A&height=2" width="100%" alt="divider" />
 </p>
 
 <!-- ============================== SKILLS ============================== -->
@@ -219,10 +219,10 @@
 <h2 align="center">GITHUB ANALYTICS</h2>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=syedmuhammadsaim&hide_border=true&border_radius=12&background=0A0A0A&ring=34D399&fire=34D399&currStreakNum=F3F4F6&sideNums=F3F4F6&currStreakLabel=34D399&sideLabels=9CA3AF&dates=9CA3AF" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=syedmuhammadsaim&hide_border=true&border_radius=12&background=0A0A0A&ring=00B96B&fire=00B96B&currStreakNum=F3F4F6&sideNums=F3F4F6&currStreakLabel=00B96B&sideLabels=9CA3AF&dates=9CA3AF" alt="GitHub Streak" />
   <br /><br />
-  <img src="https://github-readme-stats.vercel.app/api?username=syedmuhammadsaim&show_icons=true&hide_border=true&border_radius=12&title_color=34D399&icon_color=34D399&text_color=D1D5DB&bg_color=0A0A0A&count_private=true" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedmuhammadsaim&layout=compact&hide_border=true&border_radius=12&title_color=34D399&text_color=D1D5DB&bg_color=0A0A0A" alt="Top Languages" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=syedmuhammadsaim&show_icons=true&hide_border=true&border_radius=12&title_color=00B96B&icon_color=00B96B&text_color=D1D5DB&bg_color=0A0A0A&count_private=true" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedmuhammadsaim&layout=compact&hide_border=true&border_radius=12&title_color=00B96B&text_color=D1D5DB&bg_color=0A0A0A" alt="Top Languages" height="170" />
 </div>
 
 <br />
@@ -246,7 +246,7 @@
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:34D399,100:0A0A0A&height=2" width="100%" alt="divider" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:00B96B,100:0A0A0A&height=2" width="100%" alt="divider" />
 </p>
 
 <!-- ============================== CONNECT ============================== -->
@@ -269,5 +269,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:052E22,100:047857&height=140&reversal=true&section=footer" width="100%" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020805,45:064E3B,100:00A86B&height=140&reversal=true&section=footer" width="100%" alt="Footer Banner" />
 </p>
