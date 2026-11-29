@@ -42,6 +42,33 @@
 
 </div>
 
+<br />
+
+<!-- ============================== DEVELOPER TERMINAL HUD ============================== -->
+
+```bash
+╭─ saim@antigravity:~$ neofetch --engineer --verbose
+╰──────────────────────────────────────────────────────────────────────────────────────────╮
+  ███████╗ █████╗ ██╗███╗   ███╗   ┌── [SYSTEM IDENTITY]
+  ██╔════╝██╔══██╗██║████╗ ████║   │ • Name        : Syed Muhammad Saim
+  ███████╗███████║██║██╔████╔██║   │ • Primary Role: Full Stack Developer · Website Developer · AI Agents
+  ╚════██║██╔══██║██║██║╚██╔╝██║   │ • Philosophy  : Enterprise Architecture & AI-Augmented Workflows
+  ███████║██║  ██║██║██║ ╚═╝ ██║   │ • Status      : 🟢 Active · Engineering Mission-Critical Digital Platforms
+  ╚══════╝╚═╝  ╚═╝╚═╝╚═╝     ╚═╝   └──
+  ──────────────────────────────────────────────────────────────────────────────────────────
+  [CORE TECH MATRIX]
+  • Backend Stack  : C# (.NET 8 / .NET 10), ASP.NET Core MVC, EF Core, ADO.NET, Python, PHP, REST APIs
+  • Frontend Stack : Angular, TypeScript, JavaScript (ES6+), Bootstrap 5, jQuery, HTML5, CSS3, PWA
+  • Database Infra : Microsoft SQL Server (SSMS), MySQL, phpMyAdmin, T-SQL Schema & Normalization
+  • AI & Agentic   : Autonomous AI Agents, Google Antigravity, Prompt Engineering, AI Automations
+  • Cloud & Host   : MonsterASP.NET Cloud Platform, Remote MS SQL, 256-bit SSL/HTTPS, GitHub Pages
+  • Certifications : HackerRank C# Certified · HackerRank SQL Certified · Google Developer Level 2
+  • Flagship Apps  : NGEOS (Live .NET 10 Platform) · TRADECORE (Enterprise SaaS Architecture)
+╰──────────────────────────────────────────────────────────────────────────────────────────╯
+```
+
+<br />
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A0F1F,50:A21CAF,100:1A0F1F&height=2" width="100%" alt="divider" />
 </p>
