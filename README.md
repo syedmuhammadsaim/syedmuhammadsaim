@@ -1,6 +1,6 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="./header.svg" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A0F1F,45:701A75,100:C026D3&height=240&section=header&text=SYED%20MUHAMMAD%20SAIM&fontSize=46&fontColor=FFFFFF&fontAlignY=38&stroke=F0ABFC&strokeWidth=1&desc=FULL%20STACK%20DEVELOPER%20%C2%B7%20WEBSITE%20DEVELOPER%20%C2%B7%20AI%20AGENTS&descAlignY=60&descSize=16&descColor=FFFFFF&animation=twinkling" width="100%" alt="Header Banner" />
 </p>
 
 <p align="center">
