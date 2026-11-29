@@ -68,7 +68,7 @@
   • Database Infra : Microsoft SQL Server (SSMS), MySQL, phpMyAdmin, T-SQL Schema & Normalization
   • AI & Agentic   : Autonomous AI Agents, Google Antigravity, Prompt Engineering, AI Automations
   • Cloud & Host   : MonsterASP.NET Cloud Platform, Remote MS SQL, 256-bit SSL/HTTPS, GitHub Pages
-  • Certifications : HackerRank C# Certified · HackerRank SQL Certified · Google Developer Level 2
+  • Certifications : 6 Official Verified Credentials (HackerRank C# & SQL · Google Dev L2 · Kotlin · Android · Cloud)
   • Flagship Apps  : NGEOS (Live .NET 10 Platform) · TRADECORE (Enterprise SaaS Architecture)
 ╰──────────────────────────────────────────────────────────────────────────────────────────╯
 ```
@@ -373,16 +373,29 @@
   <a href="https://g.dev/syedmuhammadsaim" target="_blank">
     <img src="https://img.shields.io/badge/Google_Skills_Boost-Learning_Badge-EA4335?style=for-the-badge&logo=googlecloud&logoColor=white&labelColor=1A0F1F" alt="Google Learning Badge" />
   </a>
+  &nbsp;
+  <a href="https://linkedin.com/in/syed-muhammad-saim-a9ab47439" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Official_Network-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A0F1F" alt="LinkedIn Official Network" />
+  </a>
 </p>
 
 <div align="center">
 
-| Credential | Issuer | Verification ID / Entity | Status | Cryptographic Proof |
-| :--- | :--- | :--- | :--- | :--- |
-| **C# (Basic) Skills Certification** | HackerRank | Certificate ID: `FFB631D37EFE` | 🟢 Verified & Active | [Verify Credential ↗](https://www.hackerrank.com/certificates/ffb631d37efe) |
-| **SQL (Basic) Skills Certification** | HackerRank | Certificate ID: `7014B0BA5A7E` | 🟢 Verified & Active | [Verify Credential ↗](https://www.hackerrank.com/certificates/7014b0ba5a7e) |
-| **Google Developer Program Member** | Google for Developers | Public Profile: `syedmuhammadsaim` | 🟢 Verified (Level 2) | [View Official Profile ↗](https://g.dev/syedmuhammadsaim) |
-| **GitHub Developer Program** | GitHub Inc. | Registered Profile: `syedmuhammadsaim` | 🟢 Official Member | [View Profile Highlight ↗](https://github.com/syedmuhammadsaim) |
+| # | Official Credential | Issuer / Authority | Credential / Badge ID | Status | Cryptographic Proof |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **01** | **C# (Basic) Skills Certification** | HackerRank | Certificate ID: `FFB631D37EFE` | 🟢 Verified & Active | [Verify Credential ↗](https://www.hackerrank.com/certificates/ffb631d37efe) |
+| **02** | **SQL (Basic) Skills Certification** | HackerRank | Certificate ID: `7014B0BA5A7E` | 🟢 Verified & Active | [Verify Credential ↗](https://www.hackerrank.com/certificates/7014b0ba5a7e) |
+| **03** | **Google Developer Program Member** | Google for Developers | Public Profile: `syedmuhammadsaim` | 🟢 Verified (Level 2) | [View Official Profile ↗](https://g.dev/syedmuhammadsaim) |
+| **04** | **Kotlin Programming Certification** | Google Developers | Skill Badge: `syedmuhammadsaim` | 🟢 Verified & Active | [View Skill Badge ↗](https://g.dev/syedmuhammadsaim) |
+| **05** | **Android SDK Platform Tools** | Google Developers | Developer Badge: `syedmuhammadsaim` | 🟢 Verified & Active | [View Developer Badge ↗](https://g.dev/syedmuhammadsaim) |
+| **06** | **Google Skills Boost Learning Badge** | Google Cloud / Developers | Learning Badge (Level 2) | 🟢 Verified & Active | [View Learning Badge ↗](https://g.dev/syedmuhammadsaim) |
+
+<br />
+
+| # | Professional Network &amp; Industry Registry | Organization | Entity Identifier | Status | Official Registry Link |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **01** | **LinkedIn Professional Network** | LinkedIn Corporation | Profile: `syed-muhammad-saim-a9ab47439` | 🟢 Connected | [Connect on LinkedIn ↗](https://linkedin.com/in/syed-muhammad-saim-a9ab47439) |
+| **02** | **GitHub Developer Program** | GitHub Inc. | Registered Profile: `syedmuhammadsaim` | 🟢 Official Member | [View Profile Highlight ↗](https://github.com/syedmuhammadsaim) |
 
 </div>
 
