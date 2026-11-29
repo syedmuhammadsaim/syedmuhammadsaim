@@ -263,6 +263,10 @@
     <img src="https://img.shields.io/badge/HackerRank-C%23_(Basic)_Certified-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=1A0F1F" alt="HackerRank C# Basic Certified" />
   </a>
   &nbsp;
+  <a href="https://www.hackerrank.com/certificates/7014b0ba5a7e" target="_blank">
+    <img src="https://img.shields.io/badge/HackerRank-SQL_(Basic)_Certified-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=1A0F1F" alt="HackerRank SQL Basic Certified" />
+  </a>
+  &nbsp;
   <a href="https://g.dev/syedmuhammadsaim" target="_blank">
     <img src="https://img.shields.io/badge/Google_Developer_Program-Verified_Member-4285F4?style=for-the-badge&logo=google&logoColor=white&labelColor=1A0F1F" alt="Google Developer Member" />
   </a>
