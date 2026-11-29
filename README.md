@@ -73,11 +73,11 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A0F1F,50:A21CAF,100:1A0F1F&height=2" width="100%" alt="divider" />
 </p>
 
-<!-- ============================== FEATURED PROJECT ============================== -->
-<h2 align="center">FEATURED ENGINEERING PROJECT</h2>
+<!-- ============================== FEATURED PROJECTS ============================== -->
+<h2 align="center">FEATURED ENTERPRISE SOFTWARE PROJECTS</h2>
 
 <h3 align="center">
-  <a href="https://github.com/syedmuhammadsaim/NGEOS">NGEOS &mdash; Next-Generation NGO &amp; Welfare Platform</a>
+  01 &nbsp;|&nbsp; <a href="https://github.com/syedmuhammadsaim/NGEOS">NGEOS &mdash; Next-Generation NGO &amp; Welfare Platform</a>
 </h3>
 
 <p align="center">
@@ -99,6 +99,32 @@
 | **Authentication** | Google OAuth 2.0 Single Sign-On, Cookie Auth, Firebase Phone SMS OTP Verification |
 | **Core Modules** | Dynamic Charity Campaigns, Islamic Smart Zakat Calculator, Instant Digital Donations & Receipts, Full Admin Portal |
 | **Cloud Hosting** | MonsterASP.NET Cloud Platform with 256-bit Let's Encrypt SSL & Remote MS SQL |
+
+</div>
+
+<br />
+
+<h3 align="center">
+  02 &nbsp;|&nbsp; <a href="https://github.com/syedmuhammadsaim/TRADECORE">TRADECORE &mdash; Enterprise Multi-Tenant SaaS Platform</a>
+</h3>
+
+<p align="center">
+  <a href="https://github.com/syedmuhammadsaim/TRADECORE">
+    <img src="https://img.shields.io/badge/SOURCE%20CODE-701A75?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0F1F" alt="GitHub Repo" />
+  </a>
+  <img src="https://img.shields.io/badge/ARCHITECTURE-MULTI--TENANT%20SAAS-701A75?style=for-the-badge&logo=django&logoColor=white&labelColor=1A0F1F" alt="Architecture" />
+  <img src="https://img.shields.io/badge/SECURITY-STRICT%20ISOLATION%20%26%20RBAC-701A75?style=for-the-badge&logo=auth0&logoColor=white&labelColor=1A0F1F" alt="Security" />
+</p>
+
+<div align="center">
+
+| Category | Implementation Highlights |
+| :--- | :--- |
+| **Architecture** | Python 3.14+, Django 6.1+, Django REST Framework (DRF), Multi-Tenant Scoped ORM |
+| **Frontend & UX** | Responsive Enterprise Dashboard, Custom CSS3 Theme, Vanilla JS Engine, Chart.js Analytics |
+| **Point of Sale (POS)** | Real-Time Cashier Register, Barcode Scanner Integration, Split Tenders, Thermal PDF Receipts |
+| **Core Modules** | Multi-Warehouse Stock Movement Ledger, Double-Entry Financial Accounting, P&L Statements, SLA Support Desk |
+| **SaaS & Billing** | Multi-Tier Subscriptions (Free / Growth / Enterprise), Dynamic Resource Quota Gauges, Platform Super Admin |
 
 </div>
 
@@ -310,6 +336,17 @@
     <img src="https://img.shields.io/badge/Google_Skills_Boost-Learning_Badge-EA4335?style=for-the-badge&logo=googlecloud&logoColor=white&labelColor=1A0F1F" alt="Google Learning Badge" />
   </a>
 </p>
+
+<div align="center">
+
+| Credential | Issuer | Verification ID / Entity | Status | Cryptographic Proof |
+| :--- | :--- | :--- | :--- | :--- |
+| **C# (Basic) Skills Certification** | HackerRank | Certificate ID: `FFB631D37EFE` | 🟢 Verified & Active | [Verify Credential ↗](https://www.hackerrank.com/certificates/ffb631d37efe) |
+| **SQL (Basic) Skills Certification** | HackerRank | Certificate ID: `7014B0BA5A7E` | 🟢 Verified & Active | [Verify Credential ↗](https://www.hackerrank.com/certificates/7014b0ba5a7e) |
+| **Google Developer Program Member** | Google for Developers | Public Profile: `syedmuhammadsaim` | 🟢 Verified (Level 2) | [View Official Profile ↗](https://g.dev/syedmuhammadsaim) |
+| **GitHub Developer Program** | GitHub Inc. | Registered Profile: `syedmuhammadsaim` | 🟢 Official Member | [View Profile Highlight ↗](https://github.com/syedmuhammadsaim) |
+
+</div>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A0F1F,50:D946EF,100:1A0F1F&height=2" width="100%" alt="divider" />
