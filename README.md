@@ -1,23 +1,23 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,55:2A2110,100:B8962E&height=230&section=header&text=SYED%20MUHAMMAD%20SAIM&fontSize=44&fontColor=F5E6B3&fontAlignY=40&desc=WEBSITE%20DEVELOPER%20%C2%B7%20AI%20AGENTS&descAlignY=62&descSize=17&descColor=D4AF37&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:18181B,100:3F3F46&height=230&section=header&text=SYED%20MUHAMMAD%20SAIM&fontSize=44&fontColor=F3F4F6&fontAlignY=40&desc=WEBSITE%20DEVELOPER%20%C2%B7%20AI%20AGENTS&descAlignY=62&descSize=17&descColor=A1A1AA&animation=fadeIn" width="100%" alt="Header Banner" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=1200&color=D4AF37&center=true&vCenter=true&width=600&lines=Website+Developer;AI+Agents" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=1200&color=D4D4D8&center=true&vCenter=true&width=600&lines=Website+Developer;AI+Agents" alt="Typing Animation" />
 </p>
 
 <p align="center">
   <a href="mailto:syedmuhammadsaim.contact@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-B8962E?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-3F3F46?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A" alt="Email" />
   </a>
   <a href="https://github.com/syedmuhammadsaim">
-    <img src="https://img.shields.io/badge/GITHUB-D4AF37?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-3F3F46?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A" alt="GitHub" />
   </a>
   <a href="https://ngeos.runasp.net" target="_blank">
-    <img src="https://img.shields.io/badge/LIVE%20PROJECT-2F6B4F?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0A0A0A" alt="Live Project" />
+    <img src="https://img.shields.io/badge/LIVE%20PROJECT-3F3F46?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0A0A0A" alt="Live Project" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=syedmuhammadsaim&style=for-the-badge&color=D4AF37&labelColor=0A0A0A&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=syedmuhammadsaim&style=for-the-badge&color=52525B&labelColor=0A0A0A&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 <br />
@@ -37,7 +37,7 @@
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:B8962E,100:0A0A0A&height=2" width="100%" alt="divider" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:71717A,100:0A0A0A&height=2" width="100%" alt="divider" />
 </p>
 
 <!-- ============================== FEATURED PROJECT ============================== -->
@@ -49,12 +49,12 @@
 
 <p align="center">
   <a href="https://ngeos.runasp.net" target="_blank">
-    <img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-B8962E?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0A0A0A" alt="Live Demo" />
+    <img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-3F3F46?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0A0A0A" alt="Live Demo" />
   </a>
   <a href="https://github.com/syedmuhammadsaim/NGEOS">
-    <img src="https://img.shields.io/badge/SOURCE%20CODE-D4AF37?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A" alt="Source Code" />
+    <img src="https://img.shields.io/badge/SOURCE%20CODE-3F3F46?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A" alt="Source Code" />
   </a>
-  <img src="https://img.shields.io/badge/SSL-SECURED%20HTTPS-2F6B4F?style=for-the-badge&logo=letsencrypt&logoColor=white&labelColor=0A0A0A" alt="SSL" />
+  <img src="https://img.shields.io/badge/SSL-SECURED%20HTTPS-3F3F46?style=for-the-badge&logo=letsencrypt&logoColor=white&labelColor=0A0A0A" alt="SSL" />
 </p>
 
 <div align="center">
@@ -70,7 +70,7 @@
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:D4AF37,100:0A0A0A&height=2" width="100%" alt="divider" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:D4D4D8,100:0A0A0A&height=2" width="100%" alt="divider" />
 </p>
 
 <!-- ============================== SKILLS ============================== -->
@@ -129,10 +129,10 @@
 <h3>04 &nbsp;|&nbsp; DATABASE ARCHITECTURE &amp; MANAGEMENT</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MICROSOFT%20SQL%20SERVER-262626?style=for-the-badge&logo=microsoftsqlserver&logoColor=white&labelColor=0A0A0A" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/SSMS-B8962E?style=for-the-badge&logo=microsoft&logoColor=white&labelColor=0A0A0A" alt="SSMS" />
-  <img src="https://img.shields.io/badge/MYSQL-262626?style=for-the-badge&logo=mysql&logoColor=white&labelColor=0A0A0A" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PHPMYADMIN-262626?style=for-the-badge&logo=php&logoColor=white&labelColor=0A0A0A" alt="phpMyAdmin" />
+  <img src="https://img.shields.io/badge/MICROSOFT%20SQL%20SERVER-3F3F46?style=for-the-badge&logo=microsoftsqlserver&logoColor=white&labelColor=0A0A0A" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/SSMS-3F3F46?style=for-the-badge&logo=microsoft&logoColor=white&labelColor=0A0A0A" alt="SSMS" />
+  <img src="https://img.shields.io/badge/MYSQL-3F3F46?style=for-the-badge&logo=mysql&logoColor=white&labelColor=0A0A0A" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PHPMYADMIN-3F3F46?style=for-the-badge&logo=php&logoColor=white&labelColor=0A0A0A" alt="phpMyAdmin" />
 </p>
 
 | Platform | Core Capabilities |
@@ -145,9 +145,9 @@
 <h3>05 &nbsp;|&nbsp; ARTIFICIAL INTELLIGENCE &amp; AGENTIC ENGINEERING</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%20AGENTS-B8962E?style=for-the-badge&labelColor=0A0A0A" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/PROMPT%20ENGINEERING-D4AF37?style=for-the-badge&labelColor=0A0A0A" alt="Prompt Engineering" />
-  <img src="https://img.shields.io/badge/AI%20AUTOMATION-C9A227?style=for-the-badge&labelColor=0A0A0A" alt="AI Automation" />
+  <img src="https://img.shields.io/badge/AI%20AGENTS-3F3F46?style=for-the-badge&labelColor=0A0A0A" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/PROMPT%20ENGINEERING-3F3F46?style=for-the-badge&labelColor=0A0A0A" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/AI%20AUTOMATION-3F3F46?style=for-the-badge&labelColor=0A0A0A" alt="AI Automation" />
 </p>
 
 | Area | Expertise |
@@ -212,17 +212,17 @@
 | **Application Security** | Advanced threat modeling, encryption standards, zero-trust patterns. |
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:B8962E,100:0A0A0A&height=2" width="100%" alt="divider" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:71717A,100:0A0A0A&height=2" width="100%" alt="divider" />
 </p>
 
 <!-- ============================== ANALYTICS ============================== -->
 <h2 align="center">GITHUB ANALYTICS</h2>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=syedmuhammadsaim&hide_border=true&border_radius=12&background=0A0A0A&ring=D4AF37&fire=D4AF37&currStreakNum=F5E6B3&sideNums=F5E6B3&currStreakLabel=D4AF37&sideLabels=9CA3AF&dates=9CA3AF" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=syedmuhammadsaim&hide_border=true&border_radius=12&background=0A0A0A&ring=D4D4D8&fire=D4D4D8&currStreakNum=F3F4F6&sideNums=F3F4F6&currStreakLabel=D4D4D8&sideLabels=9CA3AF&dates=9CA3AF" alt="GitHub Streak" />
   <br /><br />
-  <img src="https://github-readme-stats.vercel.app/api?username=syedmuhammadsaim&show_icons=true&hide_border=true&border_radius=12&title_color=D4AF37&icon_color=D4AF37&text_color=D1D5DB&bg_color=0A0A0A&count_private=true" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedmuhammadsaim&layout=compact&hide_border=true&border_radius=12&title_color=D4AF37&text_color=D1D5DB&bg_color=0A0A0A" alt="Top Languages" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=syedmuhammadsaim&show_icons=true&hide_border=true&border_radius=12&title_color=D4D4D8&icon_color=D4D4D8&text_color=D1D5DB&bg_color=0A0A0A&count_private=true" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedmuhammadsaim&layout=compact&hide_border=true&border_radius=12&title_color=D4D4D8&text_color=D1D5DB&bg_color=0A0A0A" alt="Top Languages" height="170" />
 </div>
 
 <br />
@@ -242,11 +242,11 @@
 <h3 align="center">GITHUB ACHIEVEMENTS &amp; TROPHIES</h3>
 
 <div align="center">
-  <img src="https://trophy.ryglcloud.net/?username=syedmuhammadsaim&theme=gruvbox&no-frame=false&margin-w=4" alt="GitHub Trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=syedmuhammadsaim&theme=chalk&no-frame=false&margin-w=4" alt="GitHub Trophies" />
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:D4AF37,100:0A0A0A&height=2" width="100%" alt="divider" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:D4D4D8,100:0A0A0A&height=2" width="100%" alt="divider" />
 </p>
 
 <!-- ============================== CONNECT ============================== -->
@@ -254,13 +254,13 @@
 
 <p align="center">
   <a href="https://github.com/syedmuhammadsaim">
-    <img src="https://img.shields.io/badge/GITHUB-D4AF37?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-3F3F46?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A" alt="GitHub" />
   </a>
   <a href="mailto:syedmuhammadsaim.contact@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-B8962E?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-3F3F46?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A" alt="Email" />
   </a>
   <a href="https://ngeos.runasp.net" target="_blank">
-    <img src="https://img.shields.io/badge/LIVE%20PORTFOLIO%20PROJECT-2F6B4F?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0A0A0A" alt="Live Demo" />
+    <img src="https://img.shields.io/badge/LIVE%20PORTFOLIO%20PROJECT-3F3F46?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0A0A0A" alt="Live Demo" />
   </a>
 </p>
 
@@ -269,5 +269,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,55:2A2110,100:B8962E&height=140&reversal=true&section=footer" width="100%" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:18181B,100:3F3F46&height=140&reversal=true&section=footer" width="100%" alt="Footer Banner" />
 </p>
