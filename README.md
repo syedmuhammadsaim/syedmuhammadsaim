@@ -320,7 +320,7 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=syedmuhammadsaim&hide_border=true&border_radius=12&background=1A0F1F&ring=D946EF&fire=D946EF&currStreakNum=F3F4F6&sideNums=F3F4F6&currStreakLabel=D946EF&sideLabels=9CA3AF&dates=9CA3AF" alt="GitHub Streak" />
   <br /><br />
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=syedmuhammadsaim&show_icons=true&hide_border=true&border_radius=12&title_color=D946EF&icon_color=D946EF&text_color=D1D5DB&bg_color=1A0F1F&count_private=true" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=syedmuhammadsaim&show_icons=true&hide_border=true&border_radius=12&title_color=D946EF&icon_color=D946EF&text_color=D1D5DB&bg_color=1A0F1F&count_private=true&rank_icon=github" alt="GitHub Stats" height="170" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedmuhammadsaim&layout=compact&hide_border=true&border_radius=12&title_color=D946EF&text_color=D1D5DB&bg_color=1A0F1F" alt="Top Languages" height="170" />
 </div>
 
