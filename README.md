@@ -68,7 +68,7 @@
   • AI & Agentic   : Autonomous AI Agents, Google Antigravity, Prompt Engineering, AI Automations
   • Cloud & Host   : MonsterASP.NET Cloud Platform, Remote MS SQL, 256-bit SSL/HTTPS, GitHub Pages
   • Certifications : 6 Official Verified Credentials (HackerRank C# & SQL · Google Dev L2 · Kotlin · Android · Cloud)
-  • Flagship Apps  : NGEOS (Live .NET 10 Platform) · TRADECORE (Enterprise SaaS Architecture)
+  • Flagship Apps  : NGEOS (Live .NET 10 Platform) · CODE-SCOPE (Live Python Project Intelligence Analyzer)
 ╰──────────────────────────────────────────────────────────────────────────────────────────╯
 ```
 
@@ -110,26 +110,28 @@
 <br />
 
 <h3 align="center">
-  02 &nbsp;|&nbsp; <a href="https://github.com/syedmuhammadsaim/TRADECORE">TRADECORE &mdash; Enterprise Multi-Tenant SaaS Platform</a>
+  02 &nbsp;|&nbsp; <a href="https://github.com/syedmuhammadsaim/CODE-SCOPE">CODE-SCOPE &mdash; All-in-One ZIP &amp; GitHub Project Intelligence Analyzer</a>
 </h3>
 
 <p align="center">
-  <a href="https://github.com/syedmuhammadsaim/TRADECORE">
+  <a href="https://code-scope-production.up.railway.app" target="_blank">
+    <img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-701A75?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1A0F1F" alt="Live Demo" />
+  </a>
+  <a href="https://github.com/syedmuhammadsaim/CODE-SCOPE">
     <img src="https://img.shields.io/badge/SOURCE%20CODE-701A75?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0F1F" alt="GitHub Repo" />
   </a>
-  <img src="https://img.shields.io/badge/ARCHITECTURE-MULTI--TENANT%20SAAS-701A75?style=for-the-badge&logo=django&logoColor=white&labelColor=1A0F1F" alt="Architecture" />
-  <img src="https://img.shields.io/badge/SECURITY-STRICT%20ISOLATION%20%26%20RBAC-701A75?style=for-the-badge&logo=auth0&logoColor=white&labelColor=1A0F1F" alt="Security" />
+  <img src="https://img.shields.io/badge/ENGINE-FASTAPI%20%2B%20PYTHON-701A75?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=1A0F1F" alt="FastAPI" />
 </p>
 
 <div align="center">
 
 | Category | Implementation Highlights |
 | :--- | :--- |
-| **Architecture** | Python 3.14+, Django 6.1+, Django REST Framework (DRF), Multi-Tenant Scoped ORM |
-| **Frontend & UX** | Responsive Enterprise Dashboard, Custom CSS3 Theme, Vanilla JS Engine, Chart.js Analytics |
-| **Point of Sale (POS)** | Real-Time Cashier Register, Barcode Scanner Integration, Split Tenders, Thermal PDF Receipts |
-| **Core Modules** | Multi-Warehouse Stock Movement Ledger, Double-Entry Financial Accounting, P&L Statements, SLA Support Desk |
-| **SaaS & Billing** | Multi-Tier Subscriptions (Free / Growth / Enterprise), Dynamic Resource Quota Gauges, Platform Super Admin |
+| **Architecture** | Python 3.10+, FastAPI, Uvicorn, Jinja2 server-rendered UI, containerised with Docker on Railway |
+| **Frontend & UX** | Single-page analyzer dashboard, Chart.js stack donut, Mobile-First responsive layout, zero-login flow |
+| **Input Modes** | Drag-and-drop `.zip` upload (up to 150 MB) or any public GitHub repository URL, with zip-slip & archive-bomb guards |
+| **Core Modules** | Folder/File/LOC & comment counts, 35+ languages, dependency parsing, API & database signals, AI-vs-Human code estimator |
+| **Security & Output** | Hardcoded-secret scanner (AWS, GitHub, Stripe, private keys), quality score `A+` to `D`, one-click PDF & JSON export |
 
 </div>
 
@@ -142,7 +144,7 @@
 
 | What Companies &amp; Clients Look For | What I Deliver (Proven In Production) | Live Verified Proof |
 | :--- | :--- | :--- |
-| **"Can you engineer a full SaaS from scratch?"** | **Multi-Tenant SaaS with POS & Accounting**<br>Strict tenant isolation, user tier quotas, cashier POS, inventory ledger, and automated P&L reporting. | [`TRADECORE` SaaS Engine ↗](https://github.com/syedmuhammadsaim/TRADECORE) |
+| **"Can you ship a secure, high-performance analysis tool?"** | **Static Code Intelligence Engine**<br>Safe archive extraction, 35+ language detection, dependency and API mapping, secret scanning, and AI-vs-human code scoring. | [Live Tool: `code-scope` ↗](https://code-scope-production.up.railway.app) |
 | **"Can you build a high-security .NET portal?"** | **Enterprise .NET 10 Clean Architecture**<br>Google OAuth 2.0 Single Sign-On, Firebase Phone OTP, dynamic campaigns, and 256-bit SSL cloud hosting. | [Live Website: `ngeos.runasp.net` ↗](https://ngeos.runasp.net) |
 | **"Will our financial and database records be safe?"** | **ACID-Compliant Relational Data (1NF–3NF)**<br>Zero float for money, high-precision Decimal calculations, optimized T-SQL stored procedures, and secure EF Core. | [HackerRank SQL Certified: `7014B0BA5A7E` ↗](https://www.hackerrank.com/certificates/7014b0ba5a7e) |
 | **"Is your technical skill verified by industry leaders?"** | **Official Verified Big-Tech Credentials**<br>HackerRank C# Certified, HackerRank SQL Certified, Google Developer Program Member (Level 2). | [HackerRank C# Certified: `FFB631D37EFE` ↗](https://www.hackerrank.com/certificates/ffb631d37efe) |
