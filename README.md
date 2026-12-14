@@ -42,7 +42,12 @@ Status        : Open to work
 </p>
 
 <!-- ============================== FEATURED PROJECTS ============================== -->
+
+<br />
+
 <h2 align="center">FEATURED ENTERPRISE SOFTWARE PROJECTS</h2>
+
+<br />
 
 <h3 align="center"><a href="https://github.com/syedmuhammadsaim/NGEOS">01 | NGEOS — Next-Generation NGO & Welfare Platform</a></h3>
 
@@ -59,6 +64,8 @@ Status        : Open to work
 | **Authentication** | Google OAuth 2.0 single sign-on, cookie auth, Firebase phone SMS OTP verification |
 | **Core Modules** | Dynamic charity campaigns, Islamic smart Zakat calculator, instant digital donations & receipts, full admin portal |
 | **Cloud Hosting** | MonsterASP.NET cloud platform with 256-bit Let's Encrypt SSL and remote MS SQL |
+
+<br />
 
 <h3 align="center"><a href="https://github.com/syedmuhammadsaim/CODE-SCOPE">02 | CODE-SCOPE — All-in-One ZIP & GitHub Project Intelligence Analyzer</a></h3>
 
@@ -79,6 +86,7 @@ Status        : Open to work
 <br />
 
 <!-- ============================== CLIENT SOLUTIONS ============================== -->
+
 <h2 align="center">💼 ENTERPRISE CLIENT SOLUTIONS &amp; HIRING ADVANTAGE</h2>
 
 | What Companies & Clients Look For | What I Deliver (Proven In Production) | Live Verified Proof |
@@ -103,7 +111,12 @@ Status        : Open to work
 </p>
 
 <!-- ============================== SKILLS ============================== -->
+
+<br />
+
 <h2 align="center">PROFESSIONAL SKILLS &amp; COMPETENCIES</h2>
+
+<br />
 
 <h3 align="center">01 | Core Programming Languages</h3>
 
@@ -119,6 +132,8 @@ Status        : Open to work
 | **SQL (T-SQL)** | Query optimization, stored procedures, schema modeling, relational integrity. |
 | **HTML5 & CSS3** | Semantic structure, flexbox/grid layouts, responsive typography. |
 
+<br />
+
 <h3 align="center">02 | .NET & Enterprise Backend Development</h3>
 
 <p align="center"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" alt=".NET Ecosystem" /></p>
@@ -130,6 +145,8 @@ Status        : Open to work
 | **RESTful API Engineering** | Scalable HTTP endpoints, JSON serialization, OpenAPI/Swagger specifications. |
 | **Authentication & Security** | Cookie authentication, session management, claims-based authorization, Google OAuth 2.0. |
 | **Enterprise CRUD Workflows** | Repository patterns, business validation layers, automated email triggers. |
+
+<br />
 
 <h3 align="center">03 | Modern Frontend Engineering</h3>
 
@@ -144,6 +161,8 @@ Status        : Open to work
 | **Interactive UI Development** | Modal dialogs, real-time calculators, client-side input validation, smooth transitions. |
 | **Progressive Web Apps (PWA)** | Web manifests, service workers, offline caching, native desktop installability. |
 
+<br />
+
 <h3 align="center">04 | Database Architecture & Management</h3>
 
 <p align="center">
@@ -157,6 +176,8 @@ Status        : Open to work
 | :--- | :--- |
 | **Microsoft SQL Server & SSMS** | Relational database design, normalization (1NF–3NF), primary and foreign keys, complex joins, indexes, stored procedures, EF Core migrations, automated backup and recovery. |
 | **MySQL & XAMPP Ecosystem** | Relational schema design, phpMyAdmin administration, PDO prepared statements, SQL queries and indexing, database export/import. |
+
+<br />
 
 <h3 align="center">05 | Artificial Intelligence & Agentic Engineering</h3>
 
@@ -174,6 +195,8 @@ Status        : Open to work
 | **Creative Content Generation** | AI-driven copywriting, automated graphic asset generation, video workflows. |
 | **Specialized AI Tooling** | Hands-on experience with **Google Antigravity, OpenCode, Kilo Code, Manus AI, Google Flow, Botpress, Make.com**. |
 
+<br />
+
 <h3 align="center">06 | Software & Business Domain Solutions</h3>
 
 | Domain | Expertise |
@@ -182,6 +205,8 @@ Status        : Open to work
 | **Institutional Management** | NGO alliances, school/student information systems, automated fee portals. |
 | **Executive Admin Dashboards** | Real-time analytics, user privilege assignment, auditing logs. |
 | **Security & Integrations** | Google OAuth 2.0, Firebase phone OTP, Gmail SMTP, Brevo Mailer, payment gateways. |
+
+<br />
 
 <h3 align="center">07 | Development Tools & IDEs</h3>
 
@@ -194,6 +219,8 @@ Status        : Open to work
 | **API Testing** | Postman (request collections, environment variables, contract testing). |
 | **Local Servers** | SQL Server Management Studio (SSMS), XAMPP server. |
 
+<br />
+
 <h3 align="center">08 | Cloud, Deployment & Hosting</h3>
 
 | Area | Expertise |
@@ -202,6 +229,8 @@ Status        : Open to work
 | **Static & Documentation Hosting** | GitHub Pages (`gh-pages`). |
 | **Domain & SSL Lifecycle** | DNS configuration, automated Let's Encrypt 256-bit SSL installation, forced HTTPS redirects. |
 | **Database Deployment** | Remote cloud database initialization, T-SQL migration deployment. |
+
+<br />
 
 <h3 align="center">09 | Active Research & Continuous Learning</h3>
 
@@ -220,6 +249,9 @@ Status        : Open to work
 </p>
 
 <!-- ============================== ANALYTICS ============================== -->
+
+<br />
+
 <h2 align="center">GITHUB ANALYTICS</h2>
 
 <p align="center">
@@ -231,6 +263,8 @@ Status        : Open to work
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=syedmuhammadsaim&layout=compact&hide_border=true&border_radius=12&title_color=D946EF&text_color=D1D5DB&bg_color=1A0F1F" alt="Top Languages" height="170" />
 </p>
 
+<br />
+
 <h3 align="center">CONTINUOUS CONTRIBUTION ACTIVITY</h3>
 
 <p align="center">
@@ -241,11 +275,15 @@ Status        : Open to work
   </picture>
 </p>
 
+<br />
+
 <h3 align="center">GITHUB ACHIEVEMENTS &amp; TROPHIES</h3>
 
 <p align="center">
   <img src="https://trophy.ryglcloud.net/?username=syedmuhammadsaim&theme=dracula&no-frame=false&margin-w=4" alt="GitHub Trophies" />
 </p>
+
+<br />
 
 <h3 align="center">OFFICIAL VERIFIED CERTIFICATIONS &amp; BADGES</h3>
 
@@ -284,6 +322,9 @@ Status        : Open to work
 </p>
 
 <!-- ============================== CONNECT ============================== -->
+
+<br />
+
 <h2 align="center">CONNECT &amp; COLLABORATE</h2>
 
 <p align="center">
