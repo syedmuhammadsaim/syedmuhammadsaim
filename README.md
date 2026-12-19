@@ -85,6 +85,24 @@ Status        : Open to work
 
 <br />
 
+<h3 align="center"><a href="https://github.com/syedmuhammadsaim/MAP-MIND">03 | MAP-MIND — AI Visual Planning &amp; Diagram Generation Workspace</a></h3>
+
+<p align="center">
+  <a href="https://map-mind-production.up.railway.app" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-701A75?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1A0F1F" alt="Live Demo" /></a>
+  <a href="https://github.com/syedmuhammadsaim/MAP-MIND"><img src="https://img.shields.io/badge/SOURCE%20CODE-701A75?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0F1F" alt="GitHub Repo" /></a>
+  <img src="https://img.shields.io/badge/ENGINE-REACT%20%2B%20GEMINI%20AI-701A75?style=for-the-badge&logo=react&logoColor=white&labelColor=1A0F1F" alt="React and Gemini AI" />
+</p>
+
+| Category | Implementation Highlights |
+| :--- | :--- |
+| **Architecture** | React 19 + Vite SPA, ASP.NET Core Web API (.NET 10), Entity Framework Core, SQLite on Railway / SQL Server locally, Docker container |
+| **Frontend & UX** | Interactive React Flow canvas, six diagram types, guest workspace with zero-login flow, installable PWA, responsive mobile-first layout |
+| **AI Engine** | Server-side Gemini API generation, review-first improve and explain suggestions, strict JSON schema, server-side diagram validation |
+| **Core Modules** | Flowcharts, mind maps, process diagrams, decision trees, study plans and project workflows, drag-and-drop editing, undo/redo, project search |
+| **Export & Storage** | PNG, SVG and PDF export, JSON project import/export, guest-scoped saved projects, persistent SQLite volume, per-route SEO metadata |
+
+<br />
+
 <!-- ============================== CLIENT SOLUTIONS ============================== -->
 
 <h2 align="center">💼 ENTERPRISE CLIENT SOLUTIONS &amp; HIRING ADVANTAGE</h2>
