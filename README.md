@@ -103,6 +103,24 @@ Status        : Open to work
 
 <br />
 
+<h3 align="center"><a href="https://github.com/syedmuhammadsaim/AIDEN">04 | AIDEN — AI Chat Assistant</a></h3>
+
+<p align="center">
+  <a href="https://aiden-76b0b.web.app" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-701A75?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1A0F1F" alt="Live Demo" /></a>
+  <a href="https://github.com/syedmuhammadsaim/AIDEN"><img src="https://img.shields.io/badge/SOURCE%20CODE-701A75?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0F1F" alt="GitHub Repo" /></a>
+  <img src="https://img.shields.io/badge/ENGINE-REACT%20%2B%20MULTI%20AI-701A75?style=for-the-badge&logo=react&logoColor=white&labelColor=1A0F1F" alt="React and Multi AI" />
+</p>
+
+| Category | Implementation Highlights |
+| :--- | :--- |
+| **Architecture** | React 19 + Vite SPA, JavaScript, Firebase Hosting, Google Authentication and Firestore cloud chat storage |
+| **Frontend & UX** | Responsive chat workspace, history sidebar with search and date groups, themes, incognito mode, mobile-first layout |
+| **AI Engine** | Google Gemini first with automatic Groq and OpenRouter fallback, streaming replies, configurable models, system prompt, temperature and verbosity |
+| **Core Modules** | Multi-provider chat, guest and Google-authenticated history, cloud sync, companion setup, conversation rename/delete/clear, edit, resend, regenerate and stop |
+| **Security & Output** | Google OAuth sign-in, owner-only Firestore rules, local guest storage, Markdown and code highlighting, SEO metadata, sitemap, robots.txt, JSON-LD and social cards |
+
+<br />
+
 <!-- ============================== CLIENT SOLUTIONS ============================== -->
 
 <h2 align="center">💼 ENTERPRISE CLIENT SOLUTIONS &amp; HIRING ADVANTAGE</h2>
