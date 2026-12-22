@@ -121,6 +121,24 @@ Status        : Open to work
 
 <br />
 
+<h3 align="center"><a href="https://github.com/syedmuhammadsaim/RYDER-CALLIX">05 | RYDER-CALLIX — Real-Time Voice Assistant</a></h3>
+
+<p align="center">
+  <a href="https://ryder-callix-942g8x.freebuff.site" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-701A75?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1A0F1F" alt="Live Demo" /></a>
+  <a href="https://github.com/syedmuhammadsaim/RYDER-CALLIX"><img src="https://img.shields.io/badge/SOURCE%20CODE-701A75?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0F1F" alt="GitHub Repo" /></a>
+  <img src="https://img.shields.io/badge/ENGINE-REACT%20%2B%20FASTAPI-701A75?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=1A0F1F" alt="React and FastAPI" />
+</p>
+
+| Category | Implementation Highlights |
+| :--- | :--- |
+| **Architecture** | React 19 + Vite PWA frontend, FastAPI + Python backend, WebSocket real-time streaming, SQLite or PostgreSQL storage, Docker container and Render blueprint |
+| **Frontend & UX** | Voice-first single-page UI, clean voice dropdown with four named voices, live captions, call controls, installable desktop PWA with manifest and service worker |
+| **AI Engine** | Deepgram Nova-3 speech-to-text, Google Gemini English answers, Deepgram Aura-2 natural voices, Roman text guard for non-Latin scripts |
+| **Core Modules** | Live microphone streaming at 16 kHz PCM, barge-in auto stop, manual "Stop and listen" control, turn history, saved call records with transcript for signed-in users |
+| **Security & Output** | JWT and bcrypt authentication, secure environment variables, per-route SEO metadata, sitemap, robots.txt, JSON-LD and social cards |
+
+<br />
+
 <!-- ============================== CLIENT SOLUTIONS ============================== -->
 
 <h2 align="center">💼 ENTERPRISE CLIENT SOLUTIONS &amp; HIRING ADVANTAGE</h2>
