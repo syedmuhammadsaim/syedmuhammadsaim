@@ -32,7 +32,7 @@ Full Stack Developer · Website Developer · AI Agents
 saim@github:~$ cat profile.txt
 Role          : Full Stack Developer
 Focus         : Enterprise .NET, Python tools, AI-augmented workflows
-Flagship apps : NGEOS · CODE-SCOPE
+Flagship apps : NGEOS · CODE-SCOPE · MAP-MIND · AIDEN · RYDER-CALLIX
 Certifications: HackerRank C# & SQL · Google Developer Program (Level 2)
 Status        : Open to work
 ```
