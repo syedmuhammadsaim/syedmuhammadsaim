@@ -386,7 +386,6 @@ Status        : Open to work
   <a href="mailto:syedmuhammadsaim.contact@gmail.com"><img src="https://img.shields.io/badge/EMAIL-syedmuhammadsaim.contact-701A75?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1A0F1F" alt="Email" /></a>
   <a href="https://linkedin.com/in/syed-muhammad-saim-a9ab47439" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-syed--muhammad--saim-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A0F1F" alt="LinkedIn" /></a>
   <a href="https://github.com/syedmuhammadsaim"><img src="https://img.shields.io/badge/GITHUB-syedmuhammadsaim-701A75?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0F1F" alt="GitHub" /></a>
-  <a href="https://ngeos.runasp.net" target="_blank"><img src="https://img.shields.io/badge/LIVE%20WEBSITE-ngeos.runasp.net-2EC866?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1A0F1F" alt="Live Demo" /></a>
 </p>
 
 <p align="center"><b>DEVELOPMENT &nbsp;&bull;&nbsp; INNOVATION &nbsp;&bull;&nbsp; CONTINUOUS GROWTH</b></p>
