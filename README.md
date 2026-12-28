@@ -10,7 +10,7 @@
 <p align="center">
   <a href="mailto:syedmuhammadsaim.contact@gmail.com"><img src="https://img.shields.io/badge/EMAIL-701A75?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1A0F1F" alt="Email" /></a>
   <a href="https://wa.me/923378034564" target="_blank"><img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=1A0F1F" alt="WhatsApp" /></a>
-  <a href="https://linkedin.com/in/syed-muhammad-saim-a9ab47439" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A0F1F" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/syed-muhammad-saim-dev" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A0F1F" alt="LinkedIn" /></a>
   <a href="https://github.com/syedmuhammadsaim"><img src="https://img.shields.io/badge/GITHUB-701A75?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0F1F" alt="GitHub" /></a>
   <a href="https://ngeos.runasp.net" target="_blank"><img src="https://img.shields.io/badge/LIVE%20PROJECT-701A75?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1A0F1F" alt="Live Project" /></a>
   <a href="https://g.dev/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/GOOGLE%20DEVELOPER-701A75?style=for-the-badge&logo=google&logoColor=white&labelColor=1A0F1F" alt="Google Developer Profile" /></a>
@@ -160,7 +160,7 @@ Status        : Open to work
   &nbsp;
   <a href="mailto:syedmuhammadsaim.contact@gmail.com?subject=Project%20Inquiry%20/%20Engineering%20Opportunity"><img src="https://img.shields.io/badge/EMAIL%20INQUIRY-701A75?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1A0F1F" alt="Email Saim" /></a>
   &nbsp;
-  <a href="https://linkedin.com/in/syed-muhammad-saim-a9ab47439" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN%20NETWORK-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A0F1F" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/syed-muhammad-saim-dev" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN%20NETWORK-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A0F1F" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
@@ -357,7 +357,7 @@ Status        : Open to work
   &nbsp;
   <a href="https://g.dev/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/Google_Skills_Boost-Learning_Badge-EA4335?style=for-the-badge&logo=googlecloud&logoColor=white&labelColor=1A0F1F" alt="Google Learning Badge" /></a>
   &nbsp;
-  <a href="https://linkedin.com/in/syed-muhammad-saim-a9ab47439" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Official_Network-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A0F1F" alt="LinkedIn Official Network" /></a>
+  <a href="https://linkedin.com/in/syed-muhammad-saim-dev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Official_Network-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A0F1F" alt="LinkedIn Official Network" /></a>
 </p>
 
 | # | Official Credential | Issuer / Authority | Credential / Badge ID | Status | Verification Link |
@@ -371,7 +371,7 @@ Status        : Open to work
 
 | # | Professional Network & Industry Registry | Organization | Entity Identifier | Status | Official Registry Link |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **01** | **LinkedIn Professional Network** | LinkedIn Corporation | Profile: `syed-muhammad-saim-a9ab47439` | 🟢 Connected | [Connect on LinkedIn ↗](https://linkedin.com/in/syed-muhammad-saim-a9ab47439) |
+| **01** | **LinkedIn Professional Network** | LinkedIn Corporation | Profile: `syed-muhammad-saim-dev` | 🟢 Connected | [Connect on LinkedIn ↗](https://linkedin.com/in/syed-muhammad-saim-dev) |
 | **02** | **GitHub Developer Program** | GitHub Inc. | Registered profile: `syedmuhammadsaim` | 🟢 Official member | [View profile ↗](https://github.com/syedmuhammadsaim) |
 
 <p align="center">
@@ -387,7 +387,7 @@ Status        : Open to work
 <p align="center">
   <a href="https://wa.me/923378034564?text=Hi%20Saim%2C%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20connect." target="_blank"><img src="https://img.shields.io/badge/WHATSAPP-%2B92%20337%208034564-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=1A0F1F" alt="WhatsApp" /></a>
   <a href="mailto:syedmuhammadsaim.contact@gmail.com"><img src="https://img.shields.io/badge/EMAIL-syedmuhammadsaim.contact-701A75?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1A0F1F" alt="Email" /></a>
-  <a href="https://linkedin.com/in/syed-muhammad-saim-a9ab47439" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-syed--muhammad--saim-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A0F1F" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/syed-muhammad-saim-dev" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-syed--muhammad--saim--dev-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A0F1F" alt="LinkedIn" /></a>
   <a href="https://github.com/syedmuhammadsaim"><img src="https://img.shields.io/badge/GITHUB-syedmuhammadsaim-701A75?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0F1F" alt="GitHub" /></a>
 </p>
 
