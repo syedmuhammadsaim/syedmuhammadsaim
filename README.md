@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=1200&color=D946EF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;.NET+%26+Python+Engineer;AI+Agents+%26+Automation" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=1200&color=D946EF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;AI+Developer;AI+Agents+%26+Automation" alt="Typing Animation" />
 </p>
 
 <p align="center">
