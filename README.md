@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <i>"Passionate Full Stack Software Engineer specializing in enterprise-grade .NET architectures, relational database engineering, and modern AI-augmented workflows. Dedicated to engineering robust digital ecosystems that bridge community impact with modern technology."</i>
+  <i>"Full Stack and AI Developer building modern web applications, AI agents, and automation workflows with .NET, React, Python, and cloud databases. Dedicated to building reliable software that creates real impact for people and communities."</i>
 </p>
 
 <br />
@@ -31,7 +31,7 @@ Full Stack Developer · Website Developer · AI Agents
 
 saim@github:~$ cat profile.txt
 Role          : Full Stack Developer
-Focus         : Enterprise .NET, Python tools, AI-augmented workflows
+Focus         : Full Stack Development, AI Engineering, AI Agents & Automation
 Flagship apps : NGEOS · CODE-SCOPE · MAP-MIND · AIDEN · RYDER-CALLIX
 Certifications: HackerRank C# & SQL · Google Developer Program (Level 2)
 Status        : Open to work
@@ -61,7 +61,7 @@ Status        : Open to work
 | :--- | :--- |
 | **Architecture** | ASP.NET Core MVC (.NET 10), C#, Entity Framework Core, SQL Server, Clean Architecture |
 | **Frontend & UX** | Bootstrap 5, custom design system, responsive mobile-first layout, standalone Windows desktop app |
-| **Authentication** | Google OAuth 2.0 single sign-on, cookie auth, Firebase phone SMS OTP verification |
+| **Authentication** | Google OAuth 2.0 single sign-on, PBKDF2 password hashing, cookie and JWT auth |
 | **Core Modules** | Dynamic charity campaigns, Islamic smart Zakat calculator, instant digital donations & receipts, full admin portal |
 | **Cloud Hosting** | MonsterASP.NET cloud platform with 256-bit Let's Encrypt SSL and remote MS SQL |
 
@@ -146,7 +146,7 @@ Status        : Open to work
 | What Companies & Clients Look For | What I Deliver (Proven In Production) | Live Verified Proof |
 | :--- | :--- | :--- |
 | **"Can you ship a secure, high-performance analysis tool?"** | **Static Code Intelligence Engine (CODE-SCOPE)**<br>Safe archive extraction, 35+ language detection, dependency and API mapping, secret scanning, and AI-vs-human code scoring. | [Live Tool: `code-scope` ↗](https://code-scope-production.up.railway.app) |
-| **"Can you build a high-security .NET portal?"** | **Enterprise .NET 10 Clean Architecture (NGEOS)**<br>Google OAuth 2.0 single sign-on, Firebase phone OTP, dynamic campaigns, and 256-bit SSL cloud hosting. | [Live Website: `ngeos.runasp.net` ↗](https://ngeos.runasp.net) |
+| **"Can you build a high-security .NET portal?"** | **Enterprise .NET 10 Clean Architecture (NGEOS)**<br>Google OAuth 2.0 single sign-on, PBKDF2 password hashing, dynamic campaigns, and 256-bit SSL cloud hosting. | [Live Website: `ngeos.runasp.net` ↗](https://ngeos.runasp.net) |
 | **"Can you build a custom AI tool for our workflow?"** | **AI Visual Planning Workspace (MAP-MIND)**<br>React 19 + ASP.NET Core Web API (.NET 10), Gemini AI generation with server-side validation, six diagram types, interactive canvas, PNG/SVG/PDF/JSON export, installable PWA with zero-login flow, Docker + SQLite on Railway. | [Live App: `map-mind` ↗](https://map-mind-production.up.railway.app) |
 | **"Can you ship a reliable AI chat assistant?"** | **Multi-Provider AI Chat (AIDEN)**<br>Gemini first with automatic Groq and OpenRouter fallback, streaming replies, Google sign-in, owner-only Firestore rules, cloud-synced chat history, incognito mode, Markdown and code highlighting. | [Live App: `aiden` ↗](https://aiden-76b0b.web.app) |
 | **"Can you build a real-time voice AI product?"** | **Real-Time Voice Assistant (RYDER-CALLIX)**<br>React 19 PWA + FastAPI + Python backend, WebSocket streaming, barge-in interruption, four voices, live captions, installable desktop PWA, Docker. | [Live App: `ryder-callix` ↗](https://ryder-callix-942g8x.freebuff.site) |
@@ -261,7 +261,7 @@ Status        : Open to work
 | **Enterprise & Business Systems** | Scalable ERP, POS, and corporate management systems. |
 | **Institutional Management** | NGO alliances, school/student information systems, automated fee portals. |
 | **Executive Admin Dashboards** | Real-time analytics, user privilege assignment, auditing logs. |
-| **Security & Integrations** | Google OAuth 2.0, Firebase phone OTP, Gmail SMTP, Brevo Mailer, payment gateways. |
+| **Security & Integrations** | Google OAuth 2.0, PBKDF2 password hashing, Gmail SMTP, Brevo Mailer, payment gateways. |
 
 <br />
 
