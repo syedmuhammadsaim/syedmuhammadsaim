@@ -58,95 +58,153 @@ Status        : Open to work
 
 <h2 align="center">FLAGSHIP SYSTEMS</h2>
 
-<br />
+<p align="center">
+  <a href="#ngeos"><b>NGEOS</b></a> &nbsp;&middot;&nbsp;
+  <a href="#code-scope"><b>CODE-SCOPE</b></a> &nbsp;&middot;&nbsp;
+  <a href="#map-mind"><b>MAP-MIND</b></a> &nbsp;&middot;&nbsp;
+  <a href="#aiden"><b>AIDEN</b></a> &nbsp;&middot;&nbsp;
+  <a href="#ryder-callix"><b>RYDER-CALLIX</b></a>
+</p>
 
-<h3 align="center"><a href="https://github.com/syedmuhammadsaim/NGEOS">01 | NGEOS — Next-Generation NGO & Welfare Platform</a></h3>
+<br />
+<a name="ngeos"></a>
+<h3 align="center">01 &middot; NGEOS — Next-Generation NGO &amp; Welfare Platform</h3>
+
+<p align="center">
+  <a href="https://ngeos.runasp.net" target="_blank"><img src="assets/projects/ngeos.svg" width="100%" alt="NGEOS — live home page of the NGO and welfare platform" /></a>
+</p>
 
 <p align="center">
   <a href="https://ngeos.runasp.net" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-111916?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=10B981" alt="Live Demo" /></a>
-  <a href="https://github.com/syedmuhammadsaim/NGEOS"><img src="https://img.shields.io/badge/SOURCE%20CODE-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="Source Code" /></a>
-  <img src="https://img.shields.io/badge/SSL-SECURED%20HTTPS-111916?style=for-the-badge&logo=letsencrypt&logoColor=white&labelColor=10B981" alt="SSL" />
+  &nbsp;
+  <a href="https://github.com/syedmuhammadsaim/NGEOS"><img src="https://img.shields.io/badge/SOURCE%20CODE-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub Repository" /></a>
 </p>
 
-| Category | Implementation Highlights |
-| :--- | :--- |
-| **Architecture** | ASP.NET Core MVC (.NET 10), C#, Entity Framework Core, SQL Server, Clean Architecture |
-| **Frontend & UX** | Bootstrap 5, custom design system, responsive mobile-first layout, standalone Windows desktop app |
-| **Authentication** | Google OAuth 2.0 single sign-on, PBKDF2 password hashing, cookie and JWT auth |
-| **Core Modules** | Dynamic charity campaigns, Islamic smart Zakat calculator, instant digital donations & receipts, full admin portal |
-| **Cloud Hosting** | MonsterASP.NET cloud platform with 256-bit Let's Encrypt SSL and remote MS SQL |
+An open-source NGO and welfare platform for charity campaigns, Zakat management and secure online donations. It ships with an autonomous AI support guide, print-ready receipts and a standalone Windows desktop app.
+
+**Main Technologies:** ASP.NET Core (.NET 10) · C# · Entity Framework Core · SQL Server · Bootstrap 5 · Google OAuth 2.0 · Gemini + Groq
+
+- **Architecture** — ASP.NET Core MVC (.NET 10), C#, Entity Framework Core, SQL Server, Clean Architecture
+- **Frontend & UX** — Bootstrap 5, custom design system, responsive mobile-first layout, standalone Windows desktop app
+- **Authentication** — Google OAuth 2.0 single sign-on, PBKDF2 password hashing, cookie and JWT auth
+- **Core Modules** — Dynamic charity campaigns, Islamic smart Zakat calculator, instant digital donations &amp; receipts, 4 payment gateways, full admin portal, autonomous Gemini + Groq AI chatbot
+- **Cloud Hosting** — MonsterASP.NET cloud platform with 256-bit Let's Encrypt SSL and remote MS SQL
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</p>
 
 <br />
 
-<h3 align="center"><a href="https://github.com/syedmuhammadsaim/CODE-SCOPE">02 | CODE-SCOPE — All-in-One ZIP & GitHub Project Intelligence Analyzer</a></h3>
+<a name="code-scope"></a>
+<h3 align="center">02 &middot; CODE-SCOPE — All-in-One Project Intelligence Analyzer</h3>
+
+<p align="center">
+  <a href="https://code-scope-production.up.railway.app" target="_blank"><img src="assets/projects/code-scope.svg" width="100%" alt="CODE-SCOPE — live upload screen for ZIP archives and GitHub repositories" /></a>
+</p>
 
 <p align="center">
   <a href="https://code-scope-production.up.railway.app" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-111916?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=10B981" alt="Live Demo" /></a>
-  <a href="https://github.com/syedmuhammadsaim/CODE-SCOPE"><img src="https://img.shields.io/badge/SOURCE%20CODE-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub Repo" /></a>
-  <img src="https://img.shields.io/badge/ENGINE-FASTAPI%20%2B%20PYTHON-111916?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=10B981" alt="FastAPI" />
+  &nbsp;
+  <a href="https://github.com/syedmuhammadsaim/CODE-SCOPE"><img src="https://img.shields.io/badge/SOURCE%20CODE-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub Repository" /></a>
 </p>
 
-| Category | Implementation Highlights |
-| :--- | :--- |
-| **Architecture** | Python 3.10+, FastAPI, Uvicorn, Jinja2 server-rendered UI, containerised with Docker on Railway |
-| **Frontend & UX** | Single-page analyzer dashboard, Chart.js stack donut, mobile-first responsive layout, zero-login flow |
-| **Input Modes** | Drag-and-drop `.zip` upload (up to 150 MB) or any public GitHub repository URL, with zip-slip and archive-bomb guards |
-| **Core Modules** | Folder/file/LOC and comment counts, 35+ languages, dependency parsing, API and database signals, AI-vs-human code estimator |
-| **Security & Output** | Hardcoded-secret scanner (AWS, GitHub, Stripe, private keys), quality score `A+` to `D`, one-click PDF and JSON export |
+A zero-login analyzer that scans any <code>.zip</code> archive or public GitHub repository. It maps folders, files, lines of code, tech stack, dependencies, API routes, hardcoded secrets and AI-vs-human code signals.
+
+**Main Technologies:** Python 3.10+ · FastAPI · Uvicorn · Jinja2 · Chart.js · Docker · Railway
+
+- **Architecture** — Python 3.10+, FastAPI, Uvicorn, Jinja2 server-rendered UI, containerised with Docker on Railway
+- **Frontend & UX** — Single-page analyzer dashboard, Chart.js stack donut, mobile-first responsive layout, zero-login flow
+- **Input Modes** — Drag-and-drop <code>.zip</code> upload (up to 150 MB) or any public GitHub repository URL, with zip-slip and archive-bomb guards
+- **Core Modules** — Folder/file/LOC and comment counts, 35+ languages, dependency parsing, API and database signals, AI-vs-human code estimator
+- **Security & Output** — Hardcoded-secret scanner (AWS, GitHub, Stripe, private keys), quality score <code>A+</code> to <code>D</code>, one-click PDF and JSON export
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</p>
 
 <br />
 
-<h3 align="center"><a href="https://github.com/syedmuhammadsaim/MAP-MIND">03 | MAP-MIND — AI Visual Planning &amp; Diagram Generation Workspace</a></h3>
+<a name="map-mind"></a>
+<h3 align="center">03 &middot; MAP-MIND — AI Visual Planning &amp; Diagram Generation Workspace</h3>
+
+<p align="center">
+  <a href="https://map-mind-production.up.railway.app" target="_blank"><img src="assets/projects/map-mind.svg" width="100%" alt="MAP-MIND — live workspace prompt screen with diagram types" /></a>
+</p>
 
 <p align="center">
   <a href="https://map-mind-production.up.railway.app" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-111916?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=10B981" alt="Live Demo" /></a>
-  <a href="https://github.com/syedmuhammadsaim/MAP-MIND"><img src="https://img.shields.io/badge/SOURCE%20CODE-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub Repo" /></a>
-  <img src="https://img.shields.io/badge/ENGINE-REACT%20%2B%20GEMINI%20AI-111916?style=for-the-badge&logo=react&logoColor=white&labelColor=10B981" alt="React and Gemini AI" />
+  &nbsp;
+  <a href="https://github.com/syedmuhammadsaim/MAP-MIND"><img src="https://img.shields.io/badge/SOURCE%20CODE-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub Repository" /></a>
 </p>
 
-| Category | Implementation Highlights |
-| :--- | :--- |
-| **Architecture** | React 19 + Vite SPA, ASP.NET Core Web API (.NET 10), Entity Framework Core, SQLite on Railway / SQL Server locally, Docker container |
-| **Frontend & UX** | Interactive React Flow canvas, six diagram types, guest workspace with zero-login flow, installable PWA, responsive mobile-first layout |
-| **AI Engine** | Server-side Gemini API generation, review-first improve and explain suggestions, strict JSON schema, server-side diagram validation |
-| **Core Modules** | Flowcharts, mind maps, process diagrams, decision trees, study plans and project workflows, drag-and-drop editing, undo/redo, project search |
-| **Export & Storage** | PNG, SVG and PDF export, JSON project import/export, guest-scoped saved projects, persistent SQLite volume, per-route SEO metadata |
+Turns plain-language ideas into editable flowcharts, mind maps, decision trees, study plans and project workflows. Users refine diagrams on an interactive canvas and export them as PNG, SVG, PDF or JSON.
+
+**Main Technologies:** React 19 · Vite · ASP.NET Core Web API (.NET 10) · Entity Framework Core · Gemini API · SQLite · Docker
+
+- **Architecture** — React 19 + Vite SPA, ASP.NET Core Web API (.NET 10), Entity Framework Core, SQLite on Railway / SQL Server locally, Docker container
+- **Frontend & UX** — Interactive React Flow canvas, six diagram types, guest workspace with zero-login flow, installable PWA, responsive mobile-first layout
+- **AI Engine** — Server-side Gemini API generation, review-first improve and explain suggestions, strict JSON schema, server-side diagram validation
+- **Core Modules** — Flowcharts, mind maps, process diagrams, decision trees, study plans and project workflows, drag-and-drop editing, undo/redo, project search
+- **Export & Storage** — PNG, SVG and PDF export, JSON project import/export, guest-scoped saved projects, persistent SQLite volume, per-route SEO metadata
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</p>
 
 <br />
 
-<h3 align="center"><a href="https://github.com/syedmuhammadsaim/AIDEN">04 | AIDEN — AI Chat Assistant</a></h3>
+<a name="aiden"></a>
+<h3 align="center">04 &middot; AIDEN — AI Chat Assistant</h3>
+
+<p align="center">
+  <a href="https://aiden-76b0b.web.app" target="_blank"><img src="assets/projects/aiden.svg" width="100%" alt="AIDEN — live chat assistant home screen" /></a>
+</p>
 
 <p align="center">
   <a href="https://aiden-76b0b.web.app" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-111916?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=10B981" alt="Live Demo" /></a>
-  <a href="https://github.com/syedmuhammadsaim/AIDEN"><img src="https://img.shields.io/badge/SOURCE%20CODE-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub Repo" /></a>
-  <img src="https://img.shields.io/badge/ENGINE-REACT%20%2B%20MULTI%20AI-111916?style=for-the-badge&logo=react&logoColor=white&labelColor=10B981" alt="React and Multi AI" />
+  &nbsp;
+  <a href="https://github.com/syedmuhammadsaim/AIDEN"><img src="https://img.shields.io/badge/SOURCE%20CODE-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub Repository" /></a>
 </p>
 
-| Category | Implementation Highlights |
-| :--- | :--- |
-| **Architecture** | React 19 + Vite SPA, JavaScript, Firebase Hosting, Google Authentication and Firestore cloud chat storage |
-| **Frontend & UX** | Responsive chat workspace, history sidebar with search and date groups, themes, incognito mode, mobile-first layout |
-| **AI Engine** | Google Gemini first with automatic Groq and OpenRouter fallback, streaming replies, configurable models, system prompt, temperature and verbosity |
-| **Core Modules** | Multi-provider chat, guest and Google-authenticated history, cloud sync, companion setup, conversation rename/delete/clear, edit, resend, regenerate and stop |
-| **Security & Output** | Google OAuth sign-in, owner-only Firestore rules, local guest storage, Markdown and code highlighting, SEO metadata, sitemap, robots.txt, JSON-LD and social cards |
+A browser-based AI chat assistant with streaming replies and multi-provider fallback. AIDEN uses Gemini first and switches to Groq or OpenRouter when needed, with Google sign-in, cloud chat history and incognito mode.
+
+**Main Technologies:** React 19 · Vite · JavaScript · Firebase Hosting · Google Authentication · Firestore · Gemini · Groq · OpenRouter
+
+- **Architecture** — React 19 + Vite SPA, JavaScript, Firebase Hosting, Google Authentication and Firestore cloud chat storage
+- **Frontend & UX** — Responsive chat workspace, history sidebar with search and date groups, themes, incognito mode, mobile-first layout
+- **AI Engine** — Google Gemini first with automatic Groq and OpenRouter fallback, streaming replies, configurable models, system prompt, temperature and verbosity
+- **Core Modules** — Multi-provider chat, guest and Google-authenticated history, cloud sync, companion setup, conversation rename/delete/clear, edit, resend, regenerate and stop
+- **Security & Output** — Google OAuth sign-in, owner-only Firestore rules, local guest storage, Markdown and code highlighting, SEO metadata, sitemap, robots.txt, JSON-LD and social cards
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</p>
 
 <br />
 
-<h3 align="center"><a href="https://github.com/syedmuhammadsaim/RYDER-CALLIX">05 | RYDER-CALLIX — Real-Time Voice Assistant</a></h3>
+<a name="ryder-callix"></a>
+<h3 align="center">05 &middot; RYDER-CALLIX — Real-Time Voice Assistant</h3>
+
+<p align="center">
+  <a href="https://ryder-callix-942g8x.freebuff.site" target="_blank"><img src="assets/projects/ryder-callix.svg" width="100%" alt="RYDER-CALLIX — live voice assistant start screen" /></a>
+</p>
 
 <p align="center">
   <a href="https://ryder-callix-942g8x.freebuff.site" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-111916?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=10B981" alt="Live Demo" /></a>
-  <a href="https://github.com/syedmuhammadsaim/RYDER-CALLIX"><img src="https://img.shields.io/badge/SOURCE%20CODE-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub Repo" /></a>
-  <img src="https://img.shields.io/badge/ENGINE-REACT%20%2B%20FASTAPI-111916?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=10B981" alt="React and FastAPI" />
+  &nbsp;
+  <a href="https://github.com/syedmuhammadsaim/RYDER-CALLIX"><img src="https://img.shields.io/badge/SOURCE%20CODE-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub Repository" /></a>
 </p>
 
-| Category | Implementation Highlights |
-| :--- | :--- |
-| **Architecture** | React 19 + Vite PWA frontend, FastAPI + Python backend, WebSocket real-time streaming, SQLite or PostgreSQL storage, Docker container and Render blueprint |
-| **Frontend & UX** | Voice-first single-page UI, clean voice dropdown with four named voices, live captions, call controls, installable desktop PWA with manifest and service worker |
-| **AI Engine** | Deepgram Nova-3 speech-to-text, Google Gemini English answers, Deepgram Aura-2 natural voices, Roman text guard for non-Latin scripts |
-| **Core Modules** | Live microphone streaming at 16 kHz PCM, barge-in auto stop, manual "Stop and listen" control, turn history, saved call records with transcript for signed-in users |
-| **Security & Output** | JWT and bcrypt authentication, secure environment variables, per-route SEO metadata, sitemap, robots.txt, JSON-LD and social cards |
+A browser voice assistant. You speak, it listens, thinks and answers in a natural voice. It supports four voices, live captions, barge-in auto stop and saved call transcripts.
+
+**Main Technologies:** React 19 · Vite PWA · FastAPI · Python · WebSocket · Deepgram Nova-3 &amp; Aura-2 · Gemini · Docker
+
+- **Architecture** — React 19 + Vite PWA frontend, FastAPI + Python backend, WebSocket real-time streaming, SQLite or PostgreSQL storage, Docker container and Render blueprint
+- **Frontend & UX** — Voice-first single-page UI, clean voice dropdown with four named voices, live captions, call controls, installable desktop PWA with manifest and service worker
+- **AI Engine** — Deepgram Nova-3 speech-to-text, Google Gemini English answers, Deepgram Aura-2 natural voices, Roman text guard for non-Latin scripts
+- **Core Modules** — Live microphone streaming at 16 kHz PCM, barge-in auto stop, manual "Stop and listen" control, turn history, saved call records with transcript for signed-in users
+- **Security & Output** — JWT and bcrypt authentication, secure environment variables, per-route SEO metadata, sitemap, robots.txt, JSON-LD and social cards
 
 <br />
 
