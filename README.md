@@ -17,7 +17,7 @@
   <a href="#flagship-systems"><b>SYSTEMS</b></a> &nbsp;&middot;&nbsp;
   <a href="#what-i-build"><b>WHAT I BUILD</b></a> &nbsp;&middot;&nbsp;
   <a href="#capabilities"><b>CAPABILITIES</b></a> &nbsp;&middot;&nbsp;
-  <a href="#telemetry"><b>TELEMETRY</b></a> &nbsp;&middot;&nbsp;
+  <a href="#telemetry-overview"><b>TELEMETRY</b></a> &nbsp;&middot;&nbsp;
   <a href="#credentials"><b>CREDENTIALS</b></a> &nbsp;&middot;&nbsp;
   <a href="#open-channels"><b>CONTACT</b></a>
 </p>
@@ -467,7 +467,7 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 
 <br />
 
-<h2 align="center">TELEMETRY</h2>
+<h2 align="center">TELEMETRY OVERVIEW</h2>
 
 <p align="center">
   <img src="assets/telemetry-header.svg" width="1200" height="128" alt="Developer telemetry header" />
