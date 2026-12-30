@@ -216,6 +216,8 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 
 <h2 align="center">WHAT I BUILD</h2>
 
+<p align="center"><sub>Each row maps a real client question to a shipped, live-verified answer. No mockups — every proof link below is a working production deployment.</sub></p>
+
 | What Companies & Clients Look For | What I Deliver (Proven In Production) | Live Verified Proof |
 | :--- | :--- | :--- |
 | **"Can you ship a secure, high-performance analysis tool?"** | **Static Code Intelligence Engine (CODE-SCOPE)**<br>Safe archive extraction, 35+ language detection, dependency and API mapping, secret scanning, and AI-vs-human code scoring. | [Live Tool: `code-scope` ↗](https://code-scope-production.up.railway.app) |
@@ -572,17 +574,84 @@ Active research from the CAPABILITIES section (also reported as in progress):
 
 <br />
 
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</p>
+
+<br />
+
 <h2 align="center">OPEN CHANNELS</h2>
 
 <p align="center">
-  <a href="https://wa.me/923378034564?text=Hi%20Saim%2C%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20connect." target="_blank"><img src="https://img.shields.io/badge/WHATSAPP-%2B92%20337%208034564-111916?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=10B981" alt="WhatsApp" /></a>
-  <a href="mailto:syedmuhammadsaim.contact@gmail.com"><img src="https://img.shields.io/badge/EMAIL-syedmuhammadsaim.contact-111916?style=for-the-badge&logo=gmail&logoColor=white&labelColor=10B981" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/syed-muhammad-saim-dev/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-syed--muhammad--saim--dev-111916?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=10B981" alt="LinkedIn" /></a>
-  <a href="https://github.com/syedmuhammadsaim"><img src="https://img.shields.io/badge/GITHUB-syedmuhammadsaim-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub" /></a>
+  <img src="assets/contact-header.svg" width="100%" alt="Professional contact header" />
 </p>
 
+<p align="center">
+  <a href="#contact-github"><b>GITHUB</b></a> &nbsp;&middot;&nbsp;
+  <a href="#contact-linkedin"><b>LINKEDIN</b></a> &nbsp;&middot;&nbsp;
+  <a href="#contact-email"><b>EMAIL</b></a> &nbsp;&middot;&nbsp;
+  <a href="#contact-google"><b>GOOGLE DEV</b></a> &nbsp;&middot;&nbsp;
+  <a href="#contact-whatsapp"><b>WHATSAPP</b></a>
+</p>
+
+<br />
+
+<p align="center">
+  <b>Open to internships, freelance projects and full-time development opportunities.</b><br />
+  <sub>If you have a product, platform or workflow that needs building or improving, reach out — I usually reply within 24 hours.</sub>
+</p>
+
+<br />
+
+<a name="contact-github"></a>
+<p align="center">
+  <b>GitHub</b> &nbsp;&middot;&nbsp; <a href="https://github.com/syedmuhammadsaim" target="_blank">github.com/syedmuhammadsaim</a>
+</p>
+
+<a name="contact-linkedin"></a>
+<p align="center">
+  <b>LinkedIn</b> &nbsp;&middot;&nbsp; <a href="https://www.linkedin.com/in/syed-muhammad-saim-dev/" target="_blank">linkedin.com/in/syed-muhammad-saim-dev</a>
+</p>
+
+<a name="contact-email"></a>
+<p align="center">
+  <b>Email</b> &nbsp;&middot;&nbsp; <a href="mailto:syedmuhammadsaim.contact@gmail.com">syedmuhammadsaim.contact@gmail.com</a>
+</p>
+
+<a name="contact-google"></a>
+<p align="center">
+  <b>Google Developer</b> &nbsp;&middot;&nbsp; <a href="https://g.dev/syedmuhammadsaim" target="_blank">g.dev/syedmuhammadsaim</a>
+</p>
+
+<a name="contact-whatsapp"></a>
+<p align="center">
+  <b>WhatsApp</b> &nbsp;&middot;&nbsp; <a href="https://wa.me/923378034564?text=Hi%20Saim%2C%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20connect." target="_blank">+92 337 8034564</a>
+</p>
+
+<br />
+
+<p align="center">
+  <a href="https://github.com/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/GITHUB-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/syed-muhammad-saim-dev/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-111916?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=10B981" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:syedmuhammadsaim.contact@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111916?style=for-the-badge&logo=gmail&logoColor=white&labelColor=10B981" alt="Email" /></a>
+  &nbsp;
+  <a href="https://g.dev/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/GOOGLE_DEV-111916?style=for-the-badge&logo=google&logoColor=white&labelColor=10B981" alt="Google Developer" /></a>
+  &nbsp;
+  <a href="https://wa.me/923378034564?text=Hi%20Saim%2C%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20connect." target="_blank"><img src="https://img.shields.io/badge/WHATSAPP-111916?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=10B981" alt="WhatsApp" /></a>
+</p>
+
+<br />
+
 <p align="center"><b>DEVELOPMENT &nbsp;&bull;&nbsp; INNOVATION &nbsp;&bull;&nbsp; CONTINUOUS GROWTH</b></p>
+
+<br />
 
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="Syed Muhammad Saim - Full Stack Developer and AI Developer" />
 </p>
+
+<p align="center"><sub>Syed Muhammad Saim &nbsp;&bull;&nbsp; Full Stack Developer &nbsp;&bull;&nbsp; AI Developer &nbsp;&bull;&nbsp; Built with care, shipped with proof.</sub></p>
+
+
