@@ -1,36 +1,49 @@
-<!-- ============================== HEADER ============================== -->
+<!-- ============================== HERO ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A0F1F,45:701A75,100:C026D3&height=240&section=header&text=SYED%20MUHAMMAD%20SAIM&fontSize=46&fontColor=FFFFFF&fontAlignY=38&stroke=F0ABFC&strokeWidth=1&desc=FULL%20STACK%20DEVELOPER%20%C2%B7%20WEBSITE%20DEVELOPER%20%C2%B7%20AI%20AGENTS&descAlignY=60&descSize=16&descColor=FFFFFF&animation=twinkling" width="100%" alt="Header Banner" />
+  <img src="assets/hero.svg" width="100%" alt="Syed Muhammad Saim - Full Stack Developer and AI Developer" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=1200&color=D946EF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;AI+Developer;AI+Agents+%26+Automation" alt="Typing Animation" />
-</p>
-
-<p align="center">
-  <a href="mailto:syedmuhammadsaim.contact@gmail.com"><img src="https://img.shields.io/badge/EMAIL-701A75?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1A0F1F" alt="Email" /></a>
-  <a href="https://wa.me/923378034564" target="_blank"><img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=1A0F1F" alt="WhatsApp" /></a>
-  <a href="https://linkedin.com/in/syed-muhammad-saim-dev" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A0F1F" alt="LinkedIn" /></a>
-  <a href="https://github.com/syedmuhammadsaim"><img src="https://img.shields.io/badge/GITHUB-701A75?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0F1F" alt="GitHub" /></a>
-  <a href="https://ngeos.runasp.net" target="_blank"><img src="https://img.shields.io/badge/LIVE%20PROJECT-701A75?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1A0F1F" alt="Live Project" /></a>
-  <a href="https://g.dev/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/GOOGLE%20DEVELOPER-701A75?style=for-the-badge&logo=google&logoColor=white&labelColor=1A0F1F" alt="Google Developer Profile" /></a>
-  <a href="https://www.hackerrank.com/certificates/ffb631d37efe" target="_blank"><img src="https://img.shields.io/badge/HACKERRANK%20CERTIFIED-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=1A0F1F" alt="HackerRank Certified" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=10B981&center=true&vCenter=true&width=560&lines=Full+Stack+Developer;AI+Developer;AI+Agents+%26+Automation" alt="Typing Animation" />
 </p>
 
 <p align="center">
   <i>"Full Stack and AI Developer building modern web applications, AI agents, and automation workflows with .NET, React, Python, and cloud databases. Dedicated to building reliable software that creates real impact for people and communities."</i>
 </p>
 
-<br />
+<!-- ============================== NAVIGATION ============================== -->
+<p align="center">
+  <a href="#whoami"><b>WHOAMI</b></a> &nbsp;&middot;&nbsp;
+  <a href="#flagship-systems"><b>SYSTEMS</b></a> &nbsp;&middot;&nbsp;
+  <a href="#what-i-build"><b>WHAT I BUILD</b></a> &nbsp;&middot;&nbsp;
+  <a href="#capabilities"><b>CAPABILITIES</b></a> &nbsp;&middot;&nbsp;
+  <a href="#telemetry"><b>TELEMETRY</b></a> &nbsp;&middot;&nbsp;
+  <a href="#credentials"><b>CREDENTIALS</b></a> &nbsp;&middot;&nbsp;
+  <a href="#open-channels"><b>CONTACT</b></a>
+</p>
 
-<!-- ============================== QUICK PROFILE ============================== -->
+<p align="center">
+  <a href="mailto:syedmuhammadsaim.contact@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111916?style=for-the-badge&logo=gmail&logoColor=white&labelColor=10B981" alt="Email" /></a>
+  <a href="https://wa.me/923378034564" target="_blank"><img src="https://img.shields.io/badge/WHATSAPP-111916?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=10B981" alt="WhatsApp" /></a>
+  <a href="https://www.linkedin.com/in/syed-muhammad-saim-dev/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-111916?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=10B981" alt="LinkedIn" /></a>
+  <a href="https://github.com/syedmuhammadsaim"><img src="https://img.shields.io/badge/GITHUB-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub" /></a>
+</p>
+
+<!-- ============================== WHOAMI / TERMINAL INTRO ============================== -->
+<h2 align="center">WHOAMI</h2>
+
 ```bash
+saim@github:~$ ./init --profile
+[ok] identity loaded
+[ok] 5 flagship systems indexed
+[ok] status: open to work
+
 saim@github:~$ whoami
 Syed Muhammad Saim
-Full Stack Developer · Website Developer · AI Agents
+Full Stack Developer · AI Developer
 
 saim@github:~$ cat profile.txt
-Role          : Full Stack Developer
+Role          : Full Stack Developer · AI Developer
 Focus         : Full Stack Development, AI Engineering, AI Agents & Automation
 Flagship apps : NGEOS · CODE-SCOPE · MAP-MIND · AIDEN · RYDER-CALLIX
 Certifications: HackerRank C# & SQL · Google Developer Program (Level 2)
@@ -38,23 +51,21 @@ Status        : Open to work
 ```
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A0F1F,50:A21CAF,100:1A0F1F&height=2" width="100%" alt="divider" />
+  <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
-<!-- ============================== FEATURED PROJECTS ============================== -->
+<!-- ============================== FLAGSHIP SYSTEMS ============================== -->
 
-<br />
-
-<h2 align="center">FEATURED ENTERPRISE SOFTWARE PROJECTS</h2>
+<h2 align="center">FLAGSHIP SYSTEMS</h2>
 
 <br />
 
 <h3 align="center"><a href="https://github.com/syedmuhammadsaim/NGEOS">01 | NGEOS — Next-Generation NGO & Welfare Platform</a></h3>
 
 <p align="center">
-  <a href="https://ngeos.runasp.net" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-701A75?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1A0F1F" alt="Live Demo" /></a>
-  <a href="https://github.com/syedmuhammadsaim/NGEOS"><img src="https://img.shields.io/badge/SOURCE%20CODE-701A75?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0F1F" alt="Source Code" /></a>
-  <img src="https://img.shields.io/badge/SSL-SECURED%20HTTPS-701A75?style=for-the-badge&logo=letsencrypt&logoColor=white&labelColor=1A0F1F" alt="SSL" />
+  <a href="https://ngeos.runasp.net" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-111916?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=10B981" alt="Live Demo" /></a>
+  <a href="https://github.com/syedmuhammadsaim/NGEOS"><img src="https://img.shields.io/badge/SOURCE%20CODE-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="Source Code" /></a>
+  <img src="https://img.shields.io/badge/SSL-SECURED%20HTTPS-111916?style=for-the-badge&logo=letsencrypt&logoColor=white&labelColor=10B981" alt="SSL" />
 </p>
 
 | Category | Implementation Highlights |
@@ -70,9 +81,9 @@ Status        : Open to work
 <h3 align="center"><a href="https://github.com/syedmuhammadsaim/CODE-SCOPE">02 | CODE-SCOPE — All-in-One ZIP & GitHub Project Intelligence Analyzer</a></h3>
 
 <p align="center">
-  <a href="https://code-scope-production.up.railway.app" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-701A75?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1A0F1F" alt="Live Demo" /></a>
-  <a href="https://github.com/syedmuhammadsaim/CODE-SCOPE"><img src="https://img.shields.io/badge/SOURCE%20CODE-701A75?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0F1F" alt="GitHub Repo" /></a>
-  <img src="https://img.shields.io/badge/ENGINE-FASTAPI%20%2B%20PYTHON-701A75?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=1A0F1F" alt="FastAPI" />
+  <a href="https://code-scope-production.up.railway.app" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-111916?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=10B981" alt="Live Demo" /></a>
+  <a href="https://github.com/syedmuhammadsaim/CODE-SCOPE"><img src="https://img.shields.io/badge/SOURCE%20CODE-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub Repo" /></a>
+  <img src="https://img.shields.io/badge/ENGINE-FASTAPI%20%2B%20PYTHON-111916?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=10B981" alt="FastAPI" />
 </p>
 
 | Category | Implementation Highlights |
@@ -88,9 +99,9 @@ Status        : Open to work
 <h3 align="center"><a href="https://github.com/syedmuhammadsaim/MAP-MIND">03 | MAP-MIND — AI Visual Planning &amp; Diagram Generation Workspace</a></h3>
 
 <p align="center">
-  <a href="https://map-mind-production.up.railway.app" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-701A75?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1A0F1F" alt="Live Demo" /></a>
-  <a href="https://github.com/syedmuhammadsaim/MAP-MIND"><img src="https://img.shields.io/badge/SOURCE%20CODE-701A75?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0F1F" alt="GitHub Repo" /></a>
-  <img src="https://img.shields.io/badge/ENGINE-REACT%20%2B%20GEMINI%20AI-701A75?style=for-the-badge&logo=react&logoColor=white&labelColor=1A0F1F" alt="React and Gemini AI" />
+  <a href="https://map-mind-production.up.railway.app" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-111916?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=10B981" alt="Live Demo" /></a>
+  <a href="https://github.com/syedmuhammadsaim/MAP-MIND"><img src="https://img.shields.io/badge/SOURCE%20CODE-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub Repo" /></a>
+  <img src="https://img.shields.io/badge/ENGINE-REACT%20%2B%20GEMINI%20AI-111916?style=for-the-badge&logo=react&logoColor=white&labelColor=10B981" alt="React and Gemini AI" />
 </p>
 
 | Category | Implementation Highlights |
@@ -106,9 +117,9 @@ Status        : Open to work
 <h3 align="center"><a href="https://github.com/syedmuhammadsaim/AIDEN">04 | AIDEN — AI Chat Assistant</a></h3>
 
 <p align="center">
-  <a href="https://aiden-76b0b.web.app" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-701A75?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1A0F1F" alt="Live Demo" /></a>
-  <a href="https://github.com/syedmuhammadsaim/AIDEN"><img src="https://img.shields.io/badge/SOURCE%20CODE-701A75?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0F1F" alt="GitHub Repo" /></a>
-  <img src="https://img.shields.io/badge/ENGINE-REACT%20%2B%20MULTI%20AI-701A75?style=for-the-badge&logo=react&logoColor=white&labelColor=1A0F1F" alt="React and Multi AI" />
+  <a href="https://aiden-76b0b.web.app" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-111916?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=10B981" alt="Live Demo" /></a>
+  <a href="https://github.com/syedmuhammadsaim/AIDEN"><img src="https://img.shields.io/badge/SOURCE%20CODE-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub Repo" /></a>
+  <img src="https://img.shields.io/badge/ENGINE-REACT%20%2B%20MULTI%20AI-111916?style=for-the-badge&logo=react&logoColor=white&labelColor=10B981" alt="React and Multi AI" />
 </p>
 
 | Category | Implementation Highlights |
@@ -124,9 +135,9 @@ Status        : Open to work
 <h3 align="center"><a href="https://github.com/syedmuhammadsaim/RYDER-CALLIX">05 | RYDER-CALLIX — Real-Time Voice Assistant</a></h3>
 
 <p align="center">
-  <a href="https://ryder-callix-942g8x.freebuff.site" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-701A75?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1A0F1F" alt="Live Demo" /></a>
-  <a href="https://github.com/syedmuhammadsaim/RYDER-CALLIX"><img src="https://img.shields.io/badge/SOURCE%20CODE-701A75?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0F1F" alt="GitHub Repo" /></a>
-  <img src="https://img.shields.io/badge/ENGINE-REACT%20%2B%20FASTAPI-701A75?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=1A0F1F" alt="React and FastAPI" />
+  <a href="https://ryder-callix-942g8x.freebuff.site" target="_blank"><img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-111916?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=10B981" alt="Live Demo" /></a>
+  <a href="https://github.com/syedmuhammadsaim/RYDER-CALLIX"><img src="https://img.shields.io/badge/SOURCE%20CODE-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub Repo" /></a>
+  <img src="https://img.shields.io/badge/ENGINE-REACT%20%2B%20FASTAPI-111916?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=10B981" alt="React and FastAPI" />
 </p>
 
 | Category | Implementation Highlights |
@@ -139,9 +150,13 @@ Status        : Open to work
 
 <br />
 
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</p>
+
 <!-- ============================== CLIENT SOLUTIONS ============================== -->
 
-<h2 align="center">💼 ENTERPRISE CLIENT SOLUTIONS &amp; HIRING ADVANTAGE</h2>
+<h2 align="center">WHAT I BUILD</h2>
 
 | What Companies & Clients Look For | What I Deliver (Proven In Production) | Live Verified Proof |
 | :--- | :--- | :--- |
@@ -156,22 +171,22 @@ Status        : Open to work
 <br />
 
 <p align="center">
-  <a href="https://wa.me/923378034564?text=Hi%20Saim%2C%20I%20reviewed%20your%20GitHub%20portfolio%20and%20would%20like%20to%20discuss%20a%20project%20/%20hiring%20opportunity." target="_blank"><img src="https://img.shields.io/badge/💬%20DIRECT%20WHATSAPP%20CHAT-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=1A0F1F" alt="Chat on WhatsApp" /></a>
+  <a href="https://wa.me/923378034564?text=Hi%20Saim%2C%20I%20reviewed%20your%20GitHub%20portfolio%20and%20would%20like%20to%20discuss%20a%20project%20/%20hiring%20opportunity." target="_blank"><img src="https://img.shields.io/badge/DIRECT%20WHATSAPP%20CHAT-111916?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=10B981" alt="Chat on WhatsApp" /></a>
   &nbsp;
-  <a href="mailto:syedmuhammadsaim.contact@gmail.com?subject=Project%20Inquiry%20/%20Engineering%20Opportunity"><img src="https://img.shields.io/badge/EMAIL%20INQUIRY-701A75?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1A0F1F" alt="Email Saim" /></a>
+  <a href="mailto:syedmuhammadsaim.contact@gmail.com?subject=Project%20Inquiry%20/%20Engineering%20Opportunity"><img src="https://img.shields.io/badge/EMAIL%20INQUIRY-111916?style=for-the-badge&logo=gmail&logoColor=white&labelColor=10B981" alt="Email Saim" /></a>
   &nbsp;
-  <a href="https://linkedin.com/in/syed-muhammad-saim-dev" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN%20NETWORK-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A0F1F" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/syed-muhammad-saim-dev/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN%20NETWORK-111916?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=10B981" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A0F1F,50:D946EF,100:1A0F1F&height=2" width="100%" alt="divider" />
+  <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
 <!-- ============================== SKILLS ============================== -->
 
 <br />
 
-<h2 align="center">PROFESSIONAL SKILLS &amp; COMPETENCIES</h2>
+<h2 align="center">CAPABILITIES</h2>
 
 <br />
 
@@ -223,10 +238,10 @@ Status        : Open to work
 <h3 align="center">04 | Database Architecture & Management</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MICROSOFT%20SQL%20SERVER-701A75?style=for-the-badge&logo=microsoftsqlserver&logoColor=white&labelColor=1A0F1F" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/SSMS-701A75?style=for-the-badge&logo=microsoft&logoColor=white&labelColor=1A0F1F" alt="SSMS" />
-  <img src="https://img.shields.io/badge/MYSQL-701A75?style=for-the-badge&logo=mysql&logoColor=white&labelColor=1A0F1F" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PHPMYADMIN-701A75?style=for-the-badge&logo=php&logoColor=white&labelColor=1A0F1F" alt="phpMyAdmin" />
+  <img src="https://img.shields.io/badge/MICROSOFT%20SQL%20SERVER-111916?style=for-the-badge&logo=microsoftsqlserver&logoColor=white&labelColor=10B981" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/SSMS-111916?style=for-the-badge&logo=microsoft&logoColor=white&labelColor=10B981" alt="SSMS" />
+  <img src="https://img.shields.io/badge/MYSQL-111916?style=for-the-badge&logo=mysql&logoColor=white&labelColor=10B981" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PHPMYADMIN-111916?style=for-the-badge&logo=php&logoColor=white&labelColor=10B981" alt="phpMyAdmin" />
 </p>
 
 | Platform | Core Capabilities |
@@ -239,9 +254,9 @@ Status        : Open to work
 <h3 align="center">05 | Artificial Intelligence & Agentic Engineering</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%20AGENTS-701A75?style=for-the-badge&labelColor=1A0F1F" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/PROMPT%20ENGINEERING-701A75?style=for-the-badge&labelColor=1A0F1F" alt="Prompt Engineering" />
-  <img src="https://img.shields.io/badge/AI%20AUTOMATION-701A75?style=for-the-badge&labelColor=1A0F1F" alt="AI Automation" />
+  <img src="https://img.shields.io/badge/AI%20AGENTS-111916?style=for-the-badge&labelColor=10B981" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/PROMPT%20ENGINEERING-111916?style=for-the-badge&labelColor=10B981" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/AI%20AUTOMATION-111916?style=for-the-badge&labelColor=10B981" alt="AI Automation" />
 </p>
 
 | Area | Expertise |
@@ -302,22 +317,22 @@ Status        : Open to work
 | **Application Security** | Advanced threat modeling, encryption standards, zero-trust patterns. |
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A0F1F,50:A21CAF,100:1A0F1F&height=2" width="100%" alt="divider" />
+  <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
 <!-- ============================== ANALYTICS ============================== -->
 
 <br />
 
-<h2 align="center">GITHUB ANALYTICS</h2>
+<h2 align="center">TELEMETRY</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=syedmuhammadsaim&hide_border=true&border_radius=12&background=1A0F1F&ring=D946EF&fire=D946EF&currStreakNum=F3F4F6&sideNums=F3F4F6&currStreakLabel=D946EF&sideLabels=9CA3AF&dates=9CA3AF" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=syedmuhammadsaim&hide_border=true&border_radius=12&background=111916&ring=10B981&fire=10B981&currStreakNum=F3F8F5&sideNums=F3F8F5&currStreakLabel=10B981&sideLabels=9FB8AA&dates=6B8576" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=syedmuhammadsaim&show_icons=true&hide_border=true&border_radius=12&title_color=D946EF&icon_color=D946EF&text_color=D1D5DB&bg_color=1A0F1F&count_private=true&rank_icon=github" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=syedmuhammadsaim&layout=compact&hide_border=true&border_radius=12&title_color=D946EF&text_color=D1D5DB&bg_color=1A0F1F" alt="Top Languages" height="170" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=syedmuhammadsaim&show_icons=true&hide_border=true&border_radius=12&title_color=10B981&icon_color=10B981&text_color=D1D5DB&bg_color=111916&count_private=true&rank_icon=github" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=syedmuhammadsaim&layout=compact&hide_border=true&border_radius=12&title_color=10B981&text_color=D1D5DB&bg_color=111916" alt="Top Languages" height="170" />
 </p>
 
 <br />
@@ -337,62 +352,62 @@ Status        : Open to work
 <h3 align="center">GITHUB ACHIEVEMENTS &amp; TROPHIES</h3>
 
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=syedmuhammadsaim&theme=dracula&no-frame=false&margin-w=4" alt="GitHub Trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=syedmuhammadsaim&title_color=10B981&text_color=D1D5DB&icon_color=10B981&bg_color=111916&no-frame=false&margin-w=4" alt="GitHub Trophies" />
 </p>
 
 <br />
 
-<h3 align="center">OFFICIAL VERIFIED CERTIFICATIONS &amp; BADGES</h3>
+<h2 align="center">CREDENTIALS</h2>
 
 <p align="center">
-  <a href="https://www.hackerrank.com/certificates/ffb631d37efe" target="_blank"><img src="https://img.shields.io/badge/HackerRank-C%23_(Basic)_Certified-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=1A0F1F" alt="HackerRank C# Basic Certified" /></a>
+  <a href="https://www.hackerrank.com/certificates/ffb631d37efe" target="_blank"><img src="https://img.shields.io/badge/HackerRank-C%23_(Basic)_Certified-111916?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=10B981" alt="HackerRank C# Basic Certified" /></a>
   &nbsp;
-  <a href="https://www.hackerrank.com/certificates/7014b0ba5a7e" target="_blank"><img src="https://img.shields.io/badge/HackerRank-SQL_(Basic)_Certified-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=1A0F1F" alt="HackerRank SQL Basic Certified" /></a>
+  <a href="https://www.hackerrank.com/certificates/7014b0ba5a7e" target="_blank"><img src="https://img.shields.io/badge/HackerRank-SQL_(Basic)_Certified-111916?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=10B981" alt="HackerRank SQL Basic Certified" /></a>
   &nbsp;
-  <a href="https://g.dev/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/Google_Developer_Program-Verified_Member-4285F4?style=for-the-badge&logo=google&logoColor=white&labelColor=1A0F1F" alt="Google Developer Member" /></a>
+  <a href="https://g.dev/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/Google_Developer_Program-Verified_Member-111916?style=for-the-badge&logo=google&logoColor=white&labelColor=10B981" alt="Google Developer Member" /></a>
   &nbsp;
-  <a href="https://g.dev/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/Kotlin_Programming-Certified_Badge-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=1A0F1F" alt="Kotlin Programming Badge" /></a>
+  <a href="https://g.dev/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/Kotlin_Programming-Certified_Badge-111916?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=10B981" alt="Kotlin Programming Badge" /></a>
   &nbsp;
-  <a href="https://g.dev/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/Android_SDK-Platform_Tools-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=1A0F1F" alt="Android SDK Tools Badge" /></a>
+  <a href="https://g.dev/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/Android_SDK-Platform_Tools-111916?style=for-the-badge&logo=android&logoColor=white&labelColor=10B981" alt="Android SDK Tools Badge" /></a>
   &nbsp;
-  <a href="https://g.dev/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/Google_Skills_Boost-Learning_Badge-EA4335?style=for-the-badge&logo=googlecloud&logoColor=white&labelColor=1A0F1F" alt="Google Learning Badge" /></a>
+  <a href="https://g.dev/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/Google_Skills_Boost-Learning_Badge-111916?style=for-the-badge&logo=googlecloud&logoColor=white&labelColor=10B981" alt="Google Learning Badge" /></a>
   &nbsp;
-  <a href="https://linkedin.com/in/syed-muhammad-saim-dev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Official_Network-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A0F1F" alt="LinkedIn Official Network" /></a>
+  <a href="https://www.linkedin.com/in/syed-muhammad-saim-dev/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Official_Network-111916?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=10B981" alt="LinkedIn Official Network" /></a>
 </p>
 
 | # | Official Credential | Issuer / Authority | Credential / Badge ID | Status | Verification Link |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **01** | **C# (Basic) Skills Certification** | HackerRank | Certificate ID: `FFB631D37EFE` | 🟢 Verified & active | [Verify credential ↗](https://www.hackerrank.com/certificates/ffb631d37efe) |
-| **02** | **SQL (Basic) Skills Certification** | HackerRank | Certificate ID: `7014B0BA5A7E` | 🟢 Verified & active | [Verify credential ↗](https://www.hackerrank.com/certificates/7014b0ba5a7e) |
-| **03** | **Google Developer Program Member** | Google for Developers | Public profile: `syedmuhammadsaim` | 🟢 Verified (Level 2) | [View official profile ↗](https://g.dev/syedmuhammadsaim) |
-| **04** | **Kotlin Programming Certification** | Google Developers | Skill badge: `syedmuhammadsaim` | 🟢 Verified & active | [View skill badge ↗](https://g.dev/syedmuhammadsaim) |
-| **05** | **Android SDK Platform Tools** | Google Developers | Developer badge: `syedmuhammadsaim` | 🟢 Verified & active | [View developer badge ↗](https://g.dev/syedmuhammadsaim) |
-| **06** | **Google Skills Boost Learning Badge** | Google Cloud / Developers | Learning badge (Level 2) | 🟢 Verified & active | [View learning badge ↗](https://g.dev/syedmuhammadsaim) |
+| **01** | **C# (Basic) Skills Certification** | HackerRank | Certificate ID: `FFB631D37EFE` | Verified & active | [Verify credential ↗](https://www.hackerrank.com/certificates/ffb631d37efe) |
+| **02** | **SQL (Basic) Skills Certification** | HackerRank | Certificate ID: `7014B0BA5A7E` | Verified & active | [Verify credential ↗](https://www.hackerrank.com/certificates/7014b0ba5a7e) |
+| **03** | **Google Developer Program Member** | Google for Developers | Public profile: `syedmuhammadsaim` | Verified (Level 2) | [View official profile ↗](https://g.dev/syedmuhammadsaim) |
+| **04** | **Kotlin Programming Certification** | Google Developers | Skill badge: `syedmuhammadsaim` | Verified & active | [View skill badge ↗](https://g.dev/syedmuhammadsaim) |
+| **05** | **Android SDK Platform Tools** | Google Developers | Developer badge: `syedmuhammadsaim` | Verified & active | [View developer badge ↗](https://g.dev/syedmuhammadsaim) |
+| **06** | **Google Skills Boost Learning Badge** | Google Cloud / Developers | Learning badge (Level 2) | Verified & active | [View learning badge ↗](https://g.dev/syedmuhammadsaim) |
 
 | # | Professional Network & Industry Registry | Organization | Entity Identifier | Status | Official Registry Link |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **01** | **LinkedIn Professional Network** | LinkedIn Corporation | Profile: `syed-muhammad-saim-dev` | 🟢 Connected | [Connect on LinkedIn ↗](https://linkedin.com/in/syed-muhammad-saim-dev) |
-| **02** | **GitHub Developer Program** | GitHub Inc. | Registered profile: `syedmuhammadsaim` | 🟢 Official member | [View profile ↗](https://github.com/syedmuhammadsaim) |
+| **01** | **LinkedIn Professional Network** | LinkedIn Corporation | Profile: `syed-muhammad-saim-dev` | Connected | [Connect on LinkedIn ↗](https://www.linkedin.com/in/syed-muhammad-saim-dev/) |
+| **02** | **GitHub Developer Program** | GitHub Inc. | Registered profile: `syedmuhammadsaim` | Official member | [View profile ↗](https://github.com/syedmuhammadsaim) |
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A0F1F,50:D946EF,100:1A0F1F&height=2" width="100%" alt="divider" />
+  <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
 <!-- ============================== CONNECT ============================== -->
 
 <br />
 
-<h2 align="center">CONNECT &amp; COLLABORATE</h2>
+<h2 align="center">OPEN CHANNELS</h2>
 
 <p align="center">
-  <a href="https://wa.me/923378034564?text=Hi%20Saim%2C%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20connect." target="_blank"><img src="https://img.shields.io/badge/WHATSAPP-%2B92%20337%208034564-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=1A0F1F" alt="WhatsApp" /></a>
-  <a href="mailto:syedmuhammadsaim.contact@gmail.com"><img src="https://img.shields.io/badge/EMAIL-syedmuhammadsaim.contact-701A75?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1A0F1F" alt="Email" /></a>
-  <a href="https://linkedin.com/in/syed-muhammad-saim-dev" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-syed--muhammad--saim--dev-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A0F1F" alt="LinkedIn" /></a>
-  <a href="https://github.com/syedmuhammadsaim"><img src="https://img.shields.io/badge/GITHUB-syedmuhammadsaim-701A75?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0F1F" alt="GitHub" /></a>
+  <a href="https://wa.me/923378034564?text=Hi%20Saim%2C%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20connect." target="_blank"><img src="https://img.shields.io/badge/WHATSAPP-%2B92%20337%208034564-111916?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=10B981" alt="WhatsApp" /></a>
+  <a href="mailto:syedmuhammadsaim.contact@gmail.com"><img src="https://img.shields.io/badge/EMAIL-syedmuhammadsaim.contact-111916?style=for-the-badge&logo=gmail&logoColor=white&labelColor=10B981" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/syed-muhammad-saim-dev/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-syed--muhammad--saim--dev-111916?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=10B981" alt="LinkedIn" /></a>
+  <a href="https://github.com/syedmuhammadsaim"><img src="https://img.shields.io/badge/GITHUB-syedmuhammadsaim-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub" /></a>
 </p>
 
 <p align="center"><b>DEVELOPMENT &nbsp;&bull;&nbsp; INNOVATION &nbsp;&bull;&nbsp; CONTINUOUS GROWTH</b></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A1233,45:701A75,100:C026D3&height=140&reversal=true&section=footer" width="100%" alt="Footer Banner" />
+  <img src="assets/footer.svg" width="100%" alt="Syed Muhammad Saim - Full Stack Developer and AI Developer" />
 </p>
