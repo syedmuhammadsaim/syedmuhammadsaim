@@ -570,8 +570,11 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
   <img src="https://img.shields.io/badge/HackerRank-SQL_(Basic)_Certified-111916?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=10B981" alt="Hackerrank-Sql_(Basic)_Certified" />
 </p>
 
-- **HackerRank — C# (Basic) Skills Certification** — Certificate ID `FFB631D37EFE` — [Verify credential ↗](https://www.hackerrank.com/certificates/ffb631d37efe)
-- **HackerRank — SQL (Basic) Skills Certification** — Certificate ID `7014B0BA5A7E` — [Verify credential ↗](https://www.hackerrank.com/certificates/7014b0ba5a7e)
+| Item | Details |
+| :--- | :--- |
+| **HackerRank — C# (Basic) Skills Certification** | Certificate ID `FFB631D37EFE` — [Verify credential ↗](https://www.hackerrank.com/certificates/ffb631d37efe) |
+| **HackerRank — SQL (Basic) Skills Certification** | Certificate ID `7014B0BA5A7E` — [Verify credential ↗](https://www.hackerrank.com/certificates/7014b0ba5a7e) |
+
 
 Both certificates have public verification URLs. These are the only credentials with independent verification links.
 
@@ -580,17 +583,23 @@ Both certificates have public verification URLs. These are the only credentials 
 <a name="developer-achievements"></a>
 <h3 align="center">02 | Developer Achievements</h3>
 
-- **Google Developer Program member** — public profile [`syedmuhammadsaim`](https://g.dev/syedmuhammadsaim). Level 2 is reported on that profile. The profile itself does not independently verify any separate certificate.
-- **GitHub profile trophies** — earned from GitHub contribution data. See [TELEMETRY → trophies](#telemetry-trophies).
-- **HackerRank C# and SQL certifications** — listed above with public verification URLs.
+| Item | Details |
+| :--- | :--- |
+| **Google Developer Program member** | public profile [`syedmuhammadsaim`](https://g.dev/syedmuhammadsaim). Level 2 is reported on that profile. The profile itself does not independently verify any separate certificate. |
+| **GitHub profile trophies** | earned from GitHub contribution data. See [TELEMETRY → trophies](#telemetry-trophies). |
+| **HackerRank C# and SQL certifications** | listed above with public verification URLs. |
+
 
 <br />
 
 <a name="community-memberships"></a>
 <h3 align="center">03 | Community Memberships</h3>
 
-- **LinkedIn professional network** — profile [`syed-muhammad-saim-dev`](https://www.linkedin.com/in/syed-muhammad-saim-dev/), connected.
-- **GitHub account** — [`syedmuhammadsaim`](https://github.com/syedmuhammadsaim), with public repositories and contribution history.
+| Item | Details |
+| :--- | :--- |
+| **LinkedIn professional network** | profile [`syed-muhammad-saim-dev`](https://www.linkedin.com/in/syed-muhammad-saim-dev/), connected. |
+| **GitHub account** | [`syedmuhammadsaim`](https://github.com/syedmuhammadsaim), with public repositories and contribution history. |
+
 
 No separate "GitHub Developer Program" membership exists; GitHub only provides the standard account and contribution record, which is shown in TELEMETRY.
 
@@ -601,16 +610,22 @@ No separate "GitHub Developer Program" membership exists; GitHub only provides t
 
 Reported on the Google Developer profile (`g.dev/syedmuhammadsaim`). These items are not independently verifiable because no separate certificate or badge URL exists.
 
-- **Kotlin programming** — reported skill badge.
-- **Android SDK platform tools** — reported developer badge.
-- **Google Skills Boost** — reported learning badge (Level 2).
+| Item | Details |
+| :--- | :--- |
+| **Kotlin programming** | reported skill badge. |
+| **Android SDK platform tools** | reported developer badge. |
+| **Google Skills Boost** | reported learning badge (Level 2). |
+
 
 Active research from the CAPABILITIES section (also reported as in progress):
 
-- **Three.js** — high-immersion web interfaces (learning).
-- **Flutter & Dart** — cross-platform mobile apps (learning).
-- **Amazon Web Services (AWS)** — core compute, storage and serverless (learning).
-- **Application security** — threat modeling, encryption standards, zero-trust patterns (learning).
+| Item | Details |
+| :--- | :--- |
+| **Three.js** | high-immersion web interfaces (learning). |
+| **Flutter & Dart** | cross-platform mobile apps (learning). |
+| **Amazon Web Services (AWS)** | core compute, storage and serverless (learning). |
+| **Application security** | threat modeling, encryption standards, zero-trust patterns (learning). |
+
 
 <br />
 
