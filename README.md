@@ -84,11 +84,14 @@ An open-source NGO and welfare platform for charity campaigns, Zakat management 
 
 **Main Technologies:** ASP.NET Core (.NET 10) · C# · Entity Framework Core · SQL Server · Bootstrap 5 · Google OAuth 2.0 · Gemini + Groq
 
-- **Architecture** — ASP.NET Core MVC (.NET 10), C#, Entity Framework Core, SQL Server, Clean Architecture
-- **Frontend & UX** — Bootstrap 5, custom design system, responsive mobile-first layout, standalone Windows desktop app
-- **Authentication** — Google OAuth 2.0 single sign-on, PBKDF2 password hashing, cookie and JWT auth
-- **Core Modules** — Dynamic charity campaigns, Islamic smart Zakat calculator, instant digital donations &amp; receipts, 4 payment gateways, full admin portal, autonomous Gemini + Groq AI chatbot
-- **Cloud Hosting** — MonsterASP.NET cloud platform with 256-bit Let's Encrypt SSL and remote MS SQL
+| Area | Details |
+| :--- | :--- |
+| **Architecture** | ASP.NET Core MVC (.NET 10), C#, Entity Framework Core, SQL Server, Clean Architecture |
+| **Frontend & UX** | Bootstrap 5, custom design system, responsive mobile-first layout, standalone Windows desktop app |
+| **Authentication** | Google OAuth 2.0 single sign-on, PBKDF2 password hashing, cookie and JWT auth |
+| **Core Modules** | Dynamic charity campaigns, Islamic smart Zakat calculator, instant digital donations &amp; receipts, 4 payment gateways, full admin portal, autonomous Gemini + Groq AI chatbot |
+| **Cloud Hosting** | MonsterASP.NET cloud platform with 256-bit Let's Encrypt SSL and remote MS SQL |
+
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="" />
@@ -113,11 +116,14 @@ A zero-login analyzer that scans any <code>.zip</code> archive or public GitHub 
 
 **Main Technologies:** Python 3.10+ · FastAPI · Uvicorn · Jinja2 · Chart.js · Docker · Railway
 
-- **Architecture** — Python 3.10+, FastAPI, Uvicorn, Jinja2 server-rendered UI, containerised with Docker on Railway
-- **Frontend & UX** — Single-page analyzer dashboard, Chart.js stack donut, mobile-first responsive layout, zero-login flow
-- **Input Modes** — Drag-and-drop <code>.zip</code> upload (up to 150 MB) or any public GitHub repository URL, with zip-slip and archive-bomb guards
-- **Core Modules** — Folder/file/LOC and comment counts, 35+ languages, dependency parsing, API and database signals, AI-vs-human code estimator
-- **Security & Output** — Hardcoded-secret scanner (AWS, GitHub, Stripe, private keys), quality score <code>A+</code> to <code>D</code>, one-click PDF and JSON export
+| Area | Details |
+| :--- | :--- |
+| **Architecture** | Python 3.10+, FastAPI, Uvicorn, Jinja2 server-rendered UI, containerised with Docker on Railway |
+| **Frontend & UX** | Single-page analyzer dashboard, Chart.js stack donut, mobile-first responsive layout, zero-login flow |
+| **Input Modes** | Drag-and-drop <code>.zip</code> upload (up to 150 MB) or any public GitHub repository URL, with zip-slip and archive-bomb guards |
+| **Core Modules** | Folder/file/LOC and comment counts, 35+ languages, dependency parsing, API and database signals, AI-vs-human code estimator |
+| **Security & Output** | Hardcoded-secret scanner (AWS, GitHub, Stripe, private keys), quality score <code>A+</code> to <code>D</code>, one-click PDF and JSON export |
+
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="" />
@@ -142,11 +148,14 @@ Turns plain-language ideas into editable flowcharts, mind maps, decision trees, 
 
 **Main Technologies:** React 19 · Vite · ASP.NET Core Web API (.NET 10) · Entity Framework Core · Gemini API · SQLite · Docker
 
-- **Architecture** — React 19 + Vite SPA, ASP.NET Core Web API (.NET 10), Entity Framework Core, SQLite on Railway / SQL Server locally, Docker container
-- **Frontend & UX** — Interactive React Flow canvas, six diagram types, guest workspace with zero-login flow, installable PWA, responsive mobile-first layout
-- **AI Engine** — Server-side Gemini API generation, review-first improve and explain suggestions, strict JSON schema, server-side diagram validation
-- **Core Modules** — Flowcharts, mind maps, process diagrams, decision trees, study plans and project workflows, drag-and-drop editing, undo/redo, project search
-- **Export & Storage** — PNG, SVG and PDF export, JSON project import/export, guest-scoped saved projects, persistent SQLite volume, per-route SEO metadata
+| Area | Details |
+| :--- | :--- |
+| **Architecture** | React 19 + Vite SPA, ASP.NET Core Web API (.NET 10), Entity Framework Core, SQLite on Railway / SQL Server locally, Docker container |
+| **Frontend & UX** | Interactive React Flow canvas, six diagram types, guest workspace with zero-login flow, installable PWA, responsive mobile-first layout |
+| **AI Engine** | Server-side Gemini API generation, review-first improve and explain suggestions, strict JSON schema, server-side diagram validation |
+| **Core Modules** | Flowcharts, mind maps, process diagrams, decision trees, study plans and project workflows, drag-and-drop editing, undo/redo, project search |
+| **Export & Storage** | PNG, SVG and PDF export, JSON project import/export, guest-scoped saved projects, persistent SQLite volume, per-route SEO metadata |
+
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="" />
@@ -171,11 +180,14 @@ A browser-based AI chat assistant with streaming replies and multi-provider fall
 
 **Main Technologies:** React 19 · Vite · JavaScript · Firebase Hosting · Google Authentication · Firestore · Gemini · Groq · OpenRouter
 
-- **Architecture** — React 19 + Vite SPA, JavaScript, Firebase Hosting, Google Authentication and Firestore cloud chat storage
-- **Frontend & UX** — Responsive chat workspace, history sidebar with search and date groups, themes, incognito mode, mobile-first layout
-- **AI Engine** — Google Gemini first with automatic Groq and OpenRouter fallback, streaming replies, configurable models, system prompt, temperature and verbosity
-- **Core Modules** — Multi-provider chat, guest and Google-authenticated history, cloud sync, companion setup, conversation rename/delete/clear, edit, resend, regenerate and stop
-- **Security & Output** — Google OAuth sign-in, owner-only Firestore rules, local guest storage, Markdown and code highlighting, SEO metadata, sitemap, robots.txt, JSON-LD and social cards
+| Area | Details |
+| :--- | :--- |
+| **Architecture** | React 19 + Vite SPA, JavaScript, Firebase Hosting, Google Authentication and Firestore cloud chat storage |
+| **Frontend & UX** | Responsive chat workspace, history sidebar with search and date groups, themes, incognito mode, mobile-first layout |
+| **AI Engine** | Google Gemini first with automatic Groq and OpenRouter fallback, streaming replies, configurable models, system prompt, temperature and verbosity |
+| **Core Modules** | Multi-provider chat, guest and Google-authenticated history, cloud sync, companion setup, conversation rename/delete/clear, edit, resend, regenerate and stop |
+| **Security & Output** | Google OAuth sign-in, owner-only Firestore rules, local guest storage, Markdown and code highlighting, SEO metadata, sitemap, robots.txt, JSON-LD and social cards |
+
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="" />
@@ -200,11 +212,14 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 
 **Main Technologies:** React 19 · Vite PWA · FastAPI · Python · WebSocket · Deepgram Nova-3 &amp; Aura-2 · Gemini · Docker
 
-- **Architecture** — React 19 + Vite PWA frontend, FastAPI + Python backend, WebSocket real-time streaming, SQLite or PostgreSQL storage, Docker container and Render blueprint
-- **Frontend & UX** — Voice-first single-page UI, clean voice dropdown with four named voices, live captions, call controls, installable desktop PWA with manifest and service worker
-- **AI Engine** — Deepgram Nova-3 speech-to-text, Google Gemini English answers, Deepgram Aura-2 natural voices, Roman text guard for non-Latin scripts
-- **Core Modules** — Live microphone streaming at 16 kHz PCM, barge-in auto stop, manual "Stop and listen" control, turn history, saved call records with transcript for signed-in users
-- **Security & Output** — JWT and bcrypt authentication, secure environment variables, per-route SEO metadata, sitemap, robots.txt, JSON-LD and social cards
+| Area | Details |
+| :--- | :--- |
+| **Architecture** | React 19 + Vite PWA frontend, FastAPI + Python backend, WebSocket real-time streaming, SQLite or PostgreSQL storage, Docker container and Render blueprint |
+| **Frontend & UX** | Voice-first single-page UI, clean voice dropdown with four named voices, live captions, call controls, installable desktop PWA with manifest and service worker |
+| **AI Engine** | Deepgram Nova-3 speech-to-text, Google Gemini English answers, Deepgram Aura-2 natural voices, Roman text guard for non-Latin scripts |
+| **Core Modules** | Live microphone streaming at 16 kHz PCM, barge-in auto stop, manual "Stop and listen" control, turn history, saved call records with transcript for signed-in users |
+| **Security & Output** | JWT and bcrypt authentication, secure environment variables, per-route SEO metadata, sitemap, robots.txt, JSON-LD and social cards |
+
 
 <br />
 
@@ -270,10 +285,13 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 
 **How the layers connect**
 
-- **Client → Application** — React 19 + Vite apps, Angular SPAs and responsive pages call backends over HTTPS REST APIs. RYDER-CALLIX streams live audio over WebSocket.
-- **Application → AI services** — ASP.NET Core and FastAPI call Gemini, Groq, OpenRouter and Deepgram from the server side. API keys stay in server environment variables.
-- **Application → Data** — Entity Framework Core reads and writes SQL Server. MAP-MIND uses SQLite, RYDER-CALLIX uses SQLite or PostgreSQL, and AIDEN stores chat history in Firestore with owner-only rules.
-- **Application → Cloud** — Docker images run on Railway (CODE-SCOPE, MAP-MIND) and Render (RYDER-CALLIX). NGEOS runs on MonsterASP.NET with SQL Server and Let's Encrypt SSL. AIDEN runs on Firebase Hosting.
+| Area | Details |
+| :--- | :--- |
+| **Client → Application** | React 19 + Vite apps, Angular SPAs and responsive pages call backends over HTTPS REST APIs. RYDER-CALLIX streams live audio over WebSocket. |
+| **Application → AI services** | ASP.NET Core and FastAPI call Gemini, Groq, OpenRouter and Deepgram from the server side. API keys stay in server environment variables. |
+| **Application → Data** | Entity Framework Core reads and writes SQL Server. MAP-MIND uses SQLite, RYDER-CALLIX uses SQLite or PostgreSQL, and AIDEN stores chat history in Firestore with owner-only rules. |
+| **Application → Cloud** | Docker images run on Railway (CODE-SCOPE, MAP-MIND) and Render (RYDER-CALLIX). NGEOS runs on MonsterASP.NET with SQL Server and Let's Encrypt SSL. AIDEN runs on Firebase Hosting. |
+
 
 <br />
 
@@ -282,12 +300,15 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 
 <p align="center"><img src="https://skillicons.dev/icons?i=cs,ts,js,python,php&theme=dark" alt="Programming Languages" /></p>
 
-- **C# (.NET 8 / .NET 10)** — Strong object-oriented design, async programming, LINQ, memory-efficient patterns.
-- **TypeScript** — Strongly-typed JavaScript, OOP design, robust interface contracts, end-to-end type safety.
-- **JavaScript (ES6+)** — Client-side logic, asynchronous DOM manipulation, custom event engines.
-- **Python** — Scripting, data automation, AI workflows, and machine learning fundamentals.
-- **PHP** — Backend development, PDO database connectivity, dynamic server rendering.
-- **SQL (T-SQL)** — Query optimization, stored procedures, schema modeling, relational integrity. Database engines are listed under **Databases**.
+| Area | Details |
+| :--- | :--- |
+| **C# (.NET 8 / .NET 10)** | Strong object-oriented design, async programming, LINQ, memory-efficient patterns. |
+| **TypeScript** | Strongly-typed JavaScript, OOP design, robust interface contracts, end-to-end type safety. |
+| **JavaScript (ES6+)** | Client-side logic, asynchronous DOM manipulation, custom event engines. |
+| **Python** | Scripting, data automation, AI workflows, and machine learning fundamentals. |
+| **PHP** | Backend development, PDO database connectivity, dynamic server rendering. |
+| **SQL (T-SQL)** | Query optimization, stored procedures, schema modeling, relational integrity. Database engines are listed under **Databases**. |
+
 
 <br />
 
@@ -296,11 +317,14 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 
 <p align="center"><img src="https://skillicons.dev/icons?i=html,css,bootstrap,jquery&theme=dark" alt="Frontend Stack" /></p>
 
-- **HTML5 & CSS3** — Semantic structure, flexbox/grid layouts, responsive typography.
-- **Responsive Web Design** — Fluid mobile-first layouts, custom breakpoints, viewport adaptability.
-- **Interactive UI Development** — Modal dialogs, real-time calculators, client-side input validation, smooth transitions.
-- **Progressive Web Apps (PWA)** — Web manifests, service workers, offline caching, native desktop installability.
-- **Shipped UI Work** — Interactive React Flow canvas with drag-and-drop editing, voice call controls with live captions, and a streaming chat workspace with history search, themes and incognito mode.
+| Area | Details |
+| :--- | :--- |
+| **HTML5 & CSS3** | Semantic structure, flexbox/grid layouts, responsive typography. |
+| **Responsive Web Design** | Fluid mobile-first layouts, custom breakpoints, viewport adaptability. |
+| **Interactive UI Development** | Modal dialogs, real-time calculators, client-side input validation, smooth transitions. |
+| **Progressive Web Apps (PWA)** | Web manifests, service workers, offline caching, native desktop installability. |
+| **Shipped UI Work** | Interactive React Flow canvas with drag-and-drop editing, voice call controls with live captions, and a streaming chat workspace with history search, themes and incognito mode. |
+
 
 <br />
 
@@ -309,13 +333,16 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 
 <p align="center"><img src="https://skillicons.dev/icons?i=dotnet,fastapi&theme=dark" alt="Backend Stack" /></p>
 
-- **ASP.NET Core MVC (.NET 8 & .NET 10)** — Full MVC lifecycle, action filters, model binding, dependency injection.
-- **ASP.NET Core Web API (.NET 10)** — REST endpoints for MAP-MIND with server-side validation and per-route SEO metadata.
-- **FastAPI + Uvicorn (Python)** — APIs for CODE-SCOPE and RYDER-CALLIX, including WebSocket streaming.
-- **Entity Framework Core & ADO.NET** — Code-first migrations, automated seeding, connection pooling, raw SQL queries.
-- **RESTful API Engineering** — Scalable HTTP endpoints, JSON serialization, OpenAPI/Swagger specifications.
-- **Authentication & Security** — Cookie authentication, session management, claims-based authorization, Google OAuth 2.0, JWT, PBKDF2 password hashing and bcrypt.
-- **Enterprise CRUD Workflows** — Repository patterns, business validation layers, automated email triggers.
+| Area | Details |
+| :--- | :--- |
+| **ASP.NET Core MVC (.NET 8 & .NET 10)** | Full MVC lifecycle, action filters, model binding, dependency injection. |
+| **ASP.NET Core Web API (.NET 10)** | REST endpoints for MAP-MIND with server-side validation and per-route SEO metadata. |
+| **FastAPI + Uvicorn (Python)** | APIs for CODE-SCOPE and RYDER-CALLIX, including WebSocket streaming. |
+| **Entity Framework Core & ADO.NET** | Code-first migrations, automated seeding, connection pooling, raw SQL queries. |
+| **RESTful API Engineering** | Scalable HTTP endpoints, JSON serialization, OpenAPI/Swagger specifications. |
+| **Authentication & Security** | Cookie authentication, session management, claims-based authorization, Google OAuth 2.0, JWT, PBKDF2 password hashing and bcrypt. |
+| **Enterprise CRUD Workflows** | Repository patterns, business validation layers, automated email triggers. |
+
 
 <br />
 
@@ -328,13 +355,16 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
   <img src="https://img.shields.io/badge/AI%20AUTOMATION-111916?style=for-the-badge&logo=&logoColor=white&labelColor=10B981" alt="Ai Automation" />
 </p>
 
-- **AI Services in Shipped Projects** — Google Gemini API for generation and chat answers, Groq and OpenRouter as automatic fallback providers, Deepgram Nova-3 for speech-to-text and Aura-2 for natural voices.
-- **AI-Assisted Software Development** — AI pair-programming, automated bug remediation, architectural scaffolding.
-- **AI Agents & Automated Workflows** — Integrating autonomous agents for task execution and intelligent workflows.
-- **Generative AI Platforms** — Multi-modal prompt engineering, structured LLM outputs, contextual reasoning.
-- **Creative Content Generation** — AI-driven copywriting, automated graphic asset generation, video workflows.
-- **Specialized AI Tooling** — Hands-on experience with **Google Antigravity, OpenCode, Kilo Code, Manus AI, Google Flow, Botpress, Make.com**.
-- **Machine Learning (Learning)** — Deepening machine learning algorithms, data processing, and neural network pipelines with Python.
+| Area | Details |
+| :--- | :--- |
+| **AI Services in Shipped Projects** | Google Gemini API for generation and chat answers, Groq and OpenRouter as automatic fallback providers, Deepgram Nova-3 for speech-to-text and Aura-2 for natural voices. |
+| **AI-Assisted Software Development** | AI pair-programming, automated bug remediation, architectural scaffolding. |
+| **AI Agents & Automated Workflows** | Integrating autonomous agents for task execution and intelligent workflows. |
+| **Generative AI Platforms** | Multi-modal prompt engineering, structured LLM outputs, contextual reasoning. |
+| **Creative Content Generation** | AI-driven copywriting, automated graphic asset generation, video workflows. |
+| **Specialized AI Tooling** | Hands-on experience with **Google Antigravity, OpenCode, Kilo Code, Manus AI, Google Flow, Botpress, Make.com**. |
+| **Machine Learning (Learning)** | Deepening machine learning algorithms, data processing, and neural network pipelines with Python. |
+
 
 <br />
 
@@ -348,10 +378,13 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
   <img src="https://img.shields.io/badge/PHPMYADMIN-111916?style=for-the-badge&logo=php&logoColor=white&labelColor=10B981" alt="Phpmyadmin" />
 </p>
 
-- **Microsoft SQL Server & SSMS** — Relational database design, normalization (1NF–3NF), primary and foreign keys, complex joins, indexes, stored procedures, EF Core migrations, automated backup and recovery.
-- **SQLite & PostgreSQL** — File-based and server databases in the MAP-MIND and RYDER-CALLIX deployments.
-- **Firestore** — Cloud chat history for AIDEN with owner-only security rules.
-- **MySQL & XAMPP Ecosystem** — Relational schema design, phpMyAdmin administration, PDO prepared statements, SQL queries and indexing, database export/import.
+| Area | Details |
+| :--- | :--- |
+| **Microsoft SQL Server & SSMS** | Relational database design, normalization (1NF–3NF), primary and foreign keys, complex joins, indexes, stored procedures, EF Core migrations, automated backup and recovery. |
+| **SQLite & PostgreSQL** | File-based and server databases in the MAP-MIND and RYDER-CALLIX deployments. |
+| **Firestore** | Cloud chat history for AIDEN with owner-only security rules. |
+| **MySQL & XAMPP Ecosystem** | Relational schema design, phpMyAdmin administration, PDO prepared statements, SQL queries and indexing, database export/import. |
+
 
 <br />
 
@@ -360,12 +393,15 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 
 <p align="center"><img src="https://skillicons.dev/icons?i=angular,react,vite,bootstrap,jquery,ts&theme=dark" alt="Frameworks and Libraries" /></p>
 
-- **React 19 & Vite** — SPA framework and build tool for MAP-MIND, AIDEN and RYDER-CALLIX.
-- **React Flow & Chart.js** — Node canvas for MAP-MIND diagrams; stack donut chart in CODE-SCOPE.
-- **Angular & RxJS** — Single-page application architecture, component hierarchy, directives, services, dependency injection, strict type-safety, reactive state streams, observables, async data piping and REST API subscriptions.
-- **Bootstrap 5 & jQuery** — Modern utility classes, customized design systems, DOM enhancements.
-- **Jinja2** — Server-rendered templates for CODE-SCOPE.
-- **Firebase** — Google Authentication, Firestore and Hosting in AIDEN.
+| Area | Details |
+| :--- | :--- |
+| **React 19 & Vite** | SPA framework and build tool for MAP-MIND, AIDEN and RYDER-CALLIX. |
+| **React Flow & Chart.js** | Node canvas for MAP-MIND diagrams; stack donut chart in CODE-SCOPE. |
+| **Angular & RxJS** | Single-page application architecture, component hierarchy, directives, services, dependency injection, strict type-safety, reactive state streams, observables, async data piping and REST API subscriptions. |
+| **Bootstrap 5 & jQuery** | Modern utility classes, customized design systems, DOM enhancements. |
+| **Jinja2** | Server-rendered templates for CODE-SCOPE. |
+| **Firebase** | Google Authentication, Firestore and Hosting in AIDEN. |
+
 
 <br />
 
@@ -374,42 +410,54 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 
 <p align="center"><img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,postman,docker&theme=dark" alt="IDEs and Tools" /></p>
 
-- **IDEs** — Visual Studio 2022, Visual Studio Code.
-- **Version Control** — Git, GitHub (branching, merge requests, push protection, CI/CD).
-- **API Testing** — Postman (request collections, environment variables, contract testing).
-- **Local Servers** — SQL Server Management Studio (SSMS), XAMPP server.
-- **Containers** — Docker images for CODE-SCOPE, MAP-MIND and RYDER-CALLIX.
+| Area | Details |
+| :--- | :--- |
+| **IDEs** | Visual Studio 2022, Visual Studio Code. |
+| **Version Control** | Git, GitHub (branching, merge requests, push protection, CI/CD). |
+| **API Testing** | Postman (request collections, environment variables, contract testing). |
+| **Local Servers** | SQL Server Management Studio (SSMS), XAMPP server. |
+| **Containers** | Docker images for CODE-SCOPE, MAP-MIND and RYDER-CALLIX. |
+
 
 <br />
 
 <a name="cloud--deployment"></a>
 <h3 align="center">08 | Cloud &amp; Deployment</h3>
 
-- **Production Web Deployment** — MonsterASP.NET ASP.NET Core cloud hosting.
-- **Container Hosting** — Railway for CODE-SCOPE and MAP-MIND; Render for RYDER-CALLIX (Docker + SQLite or PostgreSQL).
-- **Firebase Hosting** — AIDEN React SPA with Firestore and Google Authentication.
-- **Static & Documentation Hosting** — GitHub Pages (`gh-pages`).
-- **Domain & SSL Lifecycle** — DNS configuration, automated Let's Encrypt 256-bit SSL installation, forced HTTPS redirects.
-- **Database Deployment** — Remote cloud database initialization, T-SQL migration deployment, persistent SQLite volume on Railway.
+| Area | Details |
+| :--- | :--- |
+| **Production Web Deployment** | MonsterASP.NET ASP.NET Core cloud hosting. |
+| **Container Hosting** | Railway for CODE-SCOPE and MAP-MIND; Render for RYDER-CALLIX (Docker + SQLite or PostgreSQL). |
+| **Firebase Hosting** | AIDEN React SPA with Firestore and Google Authentication. |
+| **Static & Documentation Hosting** | GitHub Pages (`gh-pages`). |
+| **Domain & SSL Lifecycle** | DNS configuration, automated Let's Encrypt 256-bit SSL installation, forced HTTPS redirects. |
+| **Database Deployment** | Remote cloud database initialization, T-SQL migration deployment, persistent SQLite volume on Railway. |
+
 
 <br />
 
 <a name="other-technical-competencies"></a>
 <h3 align="center">09 | Other Technical Competencies</h3>
 
-- **Enterprise & Business Systems** — Scalable ERP, POS, and corporate management systems.
-- **Institutional Management** — NGO alliances, school/student information systems, automated fee portals.
-- **Executive Admin Dashboards** — Real-time analytics, user privilege assignment, auditing logs.
-- **Integrations** — Gmail SMTP, Brevo Mailer and payment gateways used in NGEOS.
+| Area | Details |
+| :--- | :--- |
+| **Enterprise & Business Systems** | Scalable ERP, POS, and corporate management systems. |
+| **Institutional Management** | NGO alliances, school/student information systems, automated fee portals. |
+| **Executive Admin Dashboards** | Real-time analytics, user privilege assignment, auditing logs. |
+| **Integrations** | Gmail SMTP, Brevo Mailer and payment gateways used in NGEOS. |
+
 
 **Active Research & Continuous Learning**
 
 <p align="center"><img src="https://skillicons.dev/icons?i=python,flutter,dart,aws,threejs&theme=dark" alt="Currently Learning" /></p>
 
-- **3D & Creative Web** — Exploring **Three.js** for high-immersion web interfaces.
-- **Mobile Development** — **Flutter & Dart** for cross-platform iOS and Android applications.
-- **Cloud Infrastructure** — **Amazon Web Services (AWS)** core compute, storage, and serverless fundamentals.
-- **Application Security** — Advanced threat modeling, encryption standards, zero-trust patterns.
+| Area | Details |
+| :--- | :--- |
+| **3D & Creative Web** | Exploring **Three.js** for high-immersion web interfaces. |
+| **Mobile Development** | **Flutter & Dart** for cross-platform iOS and Android applications. |
+| **Cloud Infrastructure** | **Amazon Web Services (AWS)** core compute, storage, and serverless fundamentals. |
+| **Application Security** | Advanced threat modeling, encryption standards, zero-trust patterns. |
+
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="" />
