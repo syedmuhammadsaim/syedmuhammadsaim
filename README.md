@@ -499,38 +499,74 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 <h2 align="center">CREDENTIALS</h2>
 
 <p align="center">
-  <a href="https://www.hackerrank.com/certificates/ffb631d37efe" target="_blank"><img src="https://img.shields.io/badge/HackerRank-C%23_(Basic)_Certified-111916?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=10B981" alt="HackerRank C# Basic Certified" /></a>
-  &nbsp;
-  <a href="https://www.hackerrank.com/certificates/7014b0ba5a7e" target="_blank"><img src="https://img.shields.io/badge/HackerRank-SQL_(Basic)_Certified-111916?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=10B981" alt="HackerRank SQL Basic Certified" /></a>
-  &nbsp;
-  <a href="https://g.dev/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/Google_Developer_Program-Verified_Member-111916?style=for-the-badge&logo=google&logoColor=white&labelColor=10B981" alt="Google Developer Member" /></a>
-  &nbsp;
-  <a href="https://g.dev/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/Kotlin_Programming-Certified_Badge-111916?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=10B981" alt="Kotlin Programming Badge" /></a>
-  &nbsp;
-  <a href="https://g.dev/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/Android_SDK-Platform_Tools-111916?style=for-the-badge&logo=android&logoColor=white&labelColor=10B981" alt="Android SDK Tools Badge" /></a>
-  &nbsp;
-  <a href="https://g.dev/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/Google_Skills_Boost-Learning_Badge-111916?style=for-the-badge&logo=googlecloud&logoColor=white&labelColor=10B981" alt="Google Learning Badge" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/syed-muhammad-saim-dev/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Official_Network-111916?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=10B981" alt="LinkedIn Official Network" /></a>
+  <img src="assets/credentials-header.svg" width="100%" alt="Verified credentials header" />
 </p>
-
-| # | Official Credential | Issuer / Authority | Credential / Badge ID | Status | Verification Link |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **01** | **C# (Basic) Skills Certification** | HackerRank | Certificate ID: `FFB631D37EFE` | Verified & active | [Verify credential ↗](https://www.hackerrank.com/certificates/ffb631d37efe) |
-| **02** | **SQL (Basic) Skills Certification** | HackerRank | Certificate ID: `7014B0BA5A7E` | Verified & active | [Verify credential ↗](https://www.hackerrank.com/certificates/7014b0ba5a7e) |
-| **03** | **Google Developer Program Member** | Google for Developers | Public profile: `syedmuhammadsaim` | Verified (Level 2) | [View official profile ↗](https://g.dev/syedmuhammadsaim) |
-| **04** | **Kotlin Programming Certification** | Google Developers | Skill badge: `syedmuhammadsaim` | Verified & active | [View skill badge ↗](https://g.dev/syedmuhammadsaim) |
-| **05** | **Android SDK Platform Tools** | Google Developers | Developer badge: `syedmuhammadsaim` | Verified & active | [View developer badge ↗](https://g.dev/syedmuhammadsaim) |
-| **06** | **Google Skills Boost Learning Badge** | Google Cloud / Developers | Learning badge (Level 2) | Verified & active | [View learning badge ↗](https://g.dev/syedmuhammadsaim) |
-
-| # | Professional Network & Industry Registry | Organization | Entity Identifier | Status | Official Registry Link |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **01** | **LinkedIn Professional Network** | LinkedIn Corporation | Profile: `syed-muhammad-saim-dev` | Connected | [Connect on LinkedIn ↗](https://www.linkedin.com/in/syed-muhammad-saim-dev/) |
-| **02** | **GitHub Developer Program** | GitHub Inc. | Registered profile: `syedmuhammadsaim` | Official member | [View profile ↗](https://github.com/syedmuhammadsaim) |
 
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <a href="#verified-certifications"><b>VERIFIED</b></a> &nbsp;&middot;&nbsp;
+  <a href="#developer-achievements"><b>ACHIEVEMENTS</b></a> &nbsp;&middot;&nbsp;
+  <a href="#community-memberships"><b>MEMBERSHIPS</b></a> &nbsp;&middot;&nbsp;
+  <a href="#active-learning"><b>LEARNING</b></a>
 </p>
+
+<br />
+
+<a name="verified-certifications"></a>
+<h3 align="center">01 | Verified Certifications</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HackerRank-C%23_(Basic)_Certified-111916?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=10B981" alt="Hackerrank-C%23_(Basic)_Certified" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/HackerRank-SQL_(Basic)_Certified-111916?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=10B981" alt="Hackerrank-Sql_(Basic)_Certified" />
+</p>
+
+- **HackerRank — C# (Basic) Skills Certification** — Certificate ID `FFB631D37EFE` — [Verify credential ↗](https://www.hackerrank.com/certificates/ffb631d37efe)
+- **HackerRank — SQL (Basic) Skills Certification** — Certificate ID `7014B0BA5A7E` — [Verify credential ↗](https://www.hackerrank.com/certificates/7014b0ba5a7e)
+
+Both certificates have public verification URLs. These are the only credentials with independent verification links.
+
+<br />
+
+<a name="developer-achievements"></a>
+<h3 align="center">02 | Developer Achievements</h3>
+
+- **Google Developer Program member** — public profile [`syedmuhammadsaim`](https://g.dev/syedmuhammadsaim). Level 2 is reported on that profile. The profile itself does not independently verify any separate certificate.
+- **GitHub profile trophies** — earned from GitHub contribution data. See [TELEMETRY → trophies](#telemetry-trophies).
+- **HackerRank C# and SQL certifications** — listed above with public verification URLs.
+
+<br />
+
+<a name="community-memberships"></a>
+<h3 align="center">03 | Community Memberships</h3>
+
+- **LinkedIn professional network** — profile [`syed-muhammad-saim-dev`](https://www.linkedin.com/in/syed-muhammad-saim-dev/), connected.
+- **GitHub account** — [`syedmuhammadsaim`](https://github.com/syedmuhammadsaim), with public repositories and contribution history.
+
+No separate "GitHub Developer Program" membership exists; GitHub only provides the standard account and contribution record, which is shown in TELEMETRY.
+
+<br />
+
+<a name="active-learning"></a>
+<h3 align="center">04 | Active Learning &amp; Development</h3>
+
+Reported on the Google Developer profile (`g.dev/syedmuhammadsaim`). These items are not independently verifiable because no separate certificate or badge URL exists.
+
+- **Kotlin programming** — reported skill badge.
+- **Android SDK platform tools** — reported developer badge.
+- **Google Skills Boost** — reported learning badge (Level 2).
+
+Active research from the CAPABILITIES section (also reported as in progress):
+
+- **Three.js** — high-immersion web interfaces (learning).
+- **Flutter & Dart** — cross-platform mobile apps (learning).
+- **Amazon Web Services (AWS)** — core compute, storage and serverless (learning).
+- **Application security** — threat modeling, encryption standards, zero-trust patterns (learning).
+
+<br />
+
+<p align="center"><sub>Only HackerRank certificates have public verification URLs. Google Developer profile items are reported on the profile and are not independently verifiable.</sub></p>
+
+<br />
 
 <!-- ============================== CONNECT ============================== -->
 
