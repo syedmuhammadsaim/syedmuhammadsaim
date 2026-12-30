@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" role="img" aria-label="Developer telemetry header">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#123326"/>
+      <stop offset="100%" stop-color="#0B1410"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#10B981" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="128" fill="url(#bg)"/>
+  <rect width="1200" height="128" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1200" height="2" fill="#10B981"/>
+  <rect x="0" y="126" width="1200" height="2" fill="#10B981"/>
+  <path d="M28 28 V48 M28 28 H48" fill="none" stroke="#10B981" stroke-width="2"/>
+  <path d="M1172 28 V48 M1172 28 H1152" fill="none" stroke="#10B981" stroke-width="2"/>
+  <path d="M28 100 V80 M28 100 H48" fill="none" stroke="#10B981" stroke-width="2"/>
+  <path d="M1172 100 V80 M1172 100 H1152" fill="none" stroke="#10B981" stroke-width="2"/>
+  <text x="60" y="58" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#10B981" letter-spacing="3">DEVELOPER TELEMETRY</text>
+  <text x="60" y="86" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#F3F8F5" letter-spacing="2">LIVE GITHUB ANALYTICS</text>
+  <text x="60" y="108" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#A9BDB2" letter-spacing="1.5">CONTRIBUTIONS · STREAKS · LANGUAGES · ACTIVITY · TROPHIES · SNAKE</text>
+  <rect x="1000" y="78" width="12" height="22" rx="3" fill="#10B981" fill-opacity="0.85"/>
+  <rect x="1022" y="64" width="12" height="36" rx="3" fill="#10B981" fill-opacity="0.85"/>
+  <rect x="1044" y="72" width="12" height="28" rx="3" fill="#10B981" fill-opacity="0.85"/>
+  <rect x="1066" y="56" width="12" height="44" rx="3" fill="#10B981" fill-opacity="0.85"/>
+  <rect x="1088" y="70" width="12" height="30" rx="3" fill="#10B981" fill-opacity="0.85"/>
+  <rect x="1110" y="60" width="12" height="40" rx="3" fill="#10B981" fill-opacity="0.85"/>
+  <rect x="1132" y="76" width="12" height="24" rx="3" fill="#10B981" fill-opacity="0.85"/>
+  <rect x="1154" y="66" width="12" height="34" rx="3" fill="#10B981" fill-opacity="0.85"/>
+  <rect x="0" y="0" width="0" height="0"/>
+</svg>

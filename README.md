@@ -420,16 +420,68 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 <h2 align="center">TELEMETRY</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=syedmuhammadsaim&hide_border=true&border_radius=12&background=111916&ring=10B981&fire=10B981&currStreakNum=F3F8F5&sideNums=F3F8F5&currStreakLabel=10B981&sideLabels=9FB8AA&dates=6B8576" alt="GitHub Streak" />
+  <img src="assets/telemetry-header.svg" width="100%" alt="Developer telemetry header" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=syedmuhammadsaim&show_icons=true&hide_border=true&border_radius=12&title_color=10B981&icon_color=10B981&text_color=D1D5DB&bg_color=111916&count_private=true&rank_icon=github" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=syedmuhammadsaim&layout=compact&hide_border=true&border_radius=12&title_color=10B981&text_color=D1D5DB&bg_color=111916" alt="Top Languages" height="170" />
+  <a href="#telemetry-streak"><b>STREAK</b></a> &nbsp;&middot;&nbsp;
+  <a href="#telemetry-stats"><b>STATS</b></a> &nbsp;&middot;&nbsp;
+  <a href="#telemetry-languages"><b>LANGUAGES</b></a> &nbsp;&middot;&nbsp;
+  <a href="#telemetry-activity"><b>ACTIVITY</b></a> &nbsp;&middot;&nbsp;
+  <a href="#telemetry-trophies"><b>TROPHIES</b></a> &nbsp;&middot;&nbsp;
+  <a href="#telemetry-snake"><b>SNAKE</b></a>
 </p>
 
 <br />
 
+<a name="telemetry-streak"></a>
+<h3 align="center">CONTRIBUTION STREAK</h3>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=syedmuhammadsaim&hide_border=true&border_radius=12&background=111916&ring=10B981&fire=10B981&currStreakNum=F3F8F5&sideNums=F3F8F5&currStreakLabel=10B981&sideLabels=9FB8AA&dates=6B8576" alt="GitHub contribution streak: current streak, longest streak and total contributions" />
+</p>
+
+<p align="center"><sub>Current streak, longest streak and total contributions (live data).</sub></p>
+
+<br />
+
+<a name="telemetry-stats"></a>
+<h3 align="center">GITHUB STATISTICS</h3>
+
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=syedmuhammadsaim&show_icons=true&hide_border=true&border_radius=12&title_color=10B981&icon_color=10B981&text_color=D1D5DB&bg_color=111916&count_private=true&rank_icon=github" alt="GitHub statistics: stars, commits, pull requests, issues and total contributions" height="170" />
+</p>
+
+<br />
+
+<a name="telemetry-languages"></a>
+<h3 align="center">MOST USED LANGUAGES</h3>
+
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=syedmuhammadsaim&layout=compact&hide_border=true&border_radius=12&title_color=10B981&text_color=D1D5DB&bg_color=111916" alt="Most used programming languages" height="170" />
+</p>
+
+<br />
+
+<a name="telemetry-activity"></a>
+<h3 align="center">CONTRIBUTION ACTIVITY</h3>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=syedmuhammadsaim&bg_color=111916&color=10B981&line=10B981&point=F3F8F5&area=true&area_color=10B981&hide_border=true&radius=12" alt="GitHub contribution activity graph for the last 30 days" width="100%" />
+</p>
+
+<br />
+
+<a name="telemetry-trophies"></a>
+<h3 align="center">GITHUB ACHIEVEMENTS &amp; TROPHIES</h3>
+
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=syedmuhammadsaim&title_color=10B981&text_color=D1D5DB&icon_color=10B981&bg_color=111916&no-frame=false&margin-w=4" alt="GitHub profile trophies" />
+</p>
+
+<br />
+
+<a name="telemetry-snake"></a>
 <h3 align="center">CONTINUOUS CONTRIBUTION ACTIVITY</h3>
 
 <p align="center">
@@ -440,13 +492,7 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
   </picture>
 </p>
 
-<br />
-
-<h3 align="center">GITHUB ACHIEVEMENTS &amp; TROPHIES</h3>
-
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=syedmuhammadsaim&title_color=10B981&text_color=D1D5DB&icon_color=10B981&bg_color=111916&no-frame=false&margin-w=4" alt="GitHub Trophies" />
-</p>
+<p align="center"><sub>Snake animation regenerates every 12 hours via GitHub Actions.</sub></p>
 
 <br />
 
