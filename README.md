@@ -1,6 +1,6 @@
 <!-- ============================== HERO ============================== -->
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Syed Muhammad Saim - Full Stack Developer and AI Developer" />
+  <img src="assets/hero.svg" width="1280" height="320" alt="Syed Muhammad Saim - Full Stack Developer and AI Developer" />
 </p>
 
 <p align="center">
@@ -51,7 +51,7 @@ Status        : Open to work
 ```
 
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <img src="assets/divider.svg" width="1280" height="28" alt="" />
 </p>
 
 <!-- ============================== FLAGSHIP SYSTEMS ============================== -->
@@ -71,7 +71,7 @@ Status        : Open to work
 <h3 align="center">01 &middot; NGEOS — Next-Generation NGO &amp; Welfare Platform</h3>
 
 <p align="center">
-  <a href="https://ngeos.runasp.net" target="_blank"><img src="assets/projects/ngeos.svg" width="100%" alt="NGEOS — live home page of the NGO and welfare platform" /></a>
+  <a href="https://ngeos.runasp.net" target="_blank"><img src="assets/projects/ngeos.svg" width="1200" height="666" alt="NGEOS — live home page of the NGO and welfare platform" /></a>
 </p>
 
 <p align="center">
@@ -94,7 +94,7 @@ An open-source NGO and welfare platform for charity campaigns, Zakat management 
 
 
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <img src="assets/divider.svg" width="1280" height="28" alt="" />
 </p>
 
 <br />
@@ -103,7 +103,7 @@ An open-source NGO and welfare platform for charity campaigns, Zakat management 
 <h3 align="center">02 &middot; CODE-SCOPE — All-in-One Project Intelligence Analyzer</h3>
 
 <p align="center">
-  <a href="https://code-scope-production.up.railway.app" target="_blank"><img src="assets/projects/code-scope.svg" width="100%" alt="CODE-SCOPE — live upload screen for ZIP archives and GitHub repositories" /></a>
+  <a href="https://code-scope-production.up.railway.app" target="_blank"><img src="assets/projects/code-scope.svg" width="1200" height="733" alt="CODE-SCOPE — live upload screen for ZIP archives and GitHub repositories" /></a>
 </p>
 
 <p align="center">
@@ -126,7 +126,7 @@ A zero-login analyzer that scans any <code>.zip</code> archive or public GitHub 
 
 
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <img src="assets/divider.svg" width="1280" height="28" alt="" />
 </p>
 
 <br />
@@ -135,7 +135,7 @@ A zero-login analyzer that scans any <code>.zip</code> archive or public GitHub 
 <h3 align="center">03 &middot; MAP-MIND — AI Visual Planning &amp; Diagram Generation Workspace</h3>
 
 <p align="center">
-  <a href="https://map-mind-production.up.railway.app" target="_blank"><img src="assets/projects/map-mind.svg" width="100%" alt="MAP-MIND — live workspace prompt screen with diagram types" /></a>
+  <a href="https://map-mind-production.up.railway.app" target="_blank"><img src="assets/projects/map-mind.svg" width="1200" height="733" alt="MAP-MIND — live workspace prompt screen with diagram types" /></a>
 </p>
 
 <p align="center">
@@ -158,7 +158,7 @@ Turns plain-language ideas into editable flowcharts, mind maps, decision trees, 
 
 
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <img src="assets/divider.svg" width="1280" height="28" alt="" />
 </p>
 
 <br />
@@ -167,7 +167,7 @@ Turns plain-language ideas into editable flowcharts, mind maps, decision trees, 
 <h3 align="center">04 &middot; AIDEN — AI Chat Assistant</h3>
 
 <p align="center">
-  <a href="https://aiden-76b0b.web.app" target="_blank"><img src="assets/projects/aiden.svg" width="100%" alt="AIDEN — live chat assistant home screen" /></a>
+  <a href="https://aiden-76b0b.web.app" target="_blank"><img src="assets/projects/aiden.svg" width="1200" height="660" alt="AIDEN — live chat assistant home screen" /></a>
 </p>
 
 <p align="center">
@@ -190,7 +190,7 @@ A browser-based AI chat assistant with streaming replies and multi-provider fall
 
 
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <img src="assets/divider.svg" width="1280" height="28" alt="" />
 </p>
 
 <br />
@@ -199,7 +199,7 @@ A browser-based AI chat assistant with streaming replies and multi-provider fall
 <h3 align="center">05 &middot; RYDER-CALLIX — Real-Time Voice Assistant</h3>
 
 <p align="center">
-  <a href="https://ryder-callix-942g8x.freebuff.site" target="_blank"><img src="assets/projects/ryder-callix.svg" width="100%" alt="RYDER-CALLIX — live voice assistant start screen" /></a>
+  <a href="https://ryder-callix-942g8x.freebuff.site" target="_blank"><img src="assets/projects/ryder-callix.svg" width="1200" height="733" alt="RYDER-CALLIX — live voice assistant start screen" /></a>
 </p>
 
 <p align="center">
@@ -224,7 +224,7 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 <br />
 
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <img src="assets/divider.svg" width="1280" height="28" alt="" />
 </p>
 
 <!-- ============================== CLIENT SOLUTIONS ============================== -->
@@ -254,7 +254,7 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 </p>
 
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <img src="assets/divider.svg" width="1280" height="28" alt="" />
 </p>
 
 <!-- ============================== SKILLS ============================== -->
@@ -280,7 +280,7 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 <h3 align="center">TECHNOLOGY ARCHITECTURE</h3>
 
 <p align="center">
-  <img src="assets/architecture.svg" width="100%" alt="Technology architecture: client apps connect to ASP.NET Core and FastAPI backends; backends call AI services (Gemini, Groq, OpenRouter, Deepgram) and databases (SQL Server, SQLite, PostgreSQL, Firestore, MySQL); apps and services deploy on MonsterASP.NET, Railway, Firebase Hosting, Render and GitHub Pages" />
+  <img src="assets/architecture.svg" width="1200" height="748" alt="Technology architecture: client apps connect to ASP.NET Core and FastAPI backends; backends call AI services (Gemini, Groq, OpenRouter, Deepgram) and databases (SQL Server, SQLite, PostgreSQL, Firestore, MySQL); apps and services deploy on MonsterASP.NET, Railway, Firebase Hosting, Render and GitHub Pages" />
 </p>
 
 **How the layers connect**
@@ -460,7 +460,7 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 
 
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <img src="assets/divider.svg" width="1280" height="28" alt="" />
 </p>
 
 <!-- ============================== ANALYTICS ============================== -->
@@ -470,7 +470,7 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 <h2 align="center">TELEMETRY</h2>
 
 <p align="center">
-  <img src="assets/telemetry-header.svg" width="100%" alt="Developer telemetry header" />
+  <img src="assets/telemetry-header.svg" width="1200" height="128" alt="Developer telemetry header" />
 </p>
 
 <p align="center">
@@ -517,7 +517,7 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 <h3 align="center">CONTRIBUTION ACTIVITY</h3>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=syedmuhammadsaim&bg_color=111916&color=10B981&line=10B981&point=F3F8F5&area=true&area_color=10B981&hide_border=true&radius=12" alt="GitHub contribution activity graph for the last 30 days" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=syedmuhammadsaim&bg_color=111916&color=10B981&line=10B981&point=F3F8F5&area=true&area_color=10B981&hide_border=true&radius=12" alt="GitHub contribution activity graph for the last 30 days" width="900" height="300" />
 </p>
 
 <br />
@@ -538,7 +538,7 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syedmuhammadsaim/syedmuhammadsaim/output/github-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/syedmuhammadsaim/syedmuhammadsaim/output/github-snake.svg">
-    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/syedmuhammadsaim/syedmuhammadsaim/output/github-snake.svg" width="100%" />
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/syedmuhammadsaim/syedmuhammadsaim/output/github-snake.svg" width="880" height="192" />
   </picture>
 </p>
 
@@ -549,7 +549,7 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 <h2 align="center">CREDENTIALS</h2>
 
 <p align="center">
-  <img src="assets/credentials-header.svg" width="100%" alt="Verified credentials header" />
+  <img src="assets/credentials-header.svg" width="1200" height="128" alt="Verified credentials header" />
 </p>
 
 <p align="center">
@@ -638,7 +638,7 @@ Active research from the CAPABILITIES section (also reported as in progress):
 <br />
 
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <img src="assets/divider.svg" width="1280" height="28" alt="" />
 </p>
 
 <br />
@@ -646,7 +646,7 @@ Active research from the CAPABILITIES section (also reported as in progress):
 <h2 align="center">OPEN CHANNELS</h2>
 
 <p align="center">
-  <img src="assets/contact-header.svg" width="100%" alt="Professional contact header" />
+  <img src="assets/contact-header.svg" width="1200" height="128" alt="Professional contact header" />
 </p>
 
 <p align="center">
@@ -712,7 +712,7 @@ Active research from the CAPABILITIES section (also reported as in progress):
 <br />
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Syed Muhammad Saim - Full Stack Developer and AI Developer" />
+  <img src="assets/footer.svg" width="1280" height="140" alt="Syed Muhammad Saim - Full Stack Developer and AI Developer" />
 </p>
 
 <p align="center"><sub>Syed Muhammad Saim &nbsp;&bull;&nbsp; Full Stack Developer &nbsp;&bull;&nbsp; AI Developer &nbsp;&bull;&nbsp; Built with care, shipped with proof.</sub></p>
