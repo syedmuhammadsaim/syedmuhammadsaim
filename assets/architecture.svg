@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="748" viewBox="0 0 1200 748" role="img" aria-label="Technology architecture: client apps connect to ASP.NET Core and FastAPI backends; backends call AI services (Gemini, Groq, OpenRouter, Deepgram) and databases (SQL Server, SQLite, PostgreSQL, Firestore, MySQL); apps and services deploy on MonsterASP.NET, Railway, Firebase Hosting, Render and GitHub Pages">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="20%" r="85%">
+      <stop offset="0%" stop-color="#123326"/>
+      <stop offset="100%" stop-color="#0B1410"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#10B981" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#10B981"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="748" fill="url(#bg)"/>
+  <rect width="1200" height="748" fill="url(#grid)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="746.5" rx="18" fill="none" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="40" y="42" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#10B981" letter-spacing="3">TECHNOLOGY ARCHITECTURE</text>
+  <text x="1160" y="42" text-anchor="end" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#A9BDB2" letter-spacing="1.5">CLIENT &#8594; APPLICATION &#8594; AI &amp; DATA &#8594; CLOUD</text>
+  <text x="40" y="108" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#10B981" letter-spacing="1.5">CLIENT</text>
+  <text x="40" y="126" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#A9BDB2" letter-spacing="1.5">INTERFACE</text>
+  <rect x="196" y="64" width="304" height="104" rx="12" fill="#111916" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="196" y="64" width="4" height="104" rx="2" fill="#10B981"/>
+  <text x="214" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F3F8F5">React 19 + Vite</text>
+  <text x="214" y="118" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A9BDB2">MAP-MIND, AIDEN, RYDER-CALLIX</text>
+  <text x="214" y="137" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A9BDB2">Interactive canvas, PWA</text>
+  <rect x="522" y="64" width="304" height="104" rx="12" fill="#111916" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="522" y="64" width="4" height="104" rx="2" fill="#10B981"/>
+  <text x="540" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F3F8F5">Angular</text>
+  <text x="540" y="118" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A9BDB2">TypeScript, RxJS, DI</text>
+  <text x="540" y="137" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A9BDB2">Component-based SPAs</text>
+  <rect x="848" y="64" width="304" height="104" rx="12" fill="#111916" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="848" y="64" width="4" height="104" rx="2" fill="#10B981"/>
+  <text x="866" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F3F8F5">Responsive UI</text>
+  <text x="866" y="118" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A9BDB2">HTML5, CSS3, Bootstrap 5, jQuery</text>
+  <text x="866" y="137" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A9BDB2">Mobile-first, installable PWA</text>
+  <text x="40" y="256" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#34D399" letter-spacing="1.5">APPLICATION</text>
+  <text x="40" y="274" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#A9BDB2" letter-spacing="1.5">SERVER APIS</text>
+  <rect x="196" y="212" width="228" height="104" rx="12" fill="#111916" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="196" y="212" width="4" height="104" rx="2" fill="#34D399"/>
+  <text x="214" y="244" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F3F8F5">ASP.NET Core 10</text>
+  <text x="214" y="266" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">MVC, Web API, EF Core</text>
+  <text x="214" y="285" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">C# clean architecture</text>
+  <rect x="441" y="212" width="228" height="104" rx="12" fill="#111916" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="441" y="212" width="4" height="104" rx="2" fill="#34D399"/>
+  <text x="459" y="244" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F3F8F5">FastAPI + Uvicorn</text>
+  <text x="459" y="266" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">Python APIs, Docker</text>
+  <text x="459" y="285" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">Jinja2 server-rendered UI</text>
+  <rect x="686" y="212" width="228" height="104" rx="12" fill="#111916" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="686" y="212" width="4" height="104" rx="2" fill="#34D399"/>
+  <text x="704" y="244" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F3F8F5">Auth &amp; Security</text>
+  <text x="704" y="266" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">OAuth 2.0, JWT, PBKDF2</text>
+  <text x="704" y="285" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">bcrypt, owner-only rules</text>
+  <rect x="931" y="212" width="228" height="104" rx="12" fill="#111916" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="931" y="212" width="4" height="104" rx="2" fill="#34D399"/>
+  <text x="949" y="244" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F3F8F5">Real-Time</text>
+  <text x="949" y="266" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">WebSocket streaming</text>
+  <text x="949" y="285" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">Live voice, 16 kHz PCM</text>
+  <line x1="348" y1="170" x2="348" y2="208" stroke="#10B981" stroke-width="2" stroke-opacity="0.8" marker-end="url(#arr)"/>
+  <line x1="640" y1="170" x2="640" y2="208" stroke="#10B981" stroke-width="2" stroke-opacity="0.8" marker-end="url(#arr)"/>
+  <line x1="932" y1="170" x2="932" y2="208" stroke="#10B981" stroke-width="2" stroke-opacity="0.8" marker-end="url(#arr)"/>
+  <text x="362" y="190" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#10B981" letter-spacing="0.8">HTTPS · REST API · WebSocket</text>
+  <rect x="196" y="360" width="464" height="190" rx="14" fill="#0E1A15" stroke="#2DD4BF" stroke-opacity="0.5" stroke-width="1.5"/>
+  <text x="216" y="388" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#2DD4BF" letter-spacing="2.2">AI SERVICES</text>
+  <rect x="212" y="398" width="432" height="1.5" fill="#2DD4BF" fill-opacity="0.35"/>
+  <rect x="212" y="410" width="210" height="60" rx="10" fill="#111916" stroke="#2DD4BF" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="226" y="436" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F3F8F5">Google Gemini API</text>
+  <text x="226" y="456" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#A9BDB2">Generation, chat answers</text>
+  <rect x="434" y="410" width="210" height="60" rx="10" fill="#111916" stroke="#2DD4BF" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="448" y="436" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F3F8F5">Groq</text>
+  <text x="448" y="456" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#A9BDB2">Automatic fallback LLM</text>
+  <rect x="212" y="478" width="210" height="60" rx="10" fill="#111916" stroke="#2DD4BF" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="226" y="504" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F3F8F5">OpenRouter</text>
+  <text x="226" y="524" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#A9BDB2">Second fallback LLM</text>
+  <rect x="434" y="478" width="210" height="60" rx="10" fill="#111916" stroke="#2DD4BF" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="448" y="504" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F3F8F5">Deepgram</text>
+  <text x="448" y="524" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#A9BDB2">Nova-3 STT, Aura-2 voices</text>
+  <rect x="678" y="360" width="478" height="190" rx="14" fill="#0E1A15" stroke="#6EE7B7" stroke-opacity="0.5" stroke-width="1.5"/>
+  <text x="698" y="388" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#6EE7B7" letter-spacing="2.2">DATA LAYER</text>
+  <rect x="694" y="398" width="446" height="1.5" fill="#6EE7B7" fill-opacity="0.35"/>
+  <rect x="694" y="410" width="217" height="60" rx="10" fill="#111916" stroke="#6EE7B7" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="708" y="436" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F3F8F5">SQL Server</text>
+  <text x="708" y="456" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#A9BDB2">EF Core, T-SQL, SSMS</text>
+  <rect x="923" y="410" width="217" height="60" rx="10" fill="#111916" stroke="#6EE7B7" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="937" y="436" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F3F8F5">SQLite &amp; PostgreSQL</text>
+  <text x="937" y="456" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#A9BDB2">MAP-MIND, RYDER-CALLIX</text>
+  <rect x="694" y="478" width="217" height="60" rx="10" fill="#111916" stroke="#6EE7B7" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="708" y="504" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F3F8F5">Firestore</text>
+  <text x="708" y="524" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#A9BDB2">AIDEN cloud chat history</text>
+  <rect x="923" y="478" width="217" height="60" rx="10" fill="#111916" stroke="#6EE7B7" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="937" y="504" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F3F8F5">MySQL &amp; phpMyAdmin</text>
+  <text x="937" y="524" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#A9BDB2">PDO, XAMPP</text>
+  <line x1="420" y1="318" x2="420" y2="356" stroke="#10B981" stroke-width="2" stroke-opacity="0.8" marker-end="url(#arr)"/>
+  <text x="434" y="340" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#10B981" letter-spacing="0.8">server-side API calls · keys in env</text>
+  <line x1="880" y1="318" x2="880" y2="356" stroke="#10B981" stroke-width="2" stroke-opacity="0.8" marker-end="url(#arr)"/>
+  <text x="894" y="340" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#10B981" letter-spacing="0.8">EF Core · SQL · Firestore</text>
+  <text x="40" y="636" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#10B981" letter-spacing="1.5">CLOUD &amp;</text>
+  <text x="40" y="654" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#A9BDB2" letter-spacing="1.5">DEPLOYMENT</text>
+  <text x="40" y="672" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#10B981" letter-spacing="1.5">HOSTING</text>
+  <rect x="196" y="604" width="184" height="104" rx="12" fill="#111916" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="196" y="604" width="4" height="104" rx="2" fill="#10B981"/>
+  <text x="214" y="636" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F3F8F5">MonsterASP.NET</text>
+  <text x="214" y="658" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">.NET 10 + SQL Server</text>
+  <text x="214" y="677" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">Let's Encrypt SSL</text>
+  <rect x="392" y="604" width="184" height="104" rx="12" fill="#111916" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="392" y="604" width="4" height="104" rx="2" fill="#10B981"/>
+  <text x="410" y="636" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F3F8F5">Railway</text>
+  <text x="410" y="658" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">Docker containers</text>
+  <text x="410" y="677" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">FastAPI, .NET, SQLite</text>
+  <rect x="588" y="604" width="184" height="104" rx="12" fill="#111916" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="588" y="604" width="4" height="104" rx="2" fill="#10B981"/>
+  <text x="606" y="636" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F3F8F5">Firebase Hosting</text>
+  <text x="606" y="658" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">AIDEN React SPA</text>
+  <text x="606" y="677" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">Firestore + Auth</text>
+  <rect x="784" y="604" width="184" height="104" rx="12" fill="#111916" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="784" y="604" width="4" height="104" rx="2" fill="#10B981"/>
+  <text x="802" y="636" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F3F8F5">Render</text>
+  <text x="802" y="658" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">Docker + PostgreSQL</text>
+  <text x="802" y="677" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">RYDER-CALLIX backend</text>
+  <rect x="980" y="604" width="184" height="104" rx="12" fill="#111916" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="980" y="604" width="4" height="104" rx="2" fill="#10B981"/>
+  <text x="998" y="636" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F3F8F5">GitHub Pages</text>
+  <text x="998" y="658" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">Static and docs</text>
+  <text x="998" y="677" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A9BDB2">gh-pages</text>
+  <line x1="360" y1="552" x2="360" y2="600" stroke="#10B981" stroke-width="2" stroke-opacity="0.8" marker-end="url(#arr)"/>
+  <text x="374" y="574" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#10B981" letter-spacing="0.8">Docker images deploy the app</text>
+  <line x1="960" y1="552" x2="960" y2="600" stroke="#10B981" stroke-width="2" stroke-opacity="0.8" marker-end="url(#arr)"/>
+  <text x="974" y="574" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#10B981" letter-spacing="0.8">managed data volume</text>
+</svg>

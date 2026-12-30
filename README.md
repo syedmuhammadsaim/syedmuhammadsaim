@@ -246,133 +246,168 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
 
 <h2 align="center">CAPABILITIES</h2>
 
-<br />
-
-<h3 align="center">01 | Core Programming Languages</h3>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=cs,ts,js,python,php,html,css&theme=dark" alt="Programming Languages" /></p>
-
-| Language | Expertise |
-| :--- | :--- |
-| **C# (`.NET 8 / .NET 10`)** | Strong object-oriented design, async programming, LINQ, memory-efficient patterns. |
-| **TypeScript** | Strongly-typed JavaScript, OOP design, robust interface contracts, end-to-end type safety. |
-| **JavaScript (ES6+)** | Client-side logic, asynchronous DOM manipulation, custom event engines. |
-| **Python** | Scripting, data automation, AI workflows, and machine learning fundamentals. |
-| **PHP** | Backend development, PDO database connectivity, dynamic server rendering. |
-| **SQL (T-SQL)** | Query optimization, stored procedures, schema modeling, relational integrity. |
-| **HTML5 & CSS3** | Semantic structure, flexbox/grid layouts, responsive typography. |
-
-<br />
-
-<h3 align="center">02 | .NET & Enterprise Backend Development</h3>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" alt=".NET Ecosystem" /></p>
-
-| Area | Expertise |
-| :--- | :--- |
-| **ASP.NET Core MVC** (.NET 8 & .NET 10) | Full MVC lifecycle, action filters, model binding, dependency injection. |
-| **Entity Framework Core & ADO.NET** | Code-first migrations, automated seeding, connection pooling, raw SQL queries. |
-| **RESTful API Engineering** | Scalable HTTP endpoints, JSON serialization, OpenAPI/Swagger specifications. |
-| **Authentication & Security** | Cookie authentication, session management, claims-based authorization, Google OAuth 2.0. |
-| **Enterprise CRUD Workflows** | Repository patterns, business validation layers, automated email triggers. |
-
-<br />
-
-<h3 align="center">03 | Modern Frontend Engineering</h3>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,bootstrap,jquery&theme=dark" alt="Frontend Stack" /></p>
-
-| Area | Expertise |
-| :--- | :--- |
-| **Angular Framework** | Single-page application architecture, component hierarchy, directives, services, and dependency injection. |
-| **TypeScript & RxJS** | Strict type-safety, reactive state streams, observables, async data piping, and REST API subscription handling. |
-| **Responsive Web Design** | Fluid mobile-first layouts, custom breakpoints, viewport adaptability. |
-| **Bootstrap 5 & jQuery** | Modern utility classes, customized design systems, DOM enhancements. |
-| **Interactive UI Development** | Modal dialogs, real-time calculators, client-side input validation, smooth transitions. |
-| **Progressive Web Apps (PWA)** | Web manifests, service workers, offline caching, native desktop installability. |
-
-<br />
-
-<h3 align="center">04 | Database Architecture & Management</h3>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/MICROSOFT%20SQL%20SERVER-111916?style=for-the-badge&logo=microsoftsqlserver&logoColor=white&labelColor=10B981" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/SSMS-111916?style=for-the-badge&logo=microsoft&logoColor=white&labelColor=10B981" alt="SSMS" />
-  <img src="https://img.shields.io/badge/MYSQL-111916?style=for-the-badge&logo=mysql&logoColor=white&labelColor=10B981" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PHPMYADMIN-111916?style=for-the-badge&logo=php&logoColor=white&labelColor=10B981" alt="phpMyAdmin" />
+  <a href="#tech-architecture"><b>ARCHITECTURE</b></a> &nbsp;&middot;&nbsp;
+  <a href="#programming-languages"><b>LANGUAGES</b></a> &nbsp;&middot;&nbsp;
+  <a href="#frontend-development"><b>FRONTEND</b></a> &nbsp;&middot;&nbsp;
+  <a href="#backend-development"><b>BACKEND</b></a> &nbsp;&middot;&nbsp;
+  <a href="#ai--ml"><b>AI &amp; ML</b></a><br />
+  <a href="#databases"><b>DATABASES</b></a> &nbsp;&middot;&nbsp;
+  <a href="#frameworks--libraries"><b>FRAMEWORKS</b></a> &nbsp;&middot;&nbsp;
+  <a href="#development-tools"><b>TOOLS</b></a> &nbsp;&middot;&nbsp;
+  <a href="#cloud--deployment"><b>CLOUD</b></a> &nbsp;&middot;&nbsp;
+  <a href="#other-technical-competencies"><b>OTHER COMPETENCIES</b></a>
 </p>
 
-| Platform | Core Capabilities |
-| :--- | :--- |
-| **Microsoft SQL Server & SSMS** | Relational database design, normalization (1NF–3NF), primary and foreign keys, complex joins, indexes, stored procedures, EF Core migrations, automated backup and recovery. |
-| **MySQL & XAMPP Ecosystem** | Relational schema design, phpMyAdmin administration, PDO prepared statements, SQL queries and indexing, database export/import. |
-
-<br />
-
-<h3 align="center">05 | Artificial Intelligence & Agentic Engineering</h3>
+<a name="tech-architecture"></a>
+<h3 align="center">TECHNOLOGY ARCHITECTURE</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%20AGENTS-111916?style=for-the-badge&labelColor=10B981" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/PROMPT%20ENGINEERING-111916?style=for-the-badge&labelColor=10B981" alt="Prompt Engineering" />
-  <img src="https://img.shields.io/badge/AI%20AUTOMATION-111916?style=for-the-badge&labelColor=10B981" alt="AI Automation" />
+  <img src="assets/architecture.svg" width="100%" alt="Technology architecture: client apps connect to ASP.NET Core and FastAPI backends; backends call AI services (Gemini, Groq, OpenRouter, Deepgram) and databases (SQL Server, SQLite, PostgreSQL, Firestore, MySQL); apps and services deploy on MonsterASP.NET, Railway, Firebase Hosting, Render and GitHub Pages" />
 </p>
 
-| Area | Expertise |
-| :--- | :--- |
-| **AI-Assisted Software Development** | AI pair-programming, automated bug remediation, architectural scaffolding. |
-| **AI Agents & Automated Workflows** | Integrating autonomous agents for task execution and intelligent workflows. |
-| **Generative AI Platforms** | Multi-modal prompt engineering, structured LLM outputs, contextual reasoning. |
-| **Creative Content Generation** | AI-driven copywriting, automated graphic asset generation, video workflows. |
-| **Specialized AI Tooling** | Hands-on experience with **Google Antigravity, OpenCode, Kilo Code, Manus AI, Google Flow, Botpress, Make.com**. |
+**How the layers connect**
+
+- **Client → Application** — React 19 + Vite apps, Angular SPAs and responsive pages call backends over HTTPS REST APIs. RYDER-CALLIX streams live audio over WebSocket.
+- **Application → AI services** — ASP.NET Core and FastAPI call Gemini, Groq, OpenRouter and Deepgram from the server side. API keys stay in server environment variables.
+- **Application → Data** — Entity Framework Core reads and writes SQL Server. MAP-MIND uses SQLite, RYDER-CALLIX uses SQLite or PostgreSQL, and AIDEN stores chat history in Firestore with owner-only rules.
+- **Application → Cloud** — Docker images run on Railway (CODE-SCOPE, MAP-MIND) and Render (RYDER-CALLIX). NGEOS runs on MonsterASP.NET with SQL Server and Let's Encrypt SSL. AIDEN runs on Firebase Hosting.
 
 <br />
 
-<h3 align="center">06 | Software & Business Domain Solutions</h3>
+<a name="programming-languages"></a>
+<h3 align="center">01 | Programming Languages</h3>
 
-| Domain | Expertise |
-| :--- | :--- |
-| **Enterprise & Business Systems** | Scalable ERP, POS, and corporate management systems. |
-| **Institutional Management** | NGO alliances, school/student information systems, automated fee portals. |
-| **Executive Admin Dashboards** | Real-time analytics, user privilege assignment, auditing logs. |
-| **Security & Integrations** | Google OAuth 2.0, PBKDF2 password hashing, Gmail SMTP, Brevo Mailer, payment gateways. |
+<p align="center"><img src="https://skillicons.dev/icons?i=cs,ts,js,python,php&theme=dark" alt="Programming Languages" /></p>
 
-<br />
-
-<h3 align="center">07 | Development Tools & IDEs</h3>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,postman&theme=dark" alt="IDEs and Tools" /></p>
-
-| Category | Tools |
-| :--- | :--- |
-| **IDEs** | Visual Studio 2022, Visual Studio Code. |
-| **Version Control** | Git, GitHub (branching, merge requests, push protection, CI/CD). |
-| **API Testing** | Postman (request collections, environment variables, contract testing). |
-| **Local Servers** | SQL Server Management Studio (SSMS), XAMPP server. |
+- **C# (.NET 8 / .NET 10)** — Strong object-oriented design, async programming, LINQ, memory-efficient patterns.
+- **TypeScript** — Strongly-typed JavaScript, OOP design, robust interface contracts, end-to-end type safety.
+- **JavaScript (ES6+)** — Client-side logic, asynchronous DOM manipulation, custom event engines.
+- **Python** — Scripting, data automation, AI workflows, and machine learning fundamentals.
+- **PHP** — Backend development, PDO database connectivity, dynamic server rendering.
+- **SQL (T-SQL)** — Query optimization, stored procedures, schema modeling, relational integrity. Database engines are listed under **Databases**.
 
 <br />
 
-<h3 align="center">08 | Cloud, Deployment & Hosting</h3>
+<a name="frontend-development"></a>
+<h3 align="center">02 | Frontend Development</h3>
 
-| Area | Expertise |
-| :--- | :--- |
-| **Production Web Deployment** | MonsterASP.NET ASP.NET Core cloud hosting. |
-| **Static & Documentation Hosting** | GitHub Pages (`gh-pages`). |
-| **Domain & SSL Lifecycle** | DNS configuration, automated Let's Encrypt 256-bit SSL installation, forced HTTPS redirects. |
-| **Database Deployment** | Remote cloud database initialization, T-SQL migration deployment. |
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,bootstrap,jquery&theme=dark" alt="Frontend Stack" /></p>
+
+- **HTML5 & CSS3** — Semantic structure, flexbox/grid layouts, responsive typography.
+- **Responsive Web Design** — Fluid mobile-first layouts, custom breakpoints, viewport adaptability.
+- **Interactive UI Development** — Modal dialogs, real-time calculators, client-side input validation, smooth transitions.
+- **Progressive Web Apps (PWA)** — Web manifests, service workers, offline caching, native desktop installability.
+- **Shipped UI Work** — Interactive React Flow canvas with drag-and-drop editing, voice call controls with live captions, and a streaming chat workspace with history search, themes and incognito mode.
 
 <br />
 
-<h3 align="center">09 | Active Research & Continuous Learning</h3>
+<a name="backend-development"></a>
+<h3 align="center">03 | Backend Development</h3>
 
-<p align="center"><img src="https://skillicons.dev/icons?i=python,flutter,dart,aws,react,threejs&theme=dark" alt="Currently Learning" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=dotnet,fastapi&theme=dark" alt="Backend Stack" /></p>
 
-| Focus | Details |
-| :--- | :--- |
-| **3D & Creative Web** | Exploring **Three.js** and **React.js** for high-immersion web interfaces. |
-| **Advanced Python & ML** | Deepening machine learning algorithms, data processing, and neural network pipelines. |
-| **Mobile Development** | **Flutter & Dart** for cross-platform iOS and Android applications. |
-| **Cloud Infrastructure** | **Amazon Web Services (AWS)** core compute, storage, and serverless fundamentals. |
-| **Application Security** | Advanced threat modeling, encryption standards, zero-trust patterns. |
+- **ASP.NET Core MVC (.NET 8 & .NET 10)** — Full MVC lifecycle, action filters, model binding, dependency injection.
+- **ASP.NET Core Web API (.NET 10)** — REST endpoints for MAP-MIND with server-side validation and per-route SEO metadata.
+- **FastAPI + Uvicorn (Python)** — APIs for CODE-SCOPE and RYDER-CALLIX, including WebSocket streaming.
+- **Entity Framework Core & ADO.NET** — Code-first migrations, automated seeding, connection pooling, raw SQL queries.
+- **RESTful API Engineering** — Scalable HTTP endpoints, JSON serialization, OpenAPI/Swagger specifications.
+- **Authentication & Security** — Cookie authentication, session management, claims-based authorization, Google OAuth 2.0, JWT, PBKDF2 password hashing and bcrypt.
+- **Enterprise CRUD Workflows** — Repository patterns, business validation layers, automated email triggers.
+
+<br />
+
+<a name="ai--ml"></a>
+<h3 align="center">04 | AI &amp; Machine Learning</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%20AGENTS-111916?style=for-the-badge&logo=&logoColor=white&labelColor=10B981" alt="Ai Agents" />
+  <img src="https://img.shields.io/badge/PROMPT%20ENGINEERING-111916?style=for-the-badge&logo=&logoColor=white&labelColor=10B981" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/AI%20AUTOMATION-111916?style=for-the-badge&logo=&logoColor=white&labelColor=10B981" alt="Ai Automation" />
+</p>
+
+- **AI Services in Shipped Projects** — Google Gemini API for generation and chat answers, Groq and OpenRouter as automatic fallback providers, Deepgram Nova-3 for speech-to-text and Aura-2 for natural voices.
+- **AI-Assisted Software Development** — AI pair-programming, automated bug remediation, architectural scaffolding.
+- **AI Agents & Automated Workflows** — Integrating autonomous agents for task execution and intelligent workflows.
+- **Generative AI Platforms** — Multi-modal prompt engineering, structured LLM outputs, contextual reasoning.
+- **Creative Content Generation** — AI-driven copywriting, automated graphic asset generation, video workflows.
+- **Specialized AI Tooling** — Hands-on experience with **Google Antigravity, OpenCode, Kilo Code, Manus AI, Google Flow, Botpress, Make.com**.
+- **Machine Learning (Learning)** — Deepening machine learning algorithms, data processing, and neural network pipelines with Python.
+
+<br />
+
+<a name="databases"></a>
+<h3 align="center">05 | Databases</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MICROSOFT%20SQL%20SERVER-111916?style=for-the-badge&logo=microsoftsqlserver&logoColor=white&labelColor=10B981" alt="Microsoft Sql Server" />
+  <img src="https://img.shields.io/badge/SSMS-111916?style=for-the-badge&logo=microsoft&logoColor=white&labelColor=10B981" alt="Ssms" />
+  <img src="https://img.shields.io/badge/MYSQL-111916?style=for-the-badge&logo=mysql&logoColor=white&labelColor=10B981" alt="Mysql" />
+  <img src="https://img.shields.io/badge/PHPMYADMIN-111916?style=for-the-badge&logo=php&logoColor=white&labelColor=10B981" alt="Phpmyadmin" />
+</p>
+
+- **Microsoft SQL Server & SSMS** — Relational database design, normalization (1NF–3NF), primary and foreign keys, complex joins, indexes, stored procedures, EF Core migrations, automated backup and recovery.
+- **SQLite & PostgreSQL** — File-based and server databases in the MAP-MIND and RYDER-CALLIX deployments.
+- **Firestore** — Cloud chat history for AIDEN with owner-only security rules.
+- **MySQL & XAMPP Ecosystem** — Relational schema design, phpMyAdmin administration, PDO prepared statements, SQL queries and indexing, database export/import.
+
+<br />
+
+<a name="frameworks--libraries"></a>
+<h3 align="center">06 | Frameworks &amp; Libraries</h3>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=angular,react,vite,bootstrap,jquery,ts&theme=dark" alt="Frameworks and Libraries" /></p>
+
+- **React 19 & Vite** — SPA framework and build tool for MAP-MIND, AIDEN and RYDER-CALLIX.
+- **React Flow & Chart.js** — Node canvas for MAP-MIND diagrams; stack donut chart in CODE-SCOPE.
+- **Angular & RxJS** — Single-page application architecture, component hierarchy, directives, services, dependency injection, strict type-safety, reactive state streams, observables, async data piping and REST API subscriptions.
+- **Bootstrap 5 & jQuery** — Modern utility classes, customized design systems, DOM enhancements.
+- **Jinja2** — Server-rendered templates for CODE-SCOPE.
+- **Firebase** — Google Authentication, Firestore and Hosting in AIDEN.
+
+<br />
+
+<a name="development-tools"></a>
+<h3 align="center">07 | Development Tools</h3>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,postman,docker&theme=dark" alt="IDEs and Tools" /></p>
+
+- **IDEs** — Visual Studio 2022, Visual Studio Code.
+- **Version Control** — Git, GitHub (branching, merge requests, push protection, CI/CD).
+- **API Testing** — Postman (request collections, environment variables, contract testing).
+- **Local Servers** — SQL Server Management Studio (SSMS), XAMPP server.
+- **Containers** — Docker images for CODE-SCOPE, MAP-MIND and RYDER-CALLIX.
+
+<br />
+
+<a name="cloud--deployment"></a>
+<h3 align="center">08 | Cloud &amp; Deployment</h3>
+
+- **Production Web Deployment** — MonsterASP.NET ASP.NET Core cloud hosting.
+- **Container Hosting** — Railway for CODE-SCOPE and MAP-MIND; Render for RYDER-CALLIX (Docker + SQLite or PostgreSQL).
+- **Firebase Hosting** — AIDEN React SPA with Firestore and Google Authentication.
+- **Static & Documentation Hosting** — GitHub Pages (`gh-pages`).
+- **Domain & SSL Lifecycle** — DNS configuration, automated Let's Encrypt 256-bit SSL installation, forced HTTPS redirects.
+- **Database Deployment** — Remote cloud database initialization, T-SQL migration deployment, persistent SQLite volume on Railway.
+
+<br />
+
+<a name="other-technical-competencies"></a>
+<h3 align="center">09 | Other Technical Competencies</h3>
+
+- **Enterprise & Business Systems** — Scalable ERP, POS, and corporate management systems.
+- **Institutional Management** — NGO alliances, school/student information systems, automated fee portals.
+- **Executive Admin Dashboards** — Real-time analytics, user privilege assignment, auditing logs.
+- **Integrations** — Gmail SMTP, Brevo Mailer and payment gateways used in NGEOS.
+
+**Active Research & Continuous Learning**
+
+<p align="center"><img src="https://skillicons.dev/icons?i=python,flutter,dart,aws,threejs&theme=dark" alt="Currently Learning" /></p>
+
+- **3D & Creative Web** — Exploring **Three.js** for high-immersion web interfaces.
+- **Mobile Development** — **Flutter & Dart** for cross-platform iOS and Android applications.
+- **Cloud Infrastructure** — **Amazon Web Services (AWS)** core compute, storage, and serverless fundamentals.
+- **Application Security** — Advanced threat modeling, encryption standards, zero-trust patterns.
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="" />
