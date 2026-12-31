@@ -13,7 +13,7 @@
 
 <!-- ============================== NAVIGATION ============================== -->
 <p align="center">
-  <a href="#whoami"><b>WHOAMI</b></a> &nbsp;&middot;&nbsp;
+  <a href="#whoami"><b>WHO AM I</b></a> &nbsp;&middot;&nbsp;
   <a href="#flagship-systems"><b>SYSTEMS</b></a> &nbsp;&middot;&nbsp;
   <a href="#what-i-build"><b>WHAT I BUILD</b></a> &nbsp;&middot;&nbsp;
   <a href="#capabilities"><b>CAPABILITIES</b></a> &nbsp;&middot;&nbsp;
@@ -29,12 +29,13 @@
   <a href="https://github.com/syedmuhammadsaim"><img src="https://img.shields.io/badge/GITHUB-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub" /></a>
 </p>
 
-<!-- ============================== WHOAMI / TERMINAL INTRO ============================== -->
+<!-- ============================== WHO AM I / TERMINAL INTRO ============================== -->
 <br />
 <br />
 
-<h2 align="center">WHOAMI</h2>
+<h2 align="center">WHO AM I</h2>
 
+<br />
 <br />
 
 ```bash
