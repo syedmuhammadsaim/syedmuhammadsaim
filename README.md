@@ -30,7 +30,12 @@
 </p>
 
 <!-- ============================== WHOAMI / TERMINAL INTRO ============================== -->
+<br />
+<br />
+
 <h2 align="center">WHOAMI</h2>
+
+<br />
 
 ```bash
 saim@github:~$ ./init --profile
