@@ -23,9 +23,10 @@
 </p>
 
 <p align="center">
+  <a href="https://dist-lemon-eight-4lirnuihou.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-111916?style=for-the-badge&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAYFBMVEUrY0iWp6ADJx0GXDAJJxu6zMRxmIVWamIUh0xWiG%2Buw7nP1tMoPzcIJBkFHBMKLSAMMSQAAACrtbEBNhgMMiQFGxNnd3HQ1tMCZipKXFaLmpQCVSn8%2FPxbcmkuVEPl5uYrlDdRAAAAIHRSTlP%2F%2Fw%2F%2Fdv%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F7%2B%2FgH%2F%2F83N%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FTstd8AAAEBSURBVHjaxZPZcoQgEEUbQVwmtCwKglH%2F%2Fy8HyUQmy%2BBbcqqogr6Hpl8ApSo2yl8ZWaUUqOpFnJRKQSk%2FDGCyCIOxLIwwXPB%2FgsiCOHhUTwYZ18c2CYPAyKMUbxuTXUgl39d1rbdFHq4woMky01meHeiNBB48tlSiWKFzeqV0MWcH9NxYEkhDYQFy251ba%2Bf029MM0ELbdo4T0u3aBRss73qXBYFy2zbo9qbfOWpu6BwhgKdg3w9W3SAgQsvTzDZ3kNauTeMxxFgsy%2BYt0cSL5ycSyaUGMR8%2FhYwR%2BLXwXfjBXwh4wbUwlfMJWFlgUBVbTFX8vFMpj79bKfZCmZhS6g6J%2FjkptA2s%2FQAAAABJRU5ErkJggg%3D%3D&logoColor=white&labelColor=10B981" alt="Portfolio" /></a>
   <a href="mailto:syedmuhammadsaim.contact@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111916?style=for-the-badge&logo=gmail&logoColor=white&labelColor=10B981" alt="Email" /></a>
   <a href="https://wa.me/923378034564" target="_blank"><img src="https://img.shields.io/badge/WHATSAPP-111916?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=10B981" alt="WhatsApp" /></a>
-  <a href="https://www.linkedin.com/in/syed-muhammad-saim-dev/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-111916?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=10B981" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/syed-muhammad-saim-dev/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-111916?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&logoColor=white&labelColor=10B981" alt="LinkedIn" /></a>
   <a href="https://github.com/syedmuhammadsaim"><img src="https://img.shields.io/badge/GITHUB-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub" /></a>
 </p>
 
@@ -256,7 +257,7 @@ A browser voice assistant. You speak, it listens, thinks and answers in a natura
   &nbsp;
   <a href="mailto:syedmuhammadsaim.contact@gmail.com?subject=Project%20Inquiry%20/%20Engineering%20Opportunity"><img src="https://img.shields.io/badge/EMAIL%20INQUIRY-111916?style=for-the-badge&logo=gmail&logoColor=white&labelColor=10B981" alt="Email Saim" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/syed-muhammad-saim-dev/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN%20NETWORK-111916?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=10B981" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/syed-muhammad-saim-dev/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN%20NETWORK-111916?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&logoColor=white&labelColor=10B981" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
@@ -660,7 +661,8 @@ Active research from the CAPABILITIES section (also reported as in progress):
   <a href="#contact-linkedin"><b>LINKEDIN</b></a> &nbsp;&middot;&nbsp;
   <a href="#contact-email"><b>EMAIL</b></a> &nbsp;&middot;&nbsp;
   <a href="#contact-google"><b>GOOGLE DEV</b></a> &nbsp;&middot;&nbsp;
-  <a href="#contact-whatsapp"><b>WHATSAPP</b></a>
+  <a href="#contact-whatsapp"><b>WHATSAPP</b></a> &nbsp;&middot;&nbsp;
+  <a href="#contact-portfolio"><b>PORTFOLIO</b></a>
 </p>
 
 <br />
@@ -675,6 +677,11 @@ Active research from the CAPABILITIES section (also reported as in progress):
 <a name="contact-github"></a>
 <p align="center">
   <b>GitHub</b> &nbsp;&middot;&nbsp; <a href="https://github.com/syedmuhammadsaim" target="_blank">github.com/syedmuhammadsaim</a>
+</p>
+
+<a name="contact-portfolio"></a>
+<p align="center">
+  <img src="assets/sms-logo.png" width="20" height="20" alt="SMS logo" /> <b>Portfolio</b> &nbsp;&middot;&nbsp; <a href="https://dist-lemon-eight-4lirnuihou.vercel.app/" target="_blank">dist-lemon-eight-4lirnuihou.vercel.app</a>
 </p>
 
 <a name="contact-linkedin"></a>
@@ -702,7 +709,9 @@ Active research from the CAPABILITIES section (also reported as in progress):
 <p align="center">
   <a href="https://github.com/syedmuhammadsaim" target="_blank"><img src="https://img.shields.io/badge/GITHUB-111916?style=for-the-badge&logo=github&logoColor=white&labelColor=10B981" alt="GitHub" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/syed-muhammad-saim-dev/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-111916?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=10B981" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/syed-muhammad-saim-dev/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-111916?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&logoColor=white&labelColor=10B981" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://dist-lemon-eight-4lirnuihou.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-111916?style=for-the-badge&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAYFBMVEUrY0iWp6ADJx0GXDAJJxu6zMRxmIVWamIUh0xWiG%2Buw7nP1tMoPzcIJBkFHBMKLSAMMSQAAACrtbEBNhgMMiQFGxNnd3HQ1tMCZipKXFaLmpQCVSn8%2FPxbcmkuVEPl5uYrlDdRAAAAIHRSTlP%2F%2Fw%2F%2Fdv%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F7%2B%2FgH%2F%2F83N%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FTstd8AAAEBSURBVHjaxZPZcoQgEEUbQVwmtCwKglH%2F%2Fy8HyUQmy%2BBbcqqogr6Hpl8ApSo2yl8ZWaUUqOpFnJRKQSk%2FDGCyCIOxLIwwXPB%2FgsiCOHhUTwYZ18c2CYPAyKMUbxuTXUgl39d1rbdFHq4woMky01meHeiNBB48tlSiWKFzeqV0MWcH9NxYEkhDYQFy251ba%2Bf029MM0ELbdo4T0u3aBRss73qXBYFy2zbo9qbfOWpu6BwhgKdg3w9W3SAgQsvTzDZ3kNauTeMxxFgsy%2BYt0cSL5ycSyaUGMR8%2FhYwR%2BLXwXfjBXwh4wbUwlfMJWFlgUBVbTFX8vFMpj79bKfZCmZhS6g6J%2FjkptA2s%2FQAAAABJRU5ErkJggg%3D%3D&logoColor=white&labelColor=10B981" alt="Portfolio" /></a>
   &nbsp;
   <a href="mailto:syedmuhammadsaim.contact@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111916?style=for-the-badge&logo=gmail&logoColor=white&labelColor=10B981" alt="Email" /></a>
   &nbsp;
